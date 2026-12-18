@@ -1,0 +1,1995 @@
+# Беларускі пераклад (тарашкевіца) · item · v1.0 · аўтар перакладу: mashninski
+document-itwr_book_chromanin_02-description:
+  belarusian: "Храманін 2"
+document-itwr_book_chromanin_03-description:
+  belarusian: "Храманін 3"
+document-itwr_book_chromanin_04-description:
+  belarusian: "Храманін 4"
+document-itwr_book_chromanin_05-description:
+  belarusian: "Храманін 5"
+document-itwr_book_chromanin_06-description:
+  belarusian: "Храманін 6"
+document-itwr_map_oldmine-description:
+  belarusian: "Мапа шляху да Старой шахты"
+document-itwr_map_temple-description:
+  belarusian: "Эскіз храма"
+document-itwrommap-description:
+  belarusian: "Мапа шляху да Старой шахты"
+document-itwrtemplemap-description:
+  belarusian: "Эскіз храма"
+document-theriddle2-description:
+  belarusian: "Храманін 2"
+document-theriddle3-description:
+  belarusian: "Храманін 3"
+document-theriddle4-description:
+  belarusian: "Храманін 4"
+document-theriddle5-description:
+  belarusian: "Храманін 5"
+document-theriddle6-description:
+  belarusian: "Храманін 6"
+itam_arrow:
+  belarusian: "Страла"
+itam_bolt:
+  belarusian: "Болт"
+itar_rune_balllightning_description:
+  belarusian: "Шар электрычнай энэргіі, што крышыць усё на сваім шляху."
+itar_rune_breathofdeath_description:
+  belarusian: "Халодная імгла, што высмоктвае жыцьцёвую сілу."
+itar_rune_chainlightning_description:
+  belarusian: "Маланка, што прабівае дасьпехі і ламае косьці."
+itar_rune_charm_description:
+  belarusian: "Давай проста забудзем, што гэта было."
+itar_rune_control_description:
+  belarusian: "Ненадоўга дае ўладу над целам і розумам цэлі."
+itar_rune_deathtotheundead_description:
+  belarusian: "Сьвятое закляцьце, што вяртае нежыць у прах."
+itar_rune_fireball_description:
+  belarusian: "Шар чыстага агню, што нясе ворагам пагібель."
+itar_rune_firebolt_description:
+  belarusian: "Вогненная страла, што б’е ворагаў пякучай сілай."
+itar_rune_firerain:
+  belarusian: "Вогненны дождж"
+itar_rune_firerain_description:
+  belarusian: "Вызваленая моц Інаса — вогненная залева абрынаецца на ворагаў."
+itar_rune_fistofwind_description:
+  belarusian: "Удар ветру, што адкідае ворагаў далей."
+itar_rune_heal_description:
+  belarusian: "Вылечы цела, супакой розум."
+itar_rune_iceblock_description:
+  belarusian: "Ледзяная магія, што ператварае праціўнікаў у замерзлыя статуі."
+itar_rune_icebolt_description:
+  belarusian: "Марозная страла, што прабівае дасьпехі і плоць."
+itar_rune_icewave_description:
+  belarusian: "Хваля замерзлай сілы. Ахінае ўсё, да чаго дакранаецца, лёдам і болем."
+itar_rune_light_description:
+  belarusian: "Сьвятое зьзяньне Інаса асьвятляе шлях."
+itar_rune_pyrokinesis_description:
+  belarusian: "Скіроўвае моц Інаса, каб усё запалала."
+itar_rune_sleep_description:
+  belarusian: "Час ненадоўга заплюшчыць вочы."
+itar_rune_stormfist_description:
+  belarusian: "Удар, як навальніца, нішчыць усё, да чаго дакранаецца."
+itar_rune_stormoffire:
+  belarusian: "Вогненная бура"
+itar_rune_stormoffire_description:
+  belarusian: "Бура полымя, што пажырае ўсё на сваім шляху."
+itar_rune_telekinesis_description:
+  belarusian: "Дастань недасяжнае!"
+itar_rune_teleporttomagiciansoffire:
+  belarusian: "Тэлепорт да магаў Агню"
+itar_rune_teleporttomagiciansoffire_description:
+  belarusian: "Пераносіць у пакоі магаў Агню."
+itar_rune_teleporttomagiciansofwater:
+  belarusian: "Тэлепорт да магаў Вады"
+itar_rune_teleporttomagiciansofwater_description:
+  belarusian: "Пераносіць у пячоры магаў Вады."
+itar_rune_teleporttonecromancer:
+  belarusian: "Тэлепорт да некраманта"
+itar_rune_teleporttonecromancer_description:
+  belarusian: "Пераносіць у бібліятэку Ксардаса."
+itar_rune_teleporttosunkentower:
+  belarusian: "Руна «Тэлепорт у Затопленую вежу»"
+itar_rune_teleporttosunkentower_description:
+  belarusian: "Пераносіць у Затопленую вежу."
+itar_rune_teleporttoswampcamp:
+  belarusian: "Тэлепорт у Балотны лягер"
+itar_rune_teleporttoswampcamp_description:
+  belarusian: "Пераносіць у Балотны лягер."
+itar_rune_urizielwaveofdeath_description:
+  belarusian: "Руна Урызіэль."
+itar_scroll_balllightning_description:
+  belarusian: "Шар электрычнай энэргіі. Хуткі, магутны, нішчыўны."
+itar_scroll_chainlightning_description:
+  belarusian: "Сьмяротная энэргія ў выглядзе маланкі."
+itar_scroll_charm_description:
+  belarusian: "Хай гэта застанецца паміж намі."
+itar_scroll_control_description:
+  belarusian: "Захапі розум — кіруй целам."
+itar_scroll_deathtotheundead_description:
+  belarusian: "Адразу адбірае ў нежыці ўсю сілу."
+itar_scroll_fear:
+  belarusian: "Страх"
+itar_scroll_fear_description:
+  belarusian: "Напаўняе розум цэлі такім страхам, што яна ўцякае."
+itar_scroll_fireball_description:
+  belarusian: "Лютасьць Інаса."
+itar_scroll_firebolt_description:
+  belarusian: "Гнеў Інаса."
+itar_scroll_firerain:
+  belarusian: "Вогненны дождж"
+itar_scroll_firerain_description:
+  belarusian: "Моц Інаса."
+itar_scroll_fistofwind_description:
+  belarusian: "Моцны сканцэнтраваны парыў паветра, які адкідае цэль назад."
+itar_scroll_heal_description:
+  belarusian: "Закрывае раны, лечыць цела."
+itar_scroll_iceblock_description:
+  belarusian: "Глыба замерзлай магіі. Скоўвае праціўніка."
+itar_scroll_icebolt_description:
+  belarusian: "Аскепак замерзлай энэргіі."
+itar_scroll_icewave_description:
+  belarusian: "Ледзяная плынь накрывае ворагаў."
+itar_scroll_innospray:
+  belarusian: "Малітва Інасу"
+itar_scroll_innospray_description:
+  belarusian: "Распалі моц Госпада."
+itar_scroll_light_description:
+  belarusian: "Праганяе цені."
+itar_scroll_pyrokinesis_description:
+  belarusian: "Подых Інаса."
+itar_scroll_shrink:
+  belarusian: "Памяншэньне троля"
+itar_scroll_shrink_description:
+  belarusian: "Нават найвялікшыя тролі выглядаюць малымі."
+itar_scroll_sleep_description:
+  belarusian: "Табе цяпер трэба адпачыць."
+itar_scroll_stormfist_description:
+  belarusian: "Шалёны ўдар, які нясе гнеў буры."
+itar_scroll_stormoffire:
+  belarusian: "Вогненная бура"
+itar_scroll_stormoffire_description:
+  belarusian: "Гнеў Інаса."
+itar_scroll_summonarmyofdarkness:
+  belarusian: "Заклік войска цемры"
+itar_scroll_summonarmyofdarkness_description:
+  belarusian: "Слугі Бэліяра паўстаюць зь зямлі."
+itar_scroll_summondemon:
+  belarusian: "Заклік дэмана"
+itar_scroll_summondemon_description:
+  belarusian: "Воін зь іншай сфэры. Жах для кожнага, хто стане яму на шляху."
+itar_scroll_summongolem:
+  belarusian: "Заклік голема"
+itar_scroll_summongolem_description:
+  belarusian: "Магія ператварэньня стыхій. Голем умее толькі дзьве рэчы: ісьці сьледам і біць."
+itar_scroll_summonskeletons:
+  belarusian: "Заклік шкілетаў"
+itar_scroll_summonskeletons_description:
+  belarusian: "Падымае косьці да нежыцьця."
+itar_scroll_telekinesis_description:
+  belarusian: "Не дацягнуцца? Не бяда."
+itar_scroll_teleporttomagiciansofwater:
+  belarusian: "Тэлепорт да магаў Вады"
+itar_scroll_teleporttoorccementery:
+  belarusian: "Аркскія чары тэлепорту"
+itar_scroll_teleporttosleeperstemple:
+  belarusian: "Тэлепорт у Храм Сьпячага"
+itar_scroll_transformbiter:
+  belarusian: "Ператварэньне ў кусаку"
+itar_scroll_transformbloodfly:
+  belarusian: "Ператварэньне ў крывамуху"
+itar_scroll_transformbloodhound:
+  belarusian: "Ператварэньне ў крывавага ганчака"
+itar_scroll_transformfirelizard:
+  belarusian: "Ператварэньне ў вогненную яшчарку"
+itar_scroll_transformharpy:
+  belarusian: "Ператварэньне ў гарпію"
+itar_scroll_transformlizard:
+  belarusian: "Ператварэньне ў яшчарку"
+itar_scroll_transformlurker:
+  belarusian: "Ператварэньне ў цікуна"
+itar_scroll_transformmeatbug:
+  belarusian: "Ператварэньне ў мясного жука"
+itar_scroll_transformminecrawler:
+  belarusian: "Ператварэньне ў шахтавага паўзуна"
+itar_scroll_transformmolerat:
+  belarusian: "Ператварэньне ў кротапацука"
+itar_scroll_transformorcdog:
+  belarusian: "Ператварэньне ў аркскага сабаку"
+itar_scroll_transformrazor:
+  belarusian: "Ператварэньне ў брытвазуба"
+itar_scroll_transformscavenger:
+  belarusian: "Ператварэньне ў сьцярвятніка"
+itar_scroll_transformshadowbeast:
+  belarusian: "Ператварэньне ў змрочніка"
+itar_scroll_transformsnapper:
+  belarusian: "Ператварэньне ў кляцуна"
+itar_scroll_transformswampshark:
+  belarusian: "Ператварэньне ў балотную акулу"
+itar_scroll_transformwolf:
+  belarusian: "Ператварэньне ў ваўка"
+itat_amulet_brotherhood:
+  belarusian: "Знак Брацтва"
+itat_amulet_brotherhood_description:
+  belarusian: "Сымбаль Брацтва. Пацьвярджае прыналежнасьць або давер."
+itat_amulet_dexterity_01:
+  belarusian: "Амулет жвавасьці"
+itat_amulet_dexterity_02:
+  belarusian: "Амулет спрыту"
+itat_amulet_enlight:
+  belarusian: "Амулет прасьвятленьня"
+itat_amulet_fire:
+  belarusian: "Амулет полымя"
+itat_amulet_innos:
+  belarusian: "Ласка Інаса"
+itat_amulet_innos_description:
+  belarusian: "Прасякнуты моццю Інаса."
+itat_amulet_life:
+  belarusian: "Амулет жыцьцёвай сілы"
+itat_amulet_magic_01:
+  belarusian: "Амулет магіі"
+itat_amulet_magic_02:
+  belarusian: "Амулет духоўнай моцы"
+itat_amulet_magicfire:
+  belarusian: "Амулет ачышчэньня"
+itat_amulet_neks:
+  belarusian: "Амулет мёртвага стражніка"
+itat_amulet_neks_description:
+  belarusian: "Амулет, што дадае сілы. Належаў Нэку."
+itat_amulet_orc:
+  belarusian: "Аркскі талісман"
+itat_amulet_orcmummy:
+  belarusian: "Аркскі пахавальны амулет"
+itat_amulet_orcmummy_description:
+  belarusian: "Яго мусяць хаваць разам зь нябожчыкам."
+itat_amulet_power:
+  belarusian: "Амулет магутнасьці"
+itat_amulet_projectile:
+  belarusian: "Амулет дубовай скуры"
+itat_amulet_protection:
+  belarusian: "Амулет руднай скуры"
+itat_amulet_ranged:
+  belarusian: "Амулет каменнай скуры"
+itat_amulet_strong_01:
+  belarusian: "Амулет моцы"
+itat_amulet_strong_02:
+  belarusian: "Амулет сілы"
+itat_amulet_ulu_talisman:
+  belarusian: "Дзіўны амулет"
+itat_amulet_ulu_talisman_description:
+  belarusian: "Старажытны магутны амулет."
+itat_amulet_water:
+  belarusian: "Амулет пасланца"
+itat_amulet_water_description:
+  belarusian: "Пазначае ўладальніка як пасланца магаў Вады."
+itat_amulet_weapon:
+  belarusian: "Амулет дасьпеха"
+itat_biter_01:
+  belarusian: "Кіпцюр кусакі"
+itat_biter_02:
+  belarusian: "Ікло кусакі"
+itat_biter_03:
+  belarusian: "Скура кусакі"
+itat_bloodfly_01:
+  belarusian: "Крылы крывамухі"
+itat_bloodfly_02:
+  belarusian: "Джала крывамухі"
+itat_bloodfly_03:
+  belarusian: "Атрутная залоза крывамухі"
+itat_bloodhound_01:
+  belarusian: "Зубы крывавага ганчака"
+itat_bloodhound_02:
+  belarusian: "Скура крывавага ганчака"
+itat_claws_01:
+  belarusian: "Кіпцюры"
+itat_crawler_01:
+  belarusian: "Жвалы паўзуна"
+itat_crawler_02:
+  belarusian: "Пласьціна паўзуна"
+itat_crawler_02_description:
+  belarusian: "Пласьціна паўзуна-воіна."
+itat_crawlerqueen:
+  belarusian: "Яйка паўзуна"
+itat_crawlerqueen_description:
+  belarusian: "Утрымлівае іхор паўзуноў."
+itat_damlurker_01:
+  belarusian: "Кіпцюры цікуна з плаціны"
+itat_firegolem_01:
+  belarusian: "Сэрца вогненнага голема"
+itat_firegolem_01_description:
+  belarusian: "Сэрца вогненнага голема."
+itat_firegolem_02:
+  belarusian: "Абсыдыянавае ядро"
+itat_firelizard_01:
+  belarusian: "Вогненны язык"
+itat_firelizard_01_description:
+  belarusian: "Палаючы язык вогненнай яшчаркі."
+itat_firelizard_02:
+  belarusian: "Залоза вогненнай атруты"
+itat_firelizard_03:
+  belarusian: "Вогненны сьпінны грэбень"
+itat_firelizard_04:
+  belarusian: "Скура вогненнай яшчаркі"
+itat_firelizard_05:
+  belarusian: "Вялікі вогненны язык"
+itat_harpy_01:
+  belarusian: "Пяро"
+itat_harpy_02:
+  belarusian: "Кіпцюр гарпіі"
+itat_icegolem_01:
+  belarusian: "Сэрца ледзянога голема"
+itat_icegolem_01_description:
+  belarusian: "Сэрца ледзянога голема."
+itat_icegolem_02:
+  belarusian: "Крышталёвы аскепак"
+itat_lizard_01:
+  belarusian: "Кіпцюр яшчаркі"
+itat_lizard_02:
+  belarusian: "Скура яшчаркі"
+itat_lizard_03:
+  belarusian: "Касьцявы шчытак яшчаркі"
+itat_lurker_01:
+  belarusian: "Кіпцюры цікуна"
+itat_lurker_02:
+  belarusian: "Скура цікуна"
+itat_lurker_03:
+  belarusian: "Жабры цікуна"
+itat_meatbug_01:
+  belarusian: "Мяса жука"
+itat_minecrawlerqueen_01:
+  belarusian: "Пахучая залоза каралевы"
+itat_orcdog_01:
+  belarusian: "Ікло аркскага сабакі"
+itat_orcdog_02:
+  belarusian: "Скура аркскага сабакі"
+itat_razor_01:
+  belarusian: "Кіпцюр брытвазуба"
+itat_razor_02:
+  belarusian: "Скурная пласьціна брытвазуба"
+itat_ring_enlight:
+  belarusian: "Пярсьцёнак прасьвятленьня"
+itat_ring_fire_01:
+  belarusian: "Пярсьцёнак аховы ад полымя"
+itat_ring_fire_02:
+  belarusian: "Ахова ад агню"
+itat_ring_life_01:
+  belarusian: "Пярсьцёнак жыцьця"
+itat_ring_life_02:
+  belarusian: "Пярсьцёнак вялікага жыцьця"
+itat_ring_magic_01:
+  belarusian: "Пярсьцёнак магіі"
+itat_ring_magic_02:
+  belarusian: "Пярсьцёнак духоўнай моцы"
+itat_ring_magic_03:
+  belarusian: "Пярсьцёнак абароны"
+itat_ring_magicfire_01:
+  belarusian: "Пярсьцёнак ачышчэньня"
+itat_ring_magicfire_02:
+  belarusian: "Пярсьцёнак непераможнасьці"
+itat_ring_mordrag:
+  belarusian: "Пярсьцёнак Мордрага"
+itat_ring_mordrag_description:
+  belarusian: "Пярсьцёнак Мордрага — знак даверу."
+itat_ring_power:
+  belarusian: "Пярсьцёнак магутнасьці воіна"
+itat_ring_projectile_01:
+  belarusian: "Пярсьцёнак драўлянай скуры"
+itat_ring_projectile_02:
+  belarusian: "Пярсьцёнак каменнай скуры"
+itat_ring_ranged_01:
+  belarusian: "Пярсьцёнак стойкасьці"
+itat_ring_ranged_02:
+  belarusian: "Пярсьцёнак непрабіўнасьці"
+itat_ring_scatty:
+  belarusian: "Пярсьцёнак Скаці"
+itat_ring_scatty_description:
+  belarusian: "Гэты пярсьцёнак належыць Скаці."
+itat_ring_skill_01:
+  belarusian: "Пярсьцёнак малога спрыту"
+itat_ring_skill_02:
+  belarusian: "Пярсьцёнак вялікага спрыту"
+itat_ring_strong_01:
+  belarusian: "Пярсьцёнак магутнасьці"
+itat_ring_strong_02:
+  belarusian: "Пярсьцёнак сілы"
+itat_ring_total_01:
+  belarusian: "Пярсьцёнак малой непераможнасьці"
+itat_ring_total_02:
+  belarusian: "Пярсьцёнак вялікай непераможнасьці"
+itat_ring_weapon_01:
+  belarusian: "Пярсьцёнак жалезнай скуры"
+itat_ring_weapon_02:
+  belarusian: "Пярсьцёнак руднай скуры"
+itat_scavenger_01:
+  belarusian: "Зубы сьцярвятніка"
+itat_scavenger_02:
+  belarusian: "Чэрапная пласьціна сьцярвятніка"
+itat_shadow_01:
+  belarusian: "Скура змрочніка"
+itat_shadow_02:
+  belarusian: "Рог змрочніка"
+itat_shadow_02_description:
+  belarusian: "Рог змрочніка."
+itat_shadow_03:
+  belarusian: "Ікло змрочніка"
+itat_shadow_04:
+  belarusian: "Хрыбет змрочніка"
+itat_shadow_05:
+  belarusian: "Рог вялікага змрочніка"
+itat_shadow_06:
+  belarusian: "Скура ледзянога змрочніка"
+itat_snapper_01:
+  belarusian: "Кіпцюр кляцуна"
+itat_snapper_02:
+  belarusian: "Зубы кляцуна"
+itat_stonegolem_01:
+  belarusian: "Сэрца каменнага голема"
+itat_stonegolem_01_description:
+  belarusian: "Сэрца каменнага голема."
+itat_stonegolem_02:
+  belarusian: "Корань, прасякнуты рудой"
+itat_swampshark_01:
+  belarusian: "Скура балотнай акулы"
+itat_swampshark_02:
+  belarusian: "Зубы балотнай акулы"
+itat_swampshark_02_description:
+  belarusian: "Вострыя зубы балотнай акулы."
+itat_swampshark_03:
+  belarusian: "Хітынавая пласьціна балотнай акулы"
+itat_swampshark_04:
+  belarusian: "Зубы маці балотных акул"
+itat_swampshark_04_description:
+  belarusian: "Зубы маці балотных акул — асаблівы трафэй."
+itat_teeth_01:
+  belarusian: "Зубы"
+itat_troll_01:
+  belarusian: "Скура троля"
+itat_troll_02:
+  belarusian: "Ікло троля"
+itat_troll_02_description:
+  belarusian: "Ікло троля."
+itat_troll_03:
+  belarusian: "Ікло вялікага троля"
+itat_troll_03_description:
+  belarusian: "Іклы старога троля. Асаблівы трафэй."
+itat_wolf_01:
+  belarusian: "Воўчая скура"
+itat_wolf_02:
+  belarusian: "Воўчае ікло"
+itat_wolf_03:
+  belarusian: "Воўчыя кіпцюры"
+item_ammo:
+  belarusian: "Боепрыпасы"
+item_amulet:
+  belarusian: "Амулет"
+item_armor:
+  belarusian: "Дасьпех"
+item_damage_elemental_energy:
+  belarusian: "Пашк.: энэргія"
+item_damage_elemental_fire:
+  belarusian: "Пашк.: агонь"
+item_damage_elemental_ice:
+  belarusian: "Пашк.: лёд"
+item_damage_elemental_impact_wind:
+  belarusian: "Пашк.: вецер"
+item_damage_physical_blunt:
+  belarusian: "Пашк.: дробячыя"
+item_damage_physical_edge:
+  belarusian: "Пашк.: сечныя"
+item_damage_physical_point:
+  belarusian: "Пашк.: колючыя"
+item_drug:
+  belarusian: "Наркотык"
+item_herb:
+  belarusian: "Расьліна"
+item_instrument:
+  belarusian: "Інструмэнт"
+item_junk:
+  belarusian: "Хлам"
+item_key:
+  belarusian: "Ключ"
+item_lockpick:
+  belarusian: "Адмычка"
+item_material:
+  belarusian: "Матэрыял"
+item_potion:
+  belarusian: "Напой"
+item_projectile:
+  belarusian: "Снарад"
+item_projectile_arrow:
+  belarusian: "Страла"
+item_projectile_bolt:
+  belarusian: "Болт"
+item_quest:
+  belarusian: "Прадмет заданьня"
+item_recipe:
+  belarusian: "Інструкцыі"
+item_recipe_alchemy:
+  belarusian: "Формула"
+item_recipe_forge:
+  belarusian: "Чарцёж"
+item_recipe_inscription:
+  belarusian: "Надпіс"
+item_ring:
+  belarusian: "Пярсьцёнак"
+item_trophy:
+  belarusian: "Трафэй"
+item_weapon_axe_onehand:
+  belarusian: "Аднаручная сякера"
+item_weapon_axe_twohand:
+  belarusian: "Двухручная сякера"
+item_weapon_crossbow:
+  belarusian: "Арбалет"
+item_weapon_fist:
+  belarusian: "Кулакі"
+item_weapon_mace_onehand:
+  belarusian: "Аднаручная булава"
+item_weapon_mace_twohand:
+  belarusian: "Двухручная булава"
+item_weapon_orc_twohand:
+  belarusian: "Аркская зброя"
+item_weapon_rune:
+  belarusian: "Руна"
+item_weapon_scroll:
+  belarusian: "Скрутак"
+item_weapon_staff_twohand:
+  belarusian: "Посах"
+item_weapon_sword_onehand:
+  belarusian: "Аднаручны меч"
+item_weapon_sword_twohand:
+  belarusian: "Двухручны меч"
+item_weapon_torch_onehand:
+  belarusian: "Паходня"
+item_writing:
+  belarusian: "Запіска"
+itfo_apple:
+  belarusian: "Яблык"
+itfo_cabbage:
+  belarusian: "Капуста"
+itfo_carrot:
+  belarusian: "Морква"
+itfo_cheese:
+  belarusian: "Сыр"
+itfo_crawlersoup:
+  belarusian: "Суп з паўзуна"
+itfo_dragonsbreathstew:
+  belarusian: "Поліўка «Драконаў подых»"
+itfo_grilledscavenger:
+  belarusian: "Смажанае мяса сьцярвятніка"
+itfo_lemon:
+  belarusian: "Цытрына"
+itfo_loaf:
+  belarusian: "Хлеб"
+itfo_meatbugragout:
+  belarusian: "Рагу зь мяснога жука"
+itfo_meatbugsauteed:
+  belarusian: "Падсмажаны мясны жук"
+itfo_mushroomstew:
+  belarusian: "Грыбная поліўка"
+itfo_mutton_01:
+  belarusian: "Смажанае мяса"
+itfo_mutton_02:
+  belarusian: "Кумпяк"
+itfo_muttonraw:
+  belarusian: "Сырое мяса"
+itfo_onion:
+  belarusian: "Цыбуля"
+itfo_ottostew:
+  belarusian: "Поліўка Брока"
+itfo_pear:
+  belarusian: "Груша"
+itfo_plants_berrys_01:
+  belarusian: "Дзікія ягады"
+itfo_plants_bloodwood_01:
+  belarusian: "Насеньне чырвонага бука"
+itfo_plants_coral:
+  belarusian: "Чырвонашып"
+itfo_plants_darkshade:
+  belarusian: "Цемнацьвет"
+itfo_plants_dewleaf:
+  belarusian: "Пячорная расянка"
+itfo_plants_duskbell:
+  belarusian: "Змрочны званочак"
+itfo_plants_flameberry_01:
+  belarusian: "Вогненная калючка"
+itfo_plants_herb_01:
+  belarusian: "Слабыя лячэбныя травы"
+itfo_plants_herb_02:
+  belarusian: "Лячэбныя травы"
+itfo_plants_herb_03:
+  belarusian: "Моцныя лячэбныя травы"
+itfo_plants_lobelia:
+  belarusian: "Каралеўнік"
+itfo_plants_mistcap:
+  belarusian: "Туманавік"
+itfo_plants_mountainmoss_01:
+  belarusian: "Горны мох"
+itfo_plants_mountainmoss_02:
+  belarusian: "Магільны мох"
+itfo_plants_mushroom_01:
+  belarusian: "Пякельны грыб"
+itfo_plants_mushroom_02:
+  belarusian: "Нявольніцкі хлеб"
+itfo_plants_nightshadow_01:
+  belarusian: "Сонечнік"
+itfo_plants_nightshadow_02:
+  belarusian: "Месячнік"
+itfo_plants_orcherb_01:
+  belarusian: "Дубовы ліст"
+itfo_plants_orcherb_02:
+  belarusian: "Аркскі ліст"
+itfo_plants_orcspore:
+  belarusian: "Аркская спора"
+itfo_plants_ravenherb_01:
+  belarusian: "Крумкачовыя травы"
+itfo_plants_ravenherb_02:
+  belarusian: "Цёмныя травы"
+itfo_plants_seraphis_01:
+  belarusian: "Серафіс"
+itfo_plants_siren:
+  belarusian: "Валасы сырэны"
+itfo_plants_stoneroot_01:
+  belarusian: "Каменны корань"
+itfo_plants_stoneroot_02:
+  belarusian: "Драконаў корань"
+itfo_plants_towerwood_01:
+  belarusian: "Насеньне вежавага дуба"
+itfo_plants_trollbane:
+  belarusian: "Тролебойная крапіва"
+itfo_plants_trollberrys_01:
+  belarusian: "Пасьлён тролей"
+itfo_plants_velayis_01:
+  belarusian: "Велаіс"
+itfo_plants_widow:
+  belarusian: "Удовін вэлюм"
+itfo_potato:
+  belarusian: "Бульба"
+itfo_potion_beer:
+  belarusian: "Піва"
+itfo_potion_booze:
+  belarusian: "Рысавы шнапс"
+itfo_potion_dex_01:
+  belarusian: "Эсэнцыя спрыту"
+itfo_potion_dex_01_description:
+  belarusian: "Зельле, якое назаўсёды павялічвае спрыт."
+itfo_potion_dex_02:
+  belarusian: "Экстракт спрыту"
+itfo_potion_dex_02_description:
+  belarusian: "Зельле, якое назаўсёды павялічвае спрыт."
+itfo_potion_dex_03:
+  belarusian: "Эліксір спрыту"
+itfo_potion_dex_03_description:
+  belarusian: "Зельле, якое назаўсёды павялічвае спрыт."
+itfo_potion_elixier:
+  belarusian: "Эліксір"
+itfo_potion_elixier_egg:
+  belarusian: "Зельле паўзуна"
+itfo_potion_haste_01:
+  belarusian: "Зельле шпаркасьці"
+itfo_potion_haste_02:
+  belarusian: "Зельле імклівасьці"
+itfo_potion_haste_03:
+  belarusian: "Зельле паскарэньня"
+itfo_potion_health_01:
+  belarusian: "Эсэнцыя лячэньня"
+itfo_potion_health_02:
+  belarusian: "Экстракт лячэньня"
+itfo_potion_health_03:
+  belarusian: "Эліксір лячэньня"
+itfo_potion_health_perma_01:
+  belarusian: "Эсэнцыя жыцьця"
+itfo_potion_health_perma_01_description:
+  belarusian: "Зельле, што назаўсёды павялічвае максымальнае здароўе."
+itfo_potion_health_perma_02:
+  belarusian: "Экстракт жыцьця"
+itfo_potion_health_perma_02_description:
+  belarusian: "Зельле, што назаўсёды павялічвае максымальнае здароўе."
+itfo_potion_health_perma_03:
+  belarusian: "Эліксір жыцьця"
+itfo_potion_health_perma_03_description:
+  belarusian: "Зельле, што назаўсёды павялічвае максымальнае здароўе."
+itfo_potion_health_quick:
+  belarusian: "Зельле хуткага лячэньня"
+itfo_potion_mana_01:
+  belarusian: "Эсэнцыя магічнай энэргіі"
+itfo_potion_mana_02:
+  belarusian: "Экстракт магічнай энэргіі"
+itfo_potion_mana_03:
+  belarusian: "Эліксір магічнай энэргіі"
+itfo_potion_mana_perma_01:
+  belarusian: "Эсэнцыя духу"
+itfo_potion_mana_perma_01_description:
+  belarusian: "Зельле, што назаўсёды павялічвае максымальную ману."
+itfo_potion_mana_perma_02:
+  belarusian: "Экстракт духу"
+itfo_potion_mana_perma_02_description:
+  belarusian: "Зельле, што назаўсёды павялічвае максымальную ману."
+itfo_potion_mana_perma_03:
+  belarusian: "Эліксір духу"
+itfo_potion_mana_perma_03_description:
+  belarusian: "Зельле, што назаўсёды павялічвае максымальную ману."
+itfo_potion_master_01:
+  belarusian: "Зельле магутнасьці"
+itfo_potion_master_01_description:
+  belarusian: "Зельле, што назаўсёды павялічвае сілу і спрыт."
+itfo_potion_master_02:
+  belarusian: "Зельле вяршэнства"
+itfo_potion_master_02_description:
+  belarusian: "Зельле, што назаўсёды павялічвае сілу і спрыт."
+itfo_potion_orcmedicine:
+  belarusian: "Аркскія лекі"
+itfo_potion_specialwater:
+  belarusian: "Магічная вада"
+itfo_potion_strength_01:
+  belarusian: "Эсэнцыя сілы"
+itfo_potion_strength_01_description:
+  belarusian: "Зельле, якое назаўсёды павялічвае сілу."
+itfo_potion_strength_02:
+  belarusian: "Экстракт сілы"
+itfo_potion_strength_02_description:
+  belarusian: "Зельле, якое назаўсёды павялічвае сілу."
+itfo_potion_strength_03:
+  belarusian: "Эліксір сілы"
+itfo_potion_strength_03_description:
+  belarusian: "Зельле, якое назаўсёды павялічвае сілу."
+itfo_potion_strongbeer:
+  belarusian: "Моцнае піва"
+itfo_potion_strongbeer_magic_ee:
+  belarusian: "Зорка Ўсходу"
+itfo_potion_strongbeer_magic_ee_description:
+  belarusian: "Асьвяжальнае піва з далёкага цёплага краю."
+itfo_potion_water_01:
+  belarusian: "Вада"
+itfo_potion_wine:
+  belarusian: "Віно"
+itfo_rice:
+  belarusian: "Рыс"
+itfo_sausage:
+  belarusian: "Каўбаса"
+itfo_seaforestbrew:
+  belarusian: "Варыва «Марскі лес»"
+itfo_soup:
+  belarusian: "Поліўка з карэньняў"
+itfo_syrarecipe:
+  belarusian: "Баронская поліўка Сыры"
+itfo_whitemeat:
+  belarusian: "Сырое белае мяса"
+itfo_wineberrys_01:
+  belarusian: "Вінаград"
+itke_abandonedgallery_01:
+  belarusian: "Ключ ад галерэі"
+itke_abandonedgallery_01_description:
+  belarusian: "Адчыняе Вольную шахту."
+itke_abandonedmine_01:
+  belarusian: "Ключ ад Закінутай шахты"
+itke_abandonedmine_01_description:
+  belarusian: "Ключ ад Закінутай шахты."
+itke_banditcell:
+  belarusian: "Ключ ад камэры"
+itke_banditcell_description:
+  belarusian: "Ад камэры ў лёхах Старога лягера."
+itke_berg_01:
+  belarusian: "Ключ ад скрыні"
+itke_berg_01_description:
+  belarusian: "Ключ ад скрыні з горнай крэпасьці."
+itke_brass:
+  belarusian: "Латунны ключ"
+itke_captainship:
+  belarusian: "Ключ ад капітанскай каюты"
+itke_captainship_description:
+  belarusian: "З разьбітага карабля."
+itke_cavalorn_01:
+  belarusian: "Ключ Каваларна"
+itke_cavalorn_01_description:
+  belarusian: "Ключ Каваларна."
+itke_cellarcages_01:
+  belarusian: "Ключ ад склепу"
+itke_cellarcages_01_description:
+  belarusian: "З Горнай крэпасьці."
+itke_dungeonkey:
+  belarusian: "Ключ ад лёху"
+itke_dungeonkey_description:
+  belarusian: "Ключ ад турмы."
+itke_firemagesroom:
+  belarusian: "Ключ ад пакояў магаў Агню"
+itke_firemagesroom_description:
+  belarusian: "Ключ магаў Агню."
+itke_fiskstorage:
+  belarusian: "Ключ ад кладоўкі Фіска"
+itke_fiskstorage_description:
+  belarusian: "Ад кладоўкі Фіска."
+itke_focus_04:
+  belarusian: "Ключ"
+itke_focus_04_description:
+  belarusian: "Ключ з руінаў кляштара."
+itke_focus_05:
+  belarusian: "Ключ"
+itke_focus_05_description:
+  belarusian: "Ключ з каменнага кола."
+itke_freemine:
+  belarusian: "Ключ"
+itke_freemine_description:
+  belarusian: "Ключ ад Вольнай шахты."
+itke_gold:
+  belarusian: "Залаты ключ"
+itke_gomez_01:
+  belarusian: "Ключ Гомэза"
+itke_gomez_01_description:
+  belarusian: "Ключ Гомэза."
+itke_gomezcastlemaster:
+  belarusian: "Галоўны ключ Гомэза"
+itke_gomezcastlemaster_description:
+  belarusian: "Адчыняе ўсе дзьверы ў замку."
+itke_graveyardlever:
+  belarusian: "Аркскі рычаг"
+itke_graveyardlever_description:
+  belarusian: "Рычаг."
+itke_grey:
+  belarusian: "Шэры ключ"
+itke_kalom_01:
+  belarusian: "Ключ ад лябараторыі"
+itke_kalom_01_description:
+  belarusian: "Ключ ад лябараторыі Калома."
+itke_leedoor:
+  belarusian: "Ключ Лі"
+itke_leedoor_description:
+  belarusian: "Ад пячоры наймітаў."
+itke_lockpick:
+  belarusian: "Адмычка"
+itke_lockpick_description:
+  belarusian: "Безь яе ня ўправіцца ніводзін злодзей."
+itke_lootcage_01:
+  belarusian: "Ключ ад Зоны абмену"
+itke_lootcage_01_description:
+  belarusian: "Ад павеці ў Зоне абмену."
+itke_merchantcellardoor:
+  belarusian: "Ключ Сантына"
+itke_merchantcellardoor_description:
+  belarusian: "Ад уваходу ў замкавы склеп."
+itke_om_02:
+  belarusian: "Ключ ад скрыні (Аарон)"
+itke_om_02_description:
+  belarusian: "Ключ Аарона."
+itke_om_03:
+  belarusian: "Ключ ад скрыні"
+itke_om_03_description:
+  belarusian: "Ад кладоўкі ў Старой шахце."
+itke_orcgraveyard:
+  belarusian: "Ключ ад аркскіх могілак"
+itke_orcgraveyard_description:
+  belarusian: "Сабраны ключ з аркскіх могілак."
+itke_orcgraveyardpiece_01:
+  belarusian: "Палова ключа"
+itke_orcgraveyardpiece_01_description:
+  belarusian: "Частка старога ключа."
+itke_orcgraveyardpiece_02:
+  belarusian: "Палова ключа"
+itke_orcgraveyardpiece_02_description:
+  belarusian: "Частка старога ключа."
+itke_quentin_01:
+  belarusian: "Ключ ад пячоры з нарабаваным"
+itke_quentin_01_description:
+  belarusian: "Адчыняе дзьверы ў лягер разбойнікаў."
+itke_raventower:
+  belarusian: "Ключ ад вежы Крумкача"
+itke_raventower_description:
+  belarusian: "Ключ ад вежы Крумкача."
+itke_ricelord_01:
+  belarusian: "Ключ Рысавага Лорда"
+itke_ricelord_01_description:
+  belarusian: "Ключ Рысавага Лорда."
+itke_smith_01:
+  belarusian: "Жалезны ключ"
+itke_smith_01_description:
+  belarusian: "Ад збраёўні ў замку."
+itke_storage_01:
+  belarusian: "Ключ ад склада"
+itke_storage_01_description:
+  belarusian: "Ад склада ў склепе."
+itke_sunkentower:
+  belarusian: "Ключ ад скрыні"
+itke_sunkentower_description:
+  belarusian: "З Затопленай вежы."
+itke_taverndoor:
+  belarusian: "Ключ ад карчмы"
+itke_taverndoor_description:
+  belarusian: "Ад карчмы Новага лягера."
+itke_tower_01:
+  belarusian: "Ключ ад разбуранай вежы"
+itke_tower_01_description:
+  belarusian: "Ад дзьвярэй у разбуранай вежы Старога лягера."
+itke_white:
+  belarusian: "Белы ключ"
+itls_torch:
+  belarusian: "Паходня"
+itls_torchburned:
+  belarusian: "Паходня (выкарыстаная)"
+itls_torchburning:
+  belarusian: "Паходня (запаленая)"
+itls_torchfirespit:
+  belarusian: "Паходня (для выдзьмуваньня агню)"
+itmi_alchemy_alcohol_01:
+  belarusian: "Чысты сьпірт"
+itmi_alchemy_flask:
+  belarusian: "Лябараторная колба"
+itmi_alchemy_ink:
+  belarusian: "Чарніла"
+itmi_alchemy_moleratlubric_01:
+  belarusian: "Тлушч кротапацука"
+itmi_alchemy_quicksilver_01:
+  belarusian: "Ртуць"
+itmi_alchemy_salt_01:
+  belarusian: "Соль"
+itmi_alchemy_sulphur_01:
+  belarusian: "Сера"
+itmi_alchemy_syranoil_01:
+  belarusian: "Сырыйскі алей"
+itmi_candle_01:
+  belarusian: "Сьвечка"
+itmi_coop:
+  belarusian: "Драўляная лыжка"
+itmi_hammer:
+  belarusian: "Молат"
+itmi_inscription_parchment:
+  belarusian: "Пэргамэнт"
+itmi_joint_01:
+  belarusian: "Зялёны паслушнік"
+itmi_joint_02:
+  belarusian: "Паўночная цемра"
+itmi_joint_03:
+  belarusian: "Покліч сну"
+itmi_judgehat:
+  belarusian: "Капялюш судзьдзі"
+itmi_lute:
+  belarusian: "Лютня"
+itmi_oldcoin_01:
+  belarusian: "Манэта"
+itmi_orenugget:
+  belarusian: "Самародак руды"
+itmi_recruitjoint:
+  belarusian: "Самакруткі для капачоў"
+itmi_smith_1h_axe_01:
+  belarusian: "Нявострая сякера"
+itmi_smith_1h_axe_02:
+  belarusian: "Нявостры Чарапалом"
+itmi_smith_1h_axe_hatchet_01:
+  belarusian: "Нявострая сякерка"
+itmi_smith_1h_axe_old_01:
+  belarusian: "Нявострая паношаная сякера"
+itmi_smith_1h_axe_sickle_01:
+  belarusian: "Нявостры серп"
+itmi_smith_1h_mace_01:
+  belarusian: "Нешліфаваны моргенштэрн"
+itmi_smith_1h_mace_02:
+  belarusian: "Нешліфаваная шыпастая булава"
+itmi_smith_1h_mace_03:
+  belarusian: "Нешліфаванае Джала крывамухі"
+itmi_smith_1h_mace_04:
+  belarusian: "Нешліфаваны Сталёвы язык"
+itmi_smith_1h_mace_light_01:
+  belarusian: "Нешліфаваная дубіна (лёгкая булава)"
+itmi_smith_1h_mace_sledgehammer_01:
+  belarusian: "Нешліфаваны кавальскі молат"
+itmi_smith_1h_mace_war_01:
+  belarusian: "Нешліфаваная булава"
+itmi_smith_1h_mace_war_02:
+  belarusian: "Нешліфаваная сталёвая булава"
+itmi_smith_1h_mace_war_03:
+  belarusian: "Нешліфаваны Камнекрух"
+itmi_smith_1h_mace_warhammer_02:
+  belarusian: "Нешліфаваны баявы молат"
+itmi_smith_1h_sword_01:
+  belarusian: "Нявостры грубы меч"
+itmi_smith_1h_sword_02:
+  belarusian: "Нявостры Меч правасудзьдзя"
+itmi_smith_1h_sword_03:
+  belarusian: "Нявостры меч стражніка"
+itmi_smith_1h_sword_04:
+  belarusian: "Нявостры баявы меч"
+itmi_smith_1h_sword_05:
+  belarusian: "Нявостры ваенны меч"
+itmi_smith_1h_sword_bastard_02:
+  belarusian: "Нявостры Мясьнік"
+itmi_smith_1h_sword_broad_01:
+  belarusian: "Нявостры палаш"
+itmi_smith_1h_sword_broad_02:
+  belarusian: "Нявостры Прысуд воіна"
+itmi_smith_1h_sword_long_01:
+  belarusian: "Нявостры доўгі меч"
+itmi_smith_1h_sword_scythe_01:
+  belarusian: "Нявостры Рэзак"
+itmi_smith_1h_sword_short_01:
+  belarusian: "Нявостры кароткі меч"
+itmi_smith_1h_sword_short_02:
+  belarusian: "Нявостры Абаронца селяніна"
+itmi_smith_1h_sword_short_03:
+  belarusian: "Нявостры Укус цікуна"
+itmi_smith_1h_sword_short_04:
+  belarusian: "Нявостры Шып ранаў"
+itmi_smith_1h_sword_short_05:
+  belarusian: "Нявострая Дысцыпліна капача"
+itmi_smith_2h_axe_heavy_02:
+  belarusian: "Нявостры Голас воіна"
+itmi_smith_2h_axe_light_01:
+  belarusian: "Нявострая лёгкая баявая сякера"
+itmi_smith_2h_axe_light_02:
+  belarusian: "Нявостры Удар грому"
+itmi_smith_2h_axe_old_02:
+  belarusian: "Нявостры Жнец крыві"
+itmi_smith_2h_axe_pickaxe:
+  belarusian: "Нявострая кірка"
+itmi_smith_2h_sword_01:
+  belarusian: "Нявостры двухручнік"
+itmi_smith_2h_sword_heavy_01:
+  belarusian: "Нявостры цяжкі двухручнік"
+itmi_smith_2h_sword_light_01:
+  belarusian: "Нявостры лёгкі двухручнік"
+itmi_smith_2h_sword_light_02:
+  belarusian: "Нявостры Клінок ахоўніка"
+itmi_smith_2h_sword_light_03:
+  belarusian: "Нявостры Клінок найміта"
+itmi_smith_blade_arming:
+  belarusian: "Прамы клінок"
+itmi_smith_blade_flamberge:
+  belarusian: "Клінок флямбэрга"
+itmi_smith_blade_great:
+  belarusian: "Вялікі клінок"
+itmi_smith_blade_long:
+  belarusian: "Доўгі клінок"
+itmi_smith_blade_short:
+  belarusian: "Кароткі клінок"
+itmi_smith_blade_sickle:
+  belarusian: "Сярпасты клінок"
+itmi_smith_blade_singleedge:
+  belarusian: "Аднабокі клінок"
+itmi_smith_gold:
+  belarusian: "Золата"
+itmi_smith_head_battleaxe:
+  belarusian: "Лязо баявой сякеры"
+itmi_smith_head_broadaxe:
+  belarusian: "Лязо шырокай сякеры"
+itmi_smith_head_club:
+  belarusian: "Біла дубіны"
+itmi_smith_head_fledged:
+  belarusian: "Біла пернача"
+itmi_smith_head_greatbattleaxe:
+  belarusian: "Лязо вялікай баявой сякеры"
+itmi_smith_head_hammer:
+  belarusian: "Біла молата"
+itmi_smith_head_morningstar:
+  belarusian: "Біла моргенштэрна"
+itmi_smith_head_pickaxe:
+  belarusian: "Лязо кіркі"
+itmi_smith_head_poleaxe:
+  belarusian: "Лязо бярдыша"
+itmi_smith_head_scythe:
+  belarusian: "Лязо касы"
+itmi_smith_head_warhammer:
+  belarusian: "Біла баявога молата"
+itmi_smith_intermediate_blade_arming:
+  belarusian: "Негартаваны прамы клінок"
+itmi_smith_intermediate_blade_flamberge:
+  belarusian: "Негартаваны клінок флямбэрга"
+itmi_smith_intermediate_blade_great:
+  belarusian: "Негартаваны вялікі клінок"
+itmi_smith_intermediate_blade_long:
+  belarusian: "Негартаваны доўгі клінок"
+itmi_smith_intermediate_blade_short:
+  belarusian: "Негартаваны кароткі клінок"
+itmi_smith_intermediate_blade_sickle:
+  belarusian: "Негартаваны сярпасты клінок"
+itmi_smith_intermediate_blade_singleedge:
+  belarusian: "Негартаваны аднабокі клінок"
+itmi_smith_intermediate_head_battleaxe:
+  belarusian: "Негартаванае лязо баявой сякеры"
+itmi_smith_intermediate_head_broadaxe:
+  belarusian: "Негартаванае лязо шырокай сякеры"
+itmi_smith_intermediate_head_club:
+  belarusian: "Негартаванае біла дубіны"
+itmi_smith_intermediate_head_fledged:
+  belarusian: "Негартаванае біла пернача"
+itmi_smith_intermediate_head_greatbattleaxe:
+  belarusian: "Негартаванае лязо вялікай баявой сякеры"
+itmi_smith_intermediate_head_hammer:
+  belarusian: "Негартаванае біла молата"
+itmi_smith_intermediate_head_morningstar:
+  belarusian: "Негартаванае біла моргенштэрна"
+itmi_smith_intermediate_head_pickaxe:
+  belarusian: "Негартаванае лязо кіркі"
+itmi_smith_intermediate_head_poleaxe:
+  belarusian: "Негартаванае лязо бярдыша"
+itmi_smith_intermediate_head_scythe:
+  belarusian: "Негартаванае лязо касы"
+itmi_smith_intermediate_head_warhammer:
+  belarusian: "Негартаванае біла баявога молата"
+itmi_smith_iron:
+  belarusian: "Жалеза"
+itmi_smith_ironwood:
+  belarusian: "Жалезнае дрэва"
+itmi_smith_leatherstraps:
+  belarusian: "Скураныя рамяні"
+itmi_smith_oak:
+  belarusian: "Дубовая драўніна"
+itmi_smith_obsidian:
+  belarusian: "Абсыдыян"
+itmi_smith_petrifiedwood:
+  belarusian: "Скамянелая драўніна"
+itmi_smith_ruby:
+  belarusian: "Рубін"
+itmi_smith_steel:
+  belarusian: "Сталь"
+itmi_smith_swordblade:
+  belarusian: "Клінок"
+itmi_smith_swordbladehot:
+  belarusian: "Распалены клінок"
+itmi_smith_swordraw:
+  belarusian: "Сырая сталь"
+itmi_smith_swordrawhot:
+  belarusian: "Распаленая сталь"
+itmi_smith_willow:
+  belarusian: "Вербавая драўніна"
+itmi_specialjoint:
+  belarusian: "Покліч сну (асаблівы)"
+itmi_specialjoint_description:
+  belarusian: "Вельмі асаблівая самакрутка… Ад такой у кагосьці напэўна будуць відзежы."
+itmi_stomper:
+  belarusian: "Таўкач для балотніку"
+itmi_stuff_alarmhorn:
+  belarusian: "Рог"
+itmi_stuff_amphore_01:
+  belarusian: "Амфара"
+itmi_stuff_barbknife_01:
+  belarusian: "Брытва"
+itmi_stuff_brush:
+  belarusian: "Шчотка"
+itmi_stuff_candlestick_01:
+  belarusian: "Падсьвечнік"
+itmi_stuff_cup_01:
+  belarusian: "Кубак"
+itmi_stuff_cup_02:
+  belarusian: "Келіх"
+itmi_stuff_gearwheel_01:
+  belarusian: "Шасьцярня"
+itmi_stuff_gearwheel_01_description:
+  belarusian: "Спраўная шасьцярня."
+itmi_stuff_idologront_01:
+  belarusian: "Статуя"
+itmi_stuff_idolsleeper_01:
+  belarusian: "Фігурка"
+itmi_stuff_idolsleeper_01_description:
+  belarusian: "Маленькая фігурка."
+itmi_stuff_mug_01:
+  belarusian: "Збан"
+itmi_stuff_pan_01:
+  belarusian: "Патэльня"
+itmi_stuff_pipe_01:
+  belarusian: "Люлька"
+itmi_stuff_plate_01:
+  belarusian: "Талерка"
+itmi_stuff_silverware_01:
+  belarusian: "Сталовыя прыборы"
+itmi_urizielgem_01:
+  belarusian: "Сьветасек"
+itmi_urizielgem_01_description:
+  belarusian: "Шліфаваны камень. Пасуе ў гняздо на зброі."
+itmi_urizielgem_02:
+  belarusian: "Сьветланосец"
+itmi_urizielgem_02_description:
+  belarusian: "Шліфаваны камень. Пасуе ў гняздо на зброі."
+itmi_urizielgem_03:
+  belarusian: "Аскепак часу"
+itmi_urizielgem_03_description:
+  belarusian: "Шліфаваны камень. Пасуе ў гняздо на зброі."
+itmi_urizielgem_04:
+  belarusian: "Вока дэмана"
+itmi_urizielgem_04_description:
+  belarusian: "Шліфаваны камень. Пасуе ў гняздо на зброі."
+itmi_urizielgem_05:
+  belarusian: "Камень выгнаньня"
+itmi_urizielgem_05_description:
+  belarusian: "Шліфаваны камень. Пасуе ў гняздо на зброі."
+itmi_wedel:
+  belarusian: "Пальмавы ліст"
+itms_ashes:
+  belarusian: "Попел Ю’Бэрыёна"
+itms_ashes_description:
+  belarusian: "Астанкі Настаўніка."
+itms_axe_bran:
+  belarusian: "Сякера Брана"
+itms_axe_bran_description:
+  belarusian: "Хутчэй прылада, чым зброя."
+itms_book_innos:
+  belarusian: "Дар багоў"
+itms_book_innos_description:
+  belarusian: "Кніга пра багоў і іх магію."
+itms_book_watermages:
+  belarusian: "Старыя шляхі друідаў"
+itms_demonprank:
+  belarusian: "Удар дэмана"
+itms_draxhunterknife:
+  belarusian: "Паляўнічы нож"
+itms_draxhunterknife_description:
+  belarusian: "Дагледжаны паляўнічы нож; ля асновы ляза выдрапана імя «Дракс»."
+itms_explosionbarrel:
+  belarusian: "Выбуховая бочка"
+itms_explosionbarrel_description:
+  belarusian: "Па самыя краі напоўненая магічнай рудой."
+itms_explosionscroll:
+  belarusian: "Выбух"
+itms_explosionscroll_description:
+  belarusian: "Выпускае ў цэль прамень магічнай энэргіі."
+itms_fakediggerclothes:
+  belarusian: "Падробная вопратка капача"
+itms_fakediggerclothes_description:
+  belarusian: "Хто яе носіць, таго прымаюць за капача."
+itms_focus_01:
+  belarusian: "Фокус з акіянскага ўцёсу"
+itms_focus_01_description:
+  belarusian: "Старажытны крышталь, што зьбірае і канцэнтруе магічную энэргію."
+itms_focus_02:
+  belarusian: "Фокус з Кан’ёна тролей"
+itms_focus_02_description:
+  belarusian: "Старажытны крышталь, што зьбірае і канцэнтруе магічную энэргію."
+itms_focus_03:
+  belarusian: "Фокус з Горнай крэпасьці"
+itms_focus_03_description:
+  belarusian: "Старажытны крышталь, што зьбірае і канцэнтруе магічную энэргію."
+itms_focus_04:
+  belarusian: "Фокус з Руінаў кляштара"
+itms_focus_04_description:
+  belarusian: "Старажытны крышталь, што зьбірае і канцэнтруе магічную энэргію."
+itms_focus_05:
+  belarusian: "Фокус з Каменнага кола"
+itms_focus_05_description:
+  belarusian: "Старажытны крышталь, што зьбірае і канцэнтруе магічную энэргію."
+itms_glossary:
+  belarusian: "Даведнік"
+itms_lightbringer:
+  belarusian: "Клінок сьвятла"
+itms_plants_orcspore:
+  belarusian: "Аркская спора"
+itms_remedy:
+  belarusian: "Лекі"
+itms_remedy_description:
+  belarusian: "Дапамагае загойваць пераломы і лячыць раны."
+itms_scavengerwhistle:
+  belarusian: "Сьвісток для сьцярвятніка"
+itms_scavengerwhistle_description:
+  belarusian: "Кліча прыручанага сьцярвятніка."
+itms_scroll_inextremo:
+  belarusian: "Пра канцэрт"
+itms_scroll_loveinterest:
+  belarusian: "Ліст капача"
+itms_scroll_loveinterest_2:
+  belarusian: "Ліст капача"
+itms_scroll_lovestoryfogtower:
+  belarusian: "Малюнак Туманнай вежы"
+itms_scroll_lovestorywomen:
+  belarusian: "Малюнак жанчыны"
+itms_scroll_oldrecipe_description:
+  belarusian: "Пацёрты. Прачытаць можна толькі часткова."
+itms_scroll_painterscave:
+  belarusian: "Цыдулка мастака"
+itms_scroll_serialkiller:
+  belarusian: "Дзіўная цыдулка"
+itms_scroll_syrarecipe_description:
+  belarusian: "Гэтая поліўка — толькі для стражнікаў."
+itms_scroll_toymaker:
+  belarusian: "Цыдулка цацачніка"
+itms_scroll_weapondesign_description:
+  belarusian: "Чарцёж магутнай зброі."
+itms_scroll_womensrevenge:
+  belarusian: "Цыдулка жанчыны"
+itms_spellblade:
+  belarusian: "Клінок выгнаньня"
+itms_stonesketch:
+  belarusian: "Эскіз Стоўна"
+itms_stonesketch_description:
+  belarusian: "Эскіз ключа ад камэры. Служыць узорам."
+itms_sunkentowerstone_01:
+  belarusian: "Камень вежы I"
+itms_sunkentowerstone_02:
+  belarusian: "Камень вежы II"
+itms_timeblade:
+  belarusian: "Клінок часу"
+itms_toymaker_000:
+  belarusian: "Драўляная цацка"
+itms_toymaker_001:
+  belarusian: "Драўляная цацка"
+itms_toymaker_005:
+  belarusian: "Драўляная цацка"
+itms_toymaker_007:
+  belarusian: "Драўляная цацка"
+itms_toymaker_009:
+  belarusian: "Драўляная цацка"
+itms_toymaker_013:
+  belarusian: "Драўляная цацка"
+itms_uriziel:
+  belarusian: "Дзіўны меч"
+itms_uriziel_description:
+  belarusian: "Магутны клінок. Відаць, нешта важнае."
+itms_winch:
+  belarusian: "Зьняты калаўрот"
+itms_worldsplitter:
+  belarusian: "Сякач сьветаў"
+itmw_1h_axe_01:
+  belarusian: "Сякера"
+itmw_1h_axe_02:
+  belarusian: "Чарапалом"
+itmw_1h_axe_03:
+  belarusian: "Костакрух"
+itmw_1h_axe_bran:
+  belarusian: "Сякера зь сінім тапарышчам"
+itmw_1h_axe_bran_description:
+  belarusian: "Мае сьляды бітваў і крыві."
+itmw_1h_axe_cord:
+  belarusian: "Сякач Корда"
+itmw_1h_axe_hatchet_01:
+  belarusian: "Сякерка"
+itmw_1h_axe_lares:
+  belarusian: "Сякера Ларэса"
+itmw_1h_axe_lares_description:
+  belarusian: "Надзейная і сьмяротная ва ўмелых руках."
+itmw_1h_axe_old_01:
+  belarusian: "Паношаная сякера"
+itmw_1h_axe_sickle_01:
+  belarusian: "Серп"
+itmw_1h_axe_silas:
+  belarusian: "Сякера Сайласа"
+itmw_1h_axe_silas_description:
+  belarusian: "Па сінім тапарышчы яе лёгка адрозьніць ад іншых сякер."
+itmw_1h_mace_01:
+  belarusian: "Моргенштэрн"
+itmw_1h_mace_02:
+  belarusian: "Шыпастая булава"
+itmw_1h_mace_02_description:
+  belarusian: "Шыпы пакідаюць вельмі паскудныя раны."
+itmw_1h_mace_03:
+  belarusian: "Джала крывамухі"
+itmw_1h_mace_04:
+  belarusian: "Сталёвы язык"
+itmw_1h_mace_club_01:
+  belarusian: "Дубіна"
+itmw_1h_mace_fortuno:
+  belarusian: "Дубіна Фартуна"
+itmw_1h_mace_lester:
+  belarusian: "Пасярэднік Лестэра"
+itmw_1h_mace_lester_description:
+  belarusian: "Ужо не аднаго зьвера паставіла на месца."
+itmw_1h_mace_light_01:
+  belarusian: "Дубіна (лёгкая булава)"
+itmw_1h_mace_nailmace_01:
+  belarusian: "Дубіна зь цьвікамі"
+itmw_1h_mace_namib:
+  belarusian: "Дубіна Наміба"
+itmw_1h_mace_orun:
+  belarusian: "Дубіна Оруна"
+itmw_1h_mace_poker_01:
+  belarusian: "Качарга"
+itmw_1h_mace_sledgehammer_01:
+  belarusian: "Кавальскі молат"
+itmw_1h_mace_war_01:
+  belarusian: "Булава"
+itmw_1h_mace_war_02:
+  belarusian: "Сталёвая булава"
+itmw_1h_mace_war_02_description:
+  belarusian: "Мала што ўстоіць перад яе сілай."
+itmw_1h_mace_war_03:
+  belarusian: "Камнекрух"
+itmw_1h_mace_war_03_description:
+  belarusian: "Зроблены, каб крышыць і камяні, і чарапы."
+itmw_1h_mace_war_04:
+  belarusian: "Разьбівальнік сэрцаў"
+itmw_1h_mace_warhammer_01:
+  belarusian: "Аркскі молат"
+itmw_1h_mace_warhammer_01_description:
+  belarusian: "Ідэальны супраць оркаў."
+itmw_1h_mace_warhammer_02_description:
+  belarusian: "Выкаваная пагібель."
+itmw_1h_mace_warhammer_03:
+  belarusian: "Божы молат"
+itmw_1h_mace_warhammer_03_description:
+  belarusian: "Нават багі ня ўдараць мацней."
+itmw_1h_sword_01:
+  belarusian: "Грубы меч"
+itmw_1h_sword_02:
+  belarusian: "Меч правасудзьдзя"
+itmw_1h_sword_03:
+  belarusian: "Меч стражніка"
+itmw_1h_sword_04:
+  belarusian: "Баявы меч"
+itmw_1h_sword_05:
+  belarusian: "Ваенны меч"
+itmw_1h_sword_arto:
+  belarusian: "Меч Арты"
+itmw_1h_sword_arto_description:
+  belarusian: "Тонкі сьмяротны клінок."
+itmw_1h_sword_bastard_01:
+  belarusian: "Іржавы паўтаручнік"
+itmw_1h_sword_bastard_02:
+  belarusian: "Мясьнік"
+itmw_1h_sword_bastard_03:
+  belarusian: "Кат"
+itmw_1h_sword_bastard_04:
+  belarusian: "Меч берсэрка"
+itmw_1h_sword_bastard_04_description:
+  belarusian: "Яго яшчэ называюць Забойцам оркаў"
+itmw_1h_sword_broad_01:
+  belarusian: "Палаш"
+itmw_1h_sword_broad_01_description:
+  belarusian: "Простая работа, але надзейны ў баі."
+itmw_1h_sword_broad_02:
+  belarusian: "Прысуд воіна"
+itmw_1h_sword_broad_03:
+  belarusian: "Шэпт буры"
+itmw_1h_sword_broad_04:
+  belarusian: "Рука стражніка"
+itmw_1h_sword_kalom:
+  belarusian: "Меч Калома"
+itmw_1h_sword_kalom_description:
+  belarusian: "Багата аздоблены клінок."
+itmw_1h_sword_lightguard_01:
+  belarusian: "Меч лёгкага стражніка"
+itmw_1h_sword_lightguard_01_description:
+  belarusian: "Верны спадарожнік стражнікаў."
+itmw_1h_sword_long_01:
+  belarusian: "Доўгі меч"
+itmw_1h_sword_long_02:
+  belarusian: "Меч страху"
+itmw_1h_sword_long_03:
+  belarusian: "Меч нянавісьці"
+itmw_1h_sword_long_04:
+  belarusian: "Меч перамогі"
+itmw_1h_sword_long_05:
+  belarusian: "Меч сьмерці"
+itmw_1h_sword_old_01:
+  belarusian: "Іржавы меч"
+itmw_1h_sword_old_02:
+  belarusian: "Стары меч"
+itmw_1h_sword_paw:
+  belarusian: "Удар Поў"
+itmw_1h_sword_qa:
+  belarusian: "Меч Alkimia"
+itmw_1h_sword_raven:
+  belarusian: "Права Крумкача"
+itmw_1h_sword_raven_description:
+  belarusian: "Кожны ўдар — няўмольнае правасудзьдзе."
+itmw_1h_sword_scar:
+  belarusian: "Меч Шрама"
+itmw_1h_sword_scar_description:
+  belarusian: "Гэты клінок пакаштаваў шмат крыві."
+itmw_1h_sword_scythe_01:
+  belarusian: "Рэзак"
+itmw_1h_sword_short_01:
+  belarusian: "Кароткі меч"
+itmw_1h_sword_short_02:
+  belarusian: "Абаронца селяніна"
+itmw_1h_sword_short_03:
+  belarusian: "Укус цікуна"
+itmw_1h_sword_short_04:
+  belarusian: "Шып ранаў"
+itmw_1h_sword_short_05:
+  belarusian: "Дысцыпліна капача"
+itmw_1h_torch:
+  belarusian: "Паходня"
+itmw_2h_axe_gorn:
+  belarusian: "Помста Горна"
+itmw_2h_axe_gorn_description:
+  belarusian: "У руках майстра наносіць жудасныя раны."
+itmw_2h_axe_heavy_01:
+  belarusian: "Вайсковая сякера"
+itmw_2h_axe_heavy_02:
+  belarusian: "Голас воіна"
+itmw_2h_axe_heavy_03:
+  belarusian: "Кулак варвара"
+itmw_2h_axe_heavy_04:
+  belarusian: "Кулак троля"
+itmw_2h_axe_lee:
+  belarusian: "Сякера Лі"
+itmw_2h_axe_lee_description:
+  belarusian: "Цяжкая і грозная."
+itmw_2h_axe_light_01:
+  belarusian: "Лёгкая баявая сякера"
+itmw_2h_axe_light_02:
+  belarusian: "Удар грому"
+itmw_2h_axe_light_03:
+  belarusian: "Разгром"
+itmw_2h_axe_old_01:
+  belarusian: "Старая баявая сякера"
+itmw_2h_axe_old_02:
+  belarusian: "Жнец крыві"
+itmw_2h_axe_old_03:
+  belarusian: "Стары судзьдзя"
+itmw_2h_axe_orc_01:
+  belarusian: "Круш Пах"
+itmw_2h_axe_orc_01_description:
+  belarusian: "Простая, цяжкая і жорстка дзейсная."
+itmw_2h_axe_orc_01_vorc:
+  belarusian: "Круш Пах"
+itmw_2h_axe_orc_02:
+  belarusian: "Круш Ур-Рок"
+itmw_2h_axe_orc_02_description:
+  belarusian: "Ідэальная, каб пакідаць глыбокія рваныя раны."
+itmw_2h_axe_orc_02_vorc:
+  belarusian: "Круш УрРок"
+itmw_2h_axe_orc_03:
+  belarusian: "Круш Агаш"
+itmw_2h_axe_orc_03_description:
+  belarusian: "Цяжкая і непахісная — расколвае плоць, як дровы."
+itmw_2h_axe_orc_03_vorc:
+  belarusian: "Круш Агаш"
+itmw_2h_axe_orc_04:
+  belarusian: "Круш Брок-Дар"
+itmw_2h_axe_orc_04_description:
+  belarusian: "Нішчыўная ў руках орка."
+itmw_2h_axe_orc_04_vorc:
+  belarusian: "Круш БрокДар"
+itmw_2h_axe_orik:
+  belarusian: "Сякера Орыка"
+itmw_2h_axe_pickaxe:
+  belarusian: "Кірка"
+itmw_2h_axe_torlof:
+  belarusian: "Сякера Торлафа"
+itmw_2h_mace_orc_01:
+  belarusian: "Круш Каррок"
+itmw_2h_mace_orc_01_description:
+  belarusian: "Спалучае грубую сілу зь бязьлітасным разбурэньнем."
+itmw_2h_mace_orc_01_vorc:
+  belarusian: "Круш Каррок"
+itmw_2h_scepter_skeletonmage:
+  belarusian: "Скіпэтар мага"
+itmw_2h_staff_01:
+  belarusian: "Баявы посах"
+itmw_2h_staff_02:
+  belarusian: "Посах суду"
+itmw_2h_staff_03:
+  belarusian: "Посах жраца"
+itmw_2h_staff_light:
+  belarusian: "Посах сьвятла"
+itmw_2h_staff_orc:
+  belarusian: "Грахтнакк"
+itmw_2h_staff_orc_vorc:
+  belarusian: "Грахтнакк"
+itmw_2h_staff_scepter:
+  belarusian: "Скіпэтар"
+itmw_2h_staff_ulumulu:
+  belarusian: "Улу-Мулу"
+itmw_2h_staff_ulumulu_description:
+  belarusian: "Штандар штандараў."
+itmw_2h_staff_unorc:
+  belarusian: "Ша-Ба-Накк"
+itmw_2h_sword_01:
+  belarusian: "Двухручнік"
+itmw_2h_sword_02:
+  belarusian: "Клінок героя"
+itmw_2h_sword_03:
+  belarusian: "Крывавы клінок"
+itmw_2h_sword_beliar:
+  belarusian: "Кіпцюр Бэліяра"
+itmw_2h_sword_heavy_01:
+  belarusian: "Цяжкі двухручнік"
+itmw_2h_sword_heavy_02:
+  belarusian: "Сталь лютасьці"
+itmw_2h_sword_heavy_03:
+  belarusian: "Сталь гневу"
+itmw_2h_sword_heavy_04:
+  belarusian: "Сталь помсты"
+itmw_2h_sword_innos:
+  belarusian: "Гнеў Інаса"
+itmw_2h_sword_innos_description:
+  belarusian: "Выкаваны, каб чыніць суд над злом."
+itmw_2h_sword_light_01:
+  belarusian: "Лёгкі двухручнік"
+itmw_2h_sword_light_02:
+  belarusian: "Клінок ахоўніка"
+itmw_2h_sword_light_03:
+  belarusian: "Клінок найміта"
+itmw_2h_sword_light_04:
+  belarusian: "Каралеўскі клінок"
+itmw_2h_sword_light_05:
+  belarusian: "Дэманскі клінок"
+itmw_2h_sword_old_01:
+  belarusian: "Іржавы двухручнік"
+itmw_2h_sword_orc_01:
+  belarusian: "Круш Варрок"
+itmw_2h_sword_orc_01_vorc:
+  belarusian: "Круш Варрок"
+itmw_2h_sword_thorus:
+  belarusian: "Меч Торуса"
+itmw_2h_sword_thorus_description:
+  belarusian: "Цяжкі і бязьлітасны."
+itmw_2h_sword_uriziel_01:
+  belarusian: "Дзіўны меч"
+itmw_2h_sword_uriziel_01_description:
+  belarusian: "Меч Інаса."
+itmw_2h_sword_uriziel_02_description:
+  belarusian: "Калісьці надзелены боскай моццю."
+itmw_2h_sword_uriziel_03_description:
+  belarusian: "Клінок прасякнуты боскай моццю."
+itmw_2h_sword_wind:
+  belarusian: "Чырвоны вецер"
+itmw_2h_sword_wind_description:
+  belarusian: "Зубчасты клінок праразае плоць, як чырвоны парыў ветру."
+itrw_bow_diego:
+  belarusian: "Лук Дыегі"
+itrw_bow_diego_description:
+  belarusian: "Майстэрскі зроблены доўгі лук."
+itrw_bow_long_01:
+  belarusian: "Доўгі лук"
+itrw_bow_long_02:
+  belarusian: "Лук з жывапліту"
+itrw_bow_long_02_description:
+  belarusian: "З моцнага дрэва; нацягваць крыху цяжэй, чым звычайны лук."
+itrw_bow_long_03:
+  belarusian: "Вербавы лук"
+itrw_bow_long_03_description:
+  belarusian: "З гнуткага дрэва; лёгкі, нацягваецца хутка."
+itrw_bow_long_04:
+  belarusian: "Дубовы лук"
+itrw_bow_long_04_description:
+  belarusian: "Зь цяжкага дрэва, затое магутны і прабіўны."
+itrw_bow_long_05:
+  belarusian: "Ваўкадзёр"
+itrw_bow_long_06:
+  belarusian: "Ветралом"
+itrw_bow_long_07:
+  belarusian: "Вайсковы лук"
+itrw_bow_long_08:
+  belarusian: "Рагавы лук"
+itrw_bow_long_09:
+  belarusian: "Лук Німрода"
+itrw_bow_long_10:
+  belarusian: "Вербавы лук Хэны"
+itrw_bow_long_10_description:
+  belarusian: "Гнуткі і хуткі. Работа Хэны."
+itrw_bow_long_11:
+  belarusian: "Дубовы лук Хэны"
+itrw_bow_long_11_description:
+  belarusian: "Трывалая рэч. Змайстраваў Хэна."
+itrw_bow_long_12:
+  belarusian: "Лук Хэны з жалезнага дрэва"
+itrw_bow_long_12_description:
+  belarusian: "Патрабуе вялікай сілы, затое б’е яшчэ мацней. Шэдэўр Хэны."
+itrw_bow_qa:
+  belarusian: "Лук Alkimia"
+itrw_bow_small_01:
+  belarusian: "Кароткі лук"
+itrw_bow_small_02:
+  belarusian: "Лук вершніка"
+itrw_bow_small_03:
+  belarusian: "Палявы лук"
+itrw_bow_small_04:
+  belarusian: "Паляўнічы лук"
+itrw_bow_small_05:
+  belarusian: "Касьцяны лук"
+itrw_bow_war_01:
+  belarusian: "Баявы лук"
+itrw_bow_war_02:
+  belarusian: "Аркагон"
+itrw_bow_war_03:
+  belarusian: "Лук буры"
+itrw_bow_war_04:
+  belarusian: "Дэманскі лук"
+itrw_bow_war_05:
+  belarusian: "Лук сьмерці"
+itrw_bow_wolf:
+  belarusian: "Лук Воўка"
+itrw_bow_wolf_description:
+  belarusian: "Лук, годны паляўнічага."
+itrw_crossbow_01:
+  belarusian: "Лёгкі арбалет"
+itrw_crossbow_02:
+  belarusian: "Арбалет"
+itrw_crossbow_03:
+  belarusian: "Цяжкі арбалет"
+itrw_crossbow_04:
+  belarusian: "Арбалет вайны"
+itwr_book_arcanum:
+  belarusian: "Элемэнтарны арканум"
+itwr_book_artfighting:
+  belarusian: "Мастацтва бою"
+itwr_book_battle_varant_01:
+  belarusian: "Бітва за Варант. Том I"
+itwr_book_battle_varant_02:
+  belarusian: "Бітва за Варант. Том II"
+itwr_book_bestiary_01:
+  belarusian: "Бэстыярый Хорыніса I"
+itwr_book_bestiary_01_description:
+  belarusian: "Кніга пра звычайных зьвяроў."
+itwr_book_bestiary_02:
+  belarusian: "Бэстыярый Хорыніса II"
+itwr_book_bestiary_02_description:
+  belarusian: "Кніга пра ўнутраныя органы і іх уласьцівасьці."
+itwr_book_bestiary_03:
+  belarusian: "Бэстыярый Хорыніса III"
+itwr_book_bestiary_03_description:
+  belarusian: "Кніга пра натуральныя панцыры і абарону."
+itwr_book_bestiary_04:
+  belarusian: "Бэстыярый Хорыніса IV"
+itwr_book_bestiary_04_description:
+  belarusian: "Кніга пра экзатычных зьвяроў."
+itwr_book_bestiary_05:
+  belarusian: "Бэстыярый Хорыніса V"
+itwr_book_bestiary_05_description:
+  belarusian: "Кніга пра сьмяротна небясьпечных зьвяроў."
+itwr_book_chromanin_01:
+  belarusian: "Храманін 1"
+itwr_book_chromanin_02:
+  belarusian: "Храманін 2"
+itwr_book_chromanin_03:
+  belarusian: "Храманін 3"
+itwr_book_chromanin_04:
+  belarusian: "Храманін 4"
+itwr_book_chromanin_05:
+  belarusian: "Храманін 5"
+itwr_book_chromanin_06:
+  belarusian: "Храманін 6"
+itwr_book_circle_00:
+  belarusian: "Кола паслушнікаў"
+itwr_book_circle_01:
+  belarusian: "Першае Кола магіі"
+itwr_book_circle_02:
+  belarusian: "Другое Кола магіі"
+itwr_book_circle_03:
+  belarusian: "Трэцяе Кола магіі"
+itwr_book_circle_04:
+  belarusian: "Чацьвёртае Кола магіі"
+itwr_book_circle_05:
+  belarusian: "Пятае Кола магіі"
+itwr_book_circle_06:
+  belarusian: "Шостае Кола магіі"
+itwr_book_demon:
+  belarusian: "Дэманалёгія. Слугі Бэліяра"
+itwr_book_firelizards:
+  belarusian: "Пра вогненных яшчарак"
+itwr_book_firemages:
+  belarusian: "Рытуалы Ордэна Агню"
+itwr_book_gods_01:
+  belarusian: "Словы багоў. Том 1"
+itwr_book_gods_02:
+  belarusian: "Словы багоў. Том 2"
+itwr_book_gods_03:
+  belarusian: "Словы багоў. Том 3"
+itwr_book_godsgift:
+  belarusian: "Магічныя руны і рытуалы"
+itwr_book_golem_01:
+  belarusian: "Арканум Голум. Том I"
+itwr_book_golem_02:
+  belarusian: "Арканум Голум. Том II"
+itwr_book_hunt:
+  belarusian: "Паляваньне і здабыча"
+itwr_book_lyric_description:
+  belarusian: "Зборнік вершаў зь Міртаны."
+itwr_book_magicore:
+  belarusian: "Магічная руда"
+itwr_book_recipes_01:
+  belarusian: "Рэцэпты. Частка I"
+itwr_book_recipes_02:
+  belarusian: "Рэцэпты. Частка II"
+itwr_book_slave:
+  belarusian: "Дзёньнік (аркскі храм)"
+itwr_book_tales:
+  belarusian: "Кніга паданьняў"
+itwr_book_troll:
+  belarusian: "Старонка дзёньніка (паляўнічы на тролей)"
+itwr_book_true_power:
+  belarusian: "Сапраўдная моц"
+itwr_book_zombie:
+  belarusian: "Хадзячыя мерцьвякі"
+itwr_map_cliff:
+  belarusian: "Мапа шляху па скалах"
+itwr_map_focus:
+  belarusian: "Мапа камянёў-фокусаў"
+itwr_map_lighthouse:
+  belarusian: "Мапа з пазначаным маяком"
+itwr_map_newcamp:
+  belarusian: "Мапа Новага лягера"
+itwr_map_oldcamp:
+  belarusian: "Мапа Старога лягера"
+itwr_map_oldmine:
+  belarusian: "Мапа шляху да Старой шахты"
+itwr_map_oldminesc:
+  belarusian: "Мапа шляху да Старой шахты"
+itwr_map_orc:
+  belarusian: "Мапа Аркскага анкляву"
+itwr_map_swampcamp:
+  belarusian: "Мапа Балотнага лягера"
+itwr_map_temple:
+  belarusian: "Эскіз храма"
+itwr_map_temple_description:
+  belarusian: "Малюнак храма."
+itwr_map_worldcomplete:
+  belarusian: "Малюнак Аркскіх земляў"
+itwr_scroll_1h_axe_01:
+  belarusian: "Чарцёж: Сякера"
+itwr_scroll_1h_axe_02:
+  belarusian: "Чарцёж: Чарапалом"
+itwr_scroll_1h_mace_02:
+  belarusian: "Чарцёж: Шыпастая булава"
+itwr_scroll_1h_mace_03:
+  belarusian: "Чарцёж: Джала крывамухі"
+itwr_scroll_1h_mace_04:
+  belarusian: "Чарцёж: Сталёвы язык"
+itwr_scroll_1h_mace_light_01:
+  belarusian: "Чарцёж: Дубіна (лёгкая булава)"
+itwr_scroll_1h_mace_war_01:
+  belarusian: "Чарцёж: Моргенштэрн"
+itwr_scroll_1h_mace_war_02:
+  belarusian: "Чарцёж: Сталёвая булава"
+itwr_scroll_1h_mace_war_03:
+  belarusian: "Чарцёж: Камнекрух"
+itwr_scroll_1h_sword_02:
+  belarusian: "Чарцёж: Меч правасудзьдзя"
+itwr_scroll_1h_sword_bastard_02:
+  belarusian: "Чарцёж: Мясьнік"
+itwr_scroll_1h_sword_broad_01:
+  belarusian: "Чарцёж: Палаш"
+itwr_scroll_1h_sword_broad_02:
+  belarusian: "Чарцёж: Прысуд воіна"
+itwr_scroll_1h_sword_long_01:
+  belarusian: "Чарцёж: Доўгі меч"
+itwr_scroll_1h_sword_short_02:
+  belarusian: "Чарцёж: Абаронца селяніна"
+itwr_scroll_1h_sword_short_04:
+  belarusian: "Чарцёж: Шып ранаў"
+itwr_scroll_1h_sword_short_05:
+  belarusian: "Чарцёж: Дысцыпліна капача"
+itwr_scroll_2h_axe_heavy_02:
+  belarusian: "Чарцёж: Голас воіна"
+itwr_scroll_2h_axe_light_02:
+  belarusian: "Чарцёж: Удар грому"
+itwr_scroll_2h_axe_old_02:
+  belarusian: "Чарцёж: Жнец крыві"
+itwr_scroll_2h_sword_01:
+  belarusian: "Чарцёж: Двухручнік"
+itwr_scroll_2h_sword_heavy_01:
+  belarusian: "Чарцёж: Цяжкі двухручнік"
+itwr_scroll_2h_sword_light_01:
+  belarusian: "Чарцёж: Лёгкі двухручнік"
+itwr_scroll_2h_sword_light_02:
+  belarusian: "Чарцёж: Клінок ахоўніка"
+itwr_scroll_2h_sword_light_03:
+  belarusian: "Чарцёж: Клінок найміта"
+itwr_scroll_abandonminesketch:
+  belarusian: "Малюнак Закінутай шахты"
+itwr_scroll_abandonminesketch_description:
+  belarusian: "Малюнак Закінутай шахты."
+itwr_scroll_balllightning:
+  belarusian: "Надпіс: Шаравая маланка"
+itwr_scroll_bran_01:
+  belarusian: "Цыдулка з трупа на складзе карчмы"
+itwr_scroll_certificate:
+  belarusian: "Грамата (дарчая на ўласнасьць)"
+itwr_scroll_certificate_description:
+  belarusian: "Уладальнік гэтай граматы мае права на горную крэпасьць."
+itwr_scroll_crawlersoup:
+  belarusian: "Рэцэпт: Суп з паўзуна"
+itwr_scroll_cronos:
+  belarusian: "Ліст Кронаса магам Агню"
+itwr_scroll_cronos_description:
+  belarusian: "Ліст ад магаў Вады магам Агню."
+itwr_scroll_dragonsbreathstew:
+  belarusian: "Рэцэпт: Поліўка «Драконаў подых»"
+itwr_scroll_firebolt:
+  belarusian: "Надпіс: Вогненная страла"
+itwr_scroll_firerain:
+  belarusian: "Надпіс: Вогненны дождж"
+itwr_scroll_fistofwind:
+  belarusian: "Надпіс: Кулак ветру"
+itwr_scroll_heal:
+  belarusian: "Надпіс: Лячэньне"
+itwr_scroll_icebolt:
+  belarusian: "Надпіс: Ледзяная страла"
+itwr_scroll_icewave:
+  belarusian: "Надпіс: Ледзяная хваля"
+itwr_scroll_ink:
+  belarusian: "Формула: Чарніла"
+itwr_scroll_jacko_01:
+  belarusian: "Цыдулка Джэка"
+itwr_scroll_kalom:
+  belarusian: "Рэцэпт Калома"
+itwr_scroll_kalom_description:
+  belarusian: "Зельле адкрывае розум для Сьпячага."
+itwr_scroll_letter_02_description:
+  belarusian: "Калісьці на гэтым лісьце была пячатка, але яе зламалі."
+itwr_scroll_list:
+  belarusian: "Сьпіс патрэбаў Старой шахты"
+itwr_scroll_list_description:
+  belarusian: "Усё, што трэба Старой шахце."
+itwr_scroll_listnc:
+  belarusian: "Сьпіс патрэбаў Старой шахты (пашыраны)"
+itwr_scroll_listnc_description:
+  belarusian: "Усё, што трэба Старой шахце. І крыху болей…"
+itwr_scroll_meatbugsauteed:
+  belarusian: "Рэцэпт: Падсмажаны мясны жук"
+itwr_scroll_milten:
+  belarusian: "Абмен моцы"
+itwr_scroll_mushroomstew:
+  belarusian: "Рэцэпт: Грыбная поліўка"
+itwr_scroll_mysteriousnote:
+  belarusian: "Таямнічая цыдулка"
+itwr_scroll_orkparcment_01:
+  belarusian: "Палова пэргамэнту (верх)"
+itwr_scroll_orkparcment_02:
+  belarusian: "Палова пэргамэнту (ніз)"
+itwr_scroll_potion_health_02:
+  belarusian: "Формула: Экстракт лячэньня"
+itwr_scroll_potion_health_03:
+  belarusian: "Формула: Эліксір лячэньня"
+itwr_scroll_potion_health_perma_03:
+  belarusian: "Формула: Эліксір жыцьця"
+itwr_scroll_potion_mana_02:
+  belarusian: "Формула: Экстракт магічнай энэргіі"
+itwr_scroll_potion_mana_03:
+  belarusian: "Формула: Эліксір магічнай энэргіі"
+itwr_scroll_potion_mana_perma_03:
+  belarusian: "Формула: Эліксір духу"
+itwr_scroll_potion_master_01:
+  belarusian: "Формула: Зельле магутнасьці"
+itwr_scroll_potion_master_02:
+  belarusian: "Формула: Зельле вяршэнства"
+itwr_scroll_pyrokinesis:
+  belarusian: "Надпіс: Піракінэз"
+itwr_scroll_rankwatermages:
+  belarusian: "Цыдулка мага"
+itwr_scroll_seaforestbrew:
+  belarusian: "Рэцэпт: Варыва «Марскі лес»"
+itwr_scroll_soup:
+  belarusian: "Рэцэпт: Поліўка з карэньняў"
+itwr_scroll_stormfist:
+  belarusian: "Надпіс: Кулак буры"
+itwr_scroll_stormoffire:
+  belarusian: "Надпіс: Вогненная бура"
+itwr_scroll_syranote:
+  belarusian: "Цыдулка Сыры"
+itwr_scroll_telekinesis:
+  belarusian: "Надпіс: Тэлекінэз"
+itwr_scroll_transformbiter:
+  belarusian: "Надпіс: Ператварэньне ў кусаку"
+itwr_scroll_transformbloodfly:
+  belarusian: "Надпіс: Ператварэньне ў крывамуху"
+itwr_scroll_transformbloodhound:
+  belarusian: "Надпіс: Ператварэньне ў крывавага ганчака"
+itwr_scroll_transformharpy:
+  belarusian: "Надпіс: Ператварэньне ў гарпію"
+itwr_scroll_transformlizard:
+  belarusian: "Надпіс: Ператварэньне ў яшчарку"
+itwr_scroll_transformlurker:
+  belarusian: "Надпіс: Ператварэньне ў цікуна"
+itwr_scroll_transformminecrawler:
+  belarusian: "Надпіс: Ператварэньне ў шахтавага паўзуна"
+itwr_scroll_transformorcdog:
+  belarusian: "Надпіс: Ператварэньне ў аркскага сабаку"
+itwr_scroll_transformrazor:
+  belarusian: "Надпіс: Ператварэньне ў брытвазуба"
+itwr_scroll_transformshadowbeast:
+  belarusian: "Надпіс: Ператварэньне ў змрочніка"
+itwr_scroll_transformsnapper:
+  belarusian: "Надпіс: Ператварэньне ў кляцуна"
+itwr_scroll_transformswampshark:
+  belarusian: "Надпіс: Ператварэньне ў балотную акулу"
+nc_sld_blade_704:
+  belarusian: "Клінок"
+ocr_grd_cutter_208:
+  belarusian: "Рэзак"
+pan cook:
+  belarusian: "Патэльня"
+razor:
+  belarusian: "Брытва"
+skill_crafting_inscription:
+  belarusian: "Пісаньне скруткаў"
+skill_melee_fists:
+  belarusian: "Кулакі"
+skill_ranged_crossbow:
+  belarusian: "Арбалет"
+ui_crafting_menutitle_pan:
+  belarusian: "Патэльня"
+ui_fighting_crossbow:
+  belarusian: "Арбалет"
+ui_inventory_crossbow:
+  belarusian: "Арбалет"
+ui_settings_mappings_glossary:
+  belarusian: "Даведнік"
+ui_settings_mappings_torch:
+  belarusian: "Паходня"
+ui_tabs_glossary:
+  belarusian: "Даведнік"

@@ -1,0 +1,617 @@
+# Беларускі пераклад (тарашкевіца) · other · v1.0 · аўтар перакладу: mashninski
+alchemylab:
+  belarusian: "Альхімічны стол"
+am_juveniletroll_01:
+  belarusian: "Малады троль"
+am_snapper_01:
+  belarusian: "Кляцун"
+anvil:
+  belarusian: "Кавадла"
+baloros_waffe_entry_0:
+  belarusian: "Дамовіўся з Балорам. Я атрымліваю выдатную зброю, ён — 5 яблыкаў, 2 пляшкі рысавага шнапсу, 5 пляшак піва, 3 боханы хлеба, 2 кавалкі сыру, 2 гронкі вінаграду."
+baloros_waffe_entry_1:
+  belarusian: "Заўвага: з Балорам больш не гандляваць…"
+barrelwater:
+  belarusian: "Цэбар з вадой"
+bed:
+  belarusian: "Ложак"
+bench:
+  belarusian: "Лава"
+biter:
+  belarusian: "Кусака"
+biter armored:
+  belarusian: "Браніраваны кусака"
+biter strapped:
+  belarusian: "Кусака ў збруі"
+biter_orcgraveyard:
+  belarusian: "Кусака"
+bloodfly:
+  belarusian: "Крывамуха"
+bloodhound:
+  belarusian: "Крывавы ганчак"
+box:
+  belarusian: "Скрынка"
+cauldron:
+  belarusian: "Кацёл"
+chair:
+  belarusian: "Крэсла"
+cheatmode_disclaimer:
+  belarusian: "Калі ўключыць рэжым Marvin, дасягненьні для гэтага файла захаваньня адключацца. Рэжым дазваляе зьмяняць асноўныя асаблівасьці гульні і можа сапсаваць праходжаньне. Раім спачатку захаваць гульню. Аўтазахаваньне таксама адключаецца. Прыемнай гульні!"
+cheatmode_disclaimer_ps:
+  belarusian: "Калі ўключыць рэжым Marvin, трафэі для гэтага файла захаваньня адключацца. Рэжым дазваляе зьмяняць асноўныя асаблівасьці гульні і можа сапсаваць праходжаньне. Раім спачатку захаваць гульню. Аўтазахаваньне таксама адключаецца. Прыемнай гульні!"
+cheatmode_marvinmode:
+  belarusian: "Рэжым Marvin"
+chest:
+  belarusian: "Скрыня"
+conversation_skill_learn_text_format:
+  belarusian: "({LPBlock}{SeparatorBlock}{OreBlock})"
+conversation_skill_learn_text_format_lpblock:
+  belarusian: "{LPText}: {LPValue}"
+conversation_skill_learn_text_format_oreblock:
+  belarusian: "{OreText}: {OreValue}"
+conversation_skill_learn_text_format_separatorblock:
+  belarusian: ", "
+corkalomdemon:
+  belarusian: "Шалёны дэман"
+crw_armor_h:
+  belarusian: "Дасьпех з пласьцін паўзуна"
+crw_armor_h_description:
+  belarusian: "Шэдэўр Воўка. Абараняе лепш за большасьць іншых дасьпехаў."
+cs_escort01:
+  belarusian: "Канвойны"
+cs_escort02:
+  belarusian: "Канвойны"
+cs_escort03:
+  belarusian: "Канвойны"
+cs_escort04:
+  belarusian: "Канвойны"
+cs_escort05:
+  belarusian: "Канвойны"
+cs_escort06:
+  belarusian: "Канвойны"
+cs_firemage01:
+  belarusian: "Маг Агню"
+cs_judge:
+  belarusian: "Судзьдзя"
+cutscene_dum_judge_0:
+  belarusian: "Судзьдзя"
+cutscene_dum_mage_0:
+  belarusian: "Маг"
+dandy:
+  belarusian: "Дэндзі"
+dead rogue:
+  belarusian: "Труп"
+demon_fire:
+  belarusian: "Вогненны дэман"
+demon_fire_sleeper:
+  belarusian: "Вогненны дэман"
+demon_sleeper_ruushk_01:
+  belarusian: "Уладар дэманаў"
+demon_sleeper_ruushk_02:
+  belarusian: "Уладар дэманаў"
+demon_sleeper_ruushk_03:
+  belarusian: "Уладар дэманаў"
+demonlesser:
+  belarusian: "Меншы дэман"
+demonlord:
+  belarusian: "Уладар дэманаў"
+dmb_armor_m:
+  belarusian: "Шата цёмных мастацтваў"
+dmb_armor_m_description:
+  belarusian: "Цёмная шата, прасякнутая магіяй Бэліяра. Абараняе заклінальніка ад вызваленых ім сіл."
+ebr_armor_h_01:
+  belarusian: "Дасьпех Гомэза"
+ebr_armor_h_01_description:
+  belarusian: "Дасьпех Гомэза. Надзейны ў баі, надзвычай трывалы."
+ebr_armor_h_02:
+  belarusian: "Цяжкі дасьпех руднага барона"
+ebr_armor_h_02_description:
+  belarusian: "Дасьпех рудных баронаў. Абараняе і выпраменьвае ўладу."
+ebr_armor_m:
+  belarusian: "Парадная шата"
+ebr_armor_m_description:
+  belarusian: "Раскошнае ўбраньне."
+eweather_rain_level1:
+  belarusian: "Дождж"
+eweather_rain_level2:
+  belarusian: "Залева"
+eweather_rain_level3:
+  belarusian: "Навальніца"
+forge:
+  belarusian: "Горан"
+ge_encumbrancedebuff_threshold_0:
+  belarusian: "Налёгку"
+ge_encumbrancedebuff_threshold_0_description:
+  belarusian: "Ты нічым не абцяжараны і рухаесься вольна."
+ge_encumbrancedebuff_threshold_1:
+  belarusian: "Нагрузка"
+ge_encumbrancedebuff_threshold_1_description:
+  belarusian: "Ты нагружаны, і рухацца крыху цяжэй."
+ge_encumbrancedebuff_threshold_2:
+  belarusian: "Цяжкая нагрузка"
+ge_encumbrancedebuff_threshold_2_description:
+  belarusian: "Ты моцна нагружаны і ледзь можаш ісьці."
+ge_encumbrancedebuff_threshold_3:
+  belarusian: "Перагрузка"
+ge_encumbrancedebuff_threshold_3_description:
+  belarusian: "Ты страшэнна перагружаны і ня можаш рухацца."
+ge_fatiguedebuff_threshold_0:
+  belarusian: "Прыліў сілаў"
+ge_fatiguedebuff_threshold_0_description:
+  belarusian: "Ты добра адпачыў і адчуваеш прыліў сілаў."
+ge_fatiguedebuff_threshold_1:
+  belarusian: "Бадзёрасьць"
+ge_fatiguedebuff_threshold_1_description:
+  belarusian: "Ты адпачыў, і тваё цела працуе як мае быць."
+ge_fatiguedebuff_threshold_2_description:
+  belarusian: "Ты стаміўся, і цела пачынае гэта адчуваць."
+ge_fatiguedebuff_threshold_3:
+  belarusian: "Моцная стома"
+ge_fatiguedebuff_threshold_3_description:
+  belarusian: "Ты зусім змогся, і цела ледзь спраўляецца."
+ge_fatiguedebuff_threshold_4:
+  belarusian: "Зьнясіленьне"
+ge_fatiguedebuff_threshold_4_description:
+  belarusian: "Ты цалкам зьнясілены, і цела ўжо не спраўляецца. Ты ледзь перастаўляеш ногі."
+ge_hungerdebuff_threshold_0:
+  belarusian: "Поўная сытасьць"
+ge_hungerdebuff_threshold_0_description:
+  belarusian: "Ты добра пад’еў і адчуваеш прыліў сілаў."
+ge_hungerdebuff_threshold_1:
+  belarusian: "Сытасьць"
+ge_hungerdebuff_threshold_1_description:
+  belarusian: "Ты сыты, і тваё цела працуе як мае быць."
+ge_hungerdebuff_threshold_2:
+  belarusian: "Голад"
+ge_hungerdebuff_threshold_2_description:
+  belarusian: "Ты галодны, і цела пачынае гэта адчуваць."
+ge_hungerdebuff_threshold_3:
+  belarusian: "Моцны голад"
+ge_hungerdebuff_threshold_3_description:
+  belarusian: "Ты моцна згаладаўся, і цела ледзь спраўляецца. Рукі слабыя, зброя слухаецца марудна."
+ge_hungerdebuff_threshold_4:
+  belarusian: "Выснажэньне"
+ge_hungerdebuff_threshold_4_description:
+  belarusian: "Ты паміраеш з голаду, і цела ўжо не спраўляецца. Рукі слабыя, зброя слухаецца марудна."
+ge_param_duration:
+  belarusian: "Працягласьць"
+ge_param_heal:
+  belarusian: "Лячэньне"
+ge_thirstdebuff_threshold_0:
+  belarusian: "Сьвежасьць"
+ge_thirstdebuff_threshold_0_description:
+  belarusian: "Ты ўдосталь напіўся і лепей засяроджваесься."
+ge_thirstdebuff_threshold_1:
+  belarusian: "Бяз смагі"
+ge_thirstdebuff_threshold_1_description:
+  belarusian: "Ты напіўся, і тваё цела працуе як мае быць."
+ge_thirstdebuff_threshold_2:
+  belarusian: "Смага"
+ge_thirstdebuff_threshold_2_description:
+  belarusian: "Табе хочацца піць, і баліць галава."
+ge_thirstdebuff_threshold_3:
+  belarusian: "Моцная смага"
+ge_thirstdebuff_threshold_3_description:
+  belarusian: "Табе бракуе вады, і цяжка засяродзіцца."
+ge_thirstdebuff_threshold_4:
+  belarusian: "Абязводжаньне"
+ge_thirstdebuff_threshold_4_description:
+  belarusian: "Ты моцна абязводжаны, і цела ўжо не спраўляецца."
+generic lit spot:
+  belarusian: "Распаліць агонь"
+goblin_black:
+  belarusian: "Чорны гоблін"
+goblin_green:
+  belarusian: "Гоблін"
+goblinwarrior:
+  belarusian: "Гоблін-воін"
+golem_fire:
+  belarusian: "Вогненны голем"
+golem_ice:
+  belarusian: "Ледзяны голем"
+golem_stone:
+  belarusian: "Каменны голем"
+golem_stone_ancientmonastery:
+  belarusian: "Каменны голем"
+golem_stone_bridge:
+  belarusian: "Мастовы голем"
+golem_stone_summoned:
+  belarusian: "Каменны голем"
+gomezthrone:
+  belarusian: "Трон Гомэза"
+harpy:
+  belarusian: "Гарпія"
+harpy_sleeper:
+  belarusian: "Гарпія"
+hearths:
+  belarusian: "Зьнішчыць сэрца Сьпячага"
+hero:
+  belarusian: "Герой"
+high mining spot:
+  belarusian: "Руда"
+humanfists:
+  belarusian: "Голыя кулакі"
+item_ore:
+  belarusian: "Руда"
+juvenile troll:
+  belarusian: "Малады троль"
+lactern:
+  belarusian: "Пюпітар"
+ladder:
+  belarusian: "Лесьвіца"
+law_armor:
+  belarusian: "Шата судзьдзі"
+law_armor_description:
+  belarusian: "Убраньне, якое мог бы насіць судзьдзя."
+lizard:
+  belarusian: "Яшчарка"
+lizardfire:
+  belarusian: "Вогненная яшчарка"
+lizardfireprime:
+  belarusian: "Вялікая вогненная яшчарка"
+loot:
+  belarusian: "Труп"
+low mining spot:
+  belarusian: "Руда"
+lurker:
+  belarusian: "Цікун"
+lurker_homer:
+  belarusian: "Цікун з плаціны"
+maplayer_focusroute:
+  belarusian: "Шлях да каменя-фокуса зь Нірасам"
+maplayer_focusstones:
+  belarusian: "Мапа камянёў-фокусаў Сатураса"
+maplayer_lighthouse:
+  belarusian: "Месца сустрэчы: Туманная вежа"
+maplayer_mandiblesoldmine:
+  belarusian: "Жвалы ў Старой шахце"
+maplayer_mandiblesoldmineroute:
+  belarusian: "Шлях ад Балотнага лягера да Старой шахты"
+maplayer_oldmineroute:
+  belarusian: "Шлях са Старога лягера да Старой шахты"
+masterweaponcraft:
+  belarusian: "Гэтую зброю зрабіў майстар, таму яна выключнай якасьці."
+meatbug:
+  belarusian: "Мясны жук"
+minecrawler:
+  belarusian: "Шахтавы паўзун"
+minecrawler king:
+  belarusian: "Паўзун-тыран"
+minecrawler nymph:
+  belarusian: "Німфа паўзуна"
+minecrawler warrior:
+  belarusian: "Паўзун-воін"
+minecrawler_queen:
+  belarusian: "Каралева паўзуноў"
+minecrawler_queen_ph2_sleeper:
+  belarusian: "Шалёная каралева паўзуноў"
+minecrawlernamed:
+  belarusian: "Шахтавы паўзун"
+minecrawlertemple:
+  belarusian: "Храмавы паўзун"
+mis_1_psi_kalom_drugmonopol_10_01:
+  belarusian: "Хм… насамрэч, можа, і можаш. Купка людзей з Новага лягера завяла ўласную лябараторыю балотніку."
+mis_1_psi_kalom_drugmonopol_10_03:
+  belarusian: "Разьбярыся зь імі."
+mis_1_psi_kalom_drugmonopol_10_05:
+  belarusian: "Мне ўсё адно! Сам прыдумай!"
+mis_1_psi_kalom_drugmonopol_10_06:
+  belarusian: "Здаецца, гэтыя «травнікі» трымаюць сваю лябараторыю недзе за галоўнай брамай. Разьбярыся."
+mis_1_psi_kalom_drugmonopol_15_00:
+  belarusian: "Ці магу я зрабіць для цябе яшчэ што-небудзь, настаўніку?"
+mis_1_psi_kalom_krautboteback_10_01:
+  belarusian: "Добра. А цяпер ідзі і зрабі яшчэ што-небудзь карыснае."
+mis_1_psi_kalom_krautboteback_10_02:
+  belarusian: "Тады дзе пяцьсот самародкаў? Нават ня думай мяне ашукаць, хлопча!"
+mis_1_psi_kalom_krautboteback_15_00:
+  belarusian: "Я занёс Гомэзу ягоны балотнік."
+mis_1_psi_kalom_success_10_03:
+  belarusian: "Чаго я і чакаў. Дык шукай лепей!"
+mis_1_psi_kalom_success_10_05:
+  belarusian: "Вось як. Хм… можа, ты ўсё ж такі на нешта нам згодзісься."
+mis_1_psi_kalom_success_15_00:
+  belarusian: "Наконт тых травнікаў з Новага лягера…"
+mis_1_psi_kalom_success_15_02:
+  belarusian: "Я не магу іх знайсьці."
+mis_1_psi_kalom_success_15_04:
+  belarusian: "Зь іхнім гандлем скончана."
+molerat:
+  belarusian: "Кротапацук"
+mothermolerat:
+  belarusian: "Кротапацучыха-маці"
+narrator:
+  belarusian: "Апавядальнік"
+nh_armor:
+  belarusian: "Вопратка вязьня"
+nh_armor_description:
+  belarusian: "Простае адзеньне."
+oa_biter_arena_01:
+  belarusian: "Кусака"
+oa_lizard_fire_01:
+  belarusian: "Вогненная яшчарка"
+ocr_grd_bloodwyn_233:
+  belarusian: "Бладвін"
+ocr_grd_bullit_203:
+  belarusian: "Буліт"
+ocr_grd_gateguard01_212:
+  belarusian: "Стражнік брамы"
+ocr_grd_gateguard02_213:
+  belarusian: "Стражнік брамы"
+ocr_grd_gateguard03_214:
+  belarusian: "Стражнік брамы"
+ocr_grd_gateguard04_215:
+  belarusian: "Стражнік брамы"
+ocr_grd_gateguard05_216:
+  belarusian: "Стражнік брамы"
+ocr_grd_gateguard06_217:
+  belarusian: "Стражнік брамы"
+ocr_grd_scatty_210:
+  belarusian: "Скаці"
+ocr_grd_skip_211:
+  belarusian: "Скіп"
+ocr_grd_stone_219:
+  belarusian: "Стоўн"
+og_gur_baallukor_1211:
+  belarusian: "Баал Лукор"
+og_tpl_gornazar_1446:
+  belarusian: "Гор На Зар"
+orc_sleeper:
+  belarusian: "Шалёны орк"
+orcanvil:
+  belarusian: "Аркскае кавадла"
+orcdog:
+  belarusian: "Аркскі сабака"
+orcforge:
+  belarusian: "Аркскі горан"
+orcwhetstone:
+  belarusian: "Аркскае тачыла"
+ore_armor_h:
+  belarusian: "Палепшаны рудны дасьпех"
+ore_armor_h_description:
+  belarusian: "Амаль непрабіўны. Лепшай абароны няма."
+ore_armor_m:
+  belarusian: "Старажытны рудны дасьпех"
+ore_armor_m_description:
+  belarusian: "Руда дае непераўзыдзеную абарону."
+pc_psionic_balkon_info_05_01:
+  belarusian: "Пайду пагляджу"
+pc_psionic_change_info_05_02:
+  belarusian: "Добра. Ты ведаеш, дзе мяне знайсьці."
+pc_psionic_change_info_15_01:
+  belarusian: "Хоць не, я перадумаў."
+pc_psionic_comeagain_info_15_01:
+  belarusian: "Хадзем, агледзім крэпасьць."
+pc_psionic_comeback_info_05_01:
+  belarusian: "Пачакай, ты куды? Мы тут яшчэ ня скончылі."
+pc_psionic_comewithme_info_05_02:
+  belarusian: "Так. Я чуў адтуль нейкія дзіўныя гукі, дык мы -"
+pc_psionic_comewithme_info_15_01:
+  belarusian: "Дык што, наверх, да крэпасьці?"
+pc_psionic_finish_info_15_02:
+  belarusian: "Ён у мяне. Галава ўсё яшчэ баліць?"
+pc_psionic_fokusplace_info_05_01:
+  belarusian: "Глядзі, вунь там! Гэта, мусіць, фок-"
+pc_psionic_followme_info_05_03:
+  belarusian: "У цябе ёсьць з сабой тупая зброя?"
+pc_psionic_guidefirst_herb_info_05_02:
+  belarusian: "Гэта недалёка. Хадзем."
+pc_psionic_guidefirst_herb_info_15_01:
+  belarusian: "Лябараторыя Кор Калома."
+pc_psionic_guidefirst_info_15_01:
+  belarusian: "Я шукаю…"
+pc_psionic_guidefirst_smith_info_05_02:
+  belarusian: "Зразумеў. За мной."
+pc_psionic_guidefirst_tarin_info_05_02:
+  belarusian: "Вядома. За мной."
+pc_psionic_guidefirst_tempel_info_05_02:
+  belarusian: "Ахвотна. Хадзем!"
+pc_psionic_herb_info_05_01:
+  belarusian: "Так — проста ўзьлезь па той лесьвіцы, і апынесься якраз перад лябараторыяй Калома. Дарэчы, той худы за прылаўкам — Фартуна, наш квартырмайстар. Ты ўжо зь ім гаварыў? Ён раздае штодзённыя порцыі балотніку."
+pc_psionic_herb_info_05_02:
+  belarusian: "Ведаеш, я, мабыць, затрымаюся тут крыху і выкуру адну. Калі, як вернесься, мяне ня будзе — знойдзеш мяне каля ўваходу."
+pc_psionic_iamhurt_info_05_02:
+  belarusian: "Вядома. Вось — гэта мусіць дапамагчы."
+pc_psionic_iamhurt_info_15_01:
+  belarusian: "Я паранены. Зельле нейкае маеш?"
+pc_psionic_smith_info_05_01:
+  belarusian: "Вось і кузьня. Азірніся тут, а я крыху пачакаю, потым зноў за табой прыйду."
+pc_psionic_soon_info_05_02:
+  belarusian: "Перастань пытацца — і даведаесься."
+pc_psionic_soon_info_15_01:
+  belarusian: "Колькі яшчэ ісьці?"
+pc_psionic_story_info_05_02:
+  belarusian: "Гэта грамата на ўладаньне — дакумэнт, які дае права ўласнасьці на гэтыя горы і крэпасьць. Мусіць, належаў шляхціцу, які тут жыў."
+pc_psionic_story_info_05_05:
+  belarusian: "Не, але калі Бар’ер упадзе, за яе можна будзе ўзяць цэлае багацьце."
+pc_psionic_story_info_15_04:
+  belarusian: "Сумняваюся, што ў Калёніі камусьці ёсьць справа да таго, чыя гэта зямля…"
+pc_psionic_tempel_info_05_01:
+  belarusian: "А вось і мы… Храмавы пляц. Уражвае, праўда? Я крыху пабуду тут, а потым пайду назад."
+pc_psionic_train_info_05_01:
+  belarusian: "Так, вунь той чалавек — Баал Кадар. Ён вучыць паслушнікаў."
+pc_psionic_train_info_05_02:
+  belarusian: "Узьлезь па той лесьвіцы — і трапіш на пляцоўку для трэніровак храмоўнікаў. Калі хутка ня вернесься, я проста пайду назад да Баала Наміба."
+qa_armor:
+  belarusian: "Дасьпех Alkimia"
+ryl_armor:
+  belarusian: "Дасьпех каралеўскага стражніка"
+ryl_armor_description:
+  belarusian: "Цяжкі дасьпех, выкаваны для каралеўскіх стражнікаў."
+scavenger_adult:
+  belarusian: "Дарослы сьцярвятнік"
+scavenger_adult_rideable:
+  belarusian: "Верхавы сьцярвятнік"
+scavenger_adult_rideable_cohsel:
+  belarusian: "Сьцярвятнік Кохсэля"
+scavenger_medium:
+  belarusian: "Сьцярвятнік"
+scavengeryoung:
+  belarusian: "Малады сьцярвятнік"
+sh_skeleton:
+  belarusian: "Шкілет"
+sh_zombie_01:
+  belarusian: "Зомбі"
+shadowbeast:
+  belarusian: "Змрочнік"
+shadowbeastcave:
+  belarusian: "Змрочнік"
+shadowbeastforest:
+  belarusian: "Змрочнік"
+shadowbeastfrost:
+  belarusian: "Ледзяны змрочнік"
+shadowbeastprime:
+  belarusian: "Вялікі змрочнік"
+sit_2_psi_yberion_bringfocus_info_12_02:
+  belarusian: "Ты ведаеш, што такое камень-фокус?"
+sit_2_psi_yberion_bringfocus_info_15_01:
+  belarusian: "Што табе ад мяне трэба?"
+skeleton:
+  belarusian: "Шкілет"
+skeleton scout:
+  belarusian: "Шкілет-разьведчык"
+skeletonmage:
+  belarusian: "Шкілет-маг"
+skeletonwarrior:
+  belarusian: "Шкілет-воін"
+skillmastery_master:
+  belarusian: "Майстар"
+skillmastery_trained:
+  belarusian: "Навучаны"
+skillmastery_untrained:
+  belarusian: "Нявучаны"
+sleeper:
+  belarusian: "Сьпячы"
+snapper:
+  belarusian: "Кляцун"
+st_god_sleeper:
+  belarusian: "Сьпячы"
+st_gur_madcorkalom_1212:
+  belarusian: "Шалёны Кор Калом"
+st_gur_madcorkalom_1212_into_trance:
+  belarusian: "Шалёны Кор Калом"
+st_gur_madcorkalom_1212_trance:
+  belarusian: "Шалёны Кор Калом"
+st_gur_madcorkalom_1212_trance_end:
+  belarusian: "Шалёны Кор Калом"
+st_tpl_gorboba_1455:
+  belarusian: "Гор Боба"
+st_uos_varragarushat:
+  belarusian: "Варраг-Арушат"
+st_uos_varraghashor:
+  belarusian: "Варраг-Хашор"
+st_uos_varragkasorg:
+  belarusian: "Варраг-Касорг"
+st_uos_varragruuushk:
+  belarusian: "Варраг-Рууушк"
+st_uos_varragunhilqt:
+  belarusian: "Варраг-Унхілкт"
+st_uow_undeadorchightempleguard01_3016:
+  belarusian: "Вышэйшы храмавы страж"
+st_uow_undeadorchightempleguard02_3017:
+  belarusian: "Вышэйшы храмавы страж"
+st_uow_undeadorchightempleguard03_3018:
+  belarusian: "Вышэйшы храмавы страж"
+st_uow_undeadorchightempleguard04_3019:
+  belarusian: "Вышэйшы храмавы страж"
+st_uow_undeadorchightempleguard05_3020:
+  belarusian: "Вышэйшы храмавы страж"
+st_uow_undeadorchightempleguard06_3021:
+  belarusian: "Вышэйшы храмавы страж"
+st_uow_undeadorchightempleguard07_3022:
+  belarusian: "Вышэйшы храмавы страж"
+st_uow_undeadorchightempleguard08_3023:
+  belarusian: "Вышэйшы храмавы страж"
+st_uow_undeadorchightempleguard09_3024:
+  belarusian: "Вышэйшы храмавы страж"
+st_uow_undeadorchightempleguard10_3025:
+  belarusian: "Вышэйшы храмавы страж"
+st_uow_undeadorchightempleguard11_3026:
+  belarusian: "Вышэйшы храмавы страж"
+st_uow_undeadorchightempleguard12_3027:
+  belarusian: "Вышэйшы храмавы страж"
+st_uow_undeadorchightempleguard13_3028:
+  belarusian: "Вышэйшы храмавы страж"
+st_uow_undeadorchightempleguard14_3029:
+  belarusian: "Вышэйшы храмавы страж"
+st_uow_undeadorchightempleguard15_3030:
+  belarusian: "Вышэйшы храмавы страж"
+st_uow_undeadorchightempleguard16_3031:
+  belarusian: "Вышэйшы храмавы страж"
+st_uow_undeadorctempleguard01_3000:
+  belarusian: "Храмавы страж"
+st_uow_undeadorctempleguard02_3001:
+  belarusian: "Храмавы страж"
+st_uow_undeadorctempleguard03_3002:
+  belarusian: "Храмавы страж"
+st_uow_undeadorctempleguard04_3003:
+  belarusian: "Храмавы страж"
+st_uow_undeadorctempleguard05_3004:
+  belarusian: "Храмавы страж"
+st_uow_undeadorctempleguard06_3005:
+  belarusian: "Храмавы страж"
+st_uow_undeadorctempleguard07_3006:
+  belarusian: "Храмавы страж"
+st_uow_undeadorctempleguard08_3007:
+  belarusian: "Храмавы страж"
+st_uow_undeadorctempleguard09_3008:
+  belarusian: "Храмавы страж"
+st_uow_undeadorctempleguard10_3009:
+  belarusian: "Храмавы страж"
+st_uow_undeadorctempleguard11_3010:
+  belarusian: "Храмавы страж"
+st_uow_undeadorctempleguard12_3011:
+  belarusian: "Храмавы страж"
+st_uow_undeadorctempleguard13_3012:
+  belarusian: "Храмавы страж"
+st_uow_undeadorctempleguard14_3013:
+  belarusian: "Храмавы страж"
+st_uow_undeadorctempleguard15_3014:
+  belarusian: "Храмавы страж"
+st_uow_undeadorctempleguard16_3015:
+  belarusian: "Храмавы страж"
+st_uow_undeadorctempleguard17_3033:
+  belarusian: "Вышэйшы храмавы страж"
+st_vlk_mud_sleeper:
+  belarusian: "Шалёны Мад"
+swampshark:
+  belarusian: "Балотная акула"
+swampsharknamed:
+  belarusian: "Балотная акула"
+swampsharkprime:
+  belarusian: "Маці балотных акул"
+tc_trolladult_01:
+  belarusian: "Дарослы троль"
+tc_trollprime:
+  belarusian: "Вялікі троль"
+text_lootchest:
+  belarusian: "Скрыня"
+text_lootcorpse:
+  belarusian: "Труп"
+trainedweaponcraft:
+  belarusian: "Гэтую зброю зрабіў умелы рамесьнік, таму яна вышэйшай якасьці."
+troll:
+  belarusian: "Троль"
+tundra wolf:
+  belarusian: "Тундравы воўк"
+ui_class_firemage:
+  belarusian: "Маг Агню"
+ui_crafting_menutitle_cauldron:
+  belarusian: "Кацёл"
+ui_crafting_menutitle_whetstone:
+  belarusian: "Тачыла"
+ui_crafting_menutitle_workbench:
+  belarusian: "Варштат"
+viran_bloodfly:
+  belarusian: "Крывамуха"
+wallclimb:
+  belarusian: "Узьлезьці"
+waterpipe:
+  belarusian: "Кальян"
+whetstone:
+  belarusian: "Тачыла"
+workbench:
+  belarusian: "Варштат"
+xt_xardasdemon:
+  belarusian: "Дэман Ксардаса"
+zombie:
+  belarusian: "Зомбі"

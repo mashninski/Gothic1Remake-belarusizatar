@@ -1,0 +1,4237 @@
+# Беларускі пераклад (тарашкевіца) · svm · v1.0 · аўтар перакладу: mashninski
+gvl_g1hero_playerinteractionobjectdoesntwork_2:
+  belarusian: "Вітаю."
+gvl_g1r_voice01_hero_playerinteractionobjectdoesntwork_1:
+  belarusian: "Не атрымліваецца."
+gvl_g1r_voice02_corangar_addresspointoutcharacter_0:
+  belarusian: "Ён там."
+gvl_g1r_voice02_corangar_reactioncombattaunttodeath_0:
+  belarusian: "Бязь літасьці!"
+gvl_g1r_voice02_corangar_reactionwatchfightcheeryeahwelldone_0:
+  belarusian: "Добра!"
+gvl_g1r_voice03_corkalom_addressgreetingfriendly_0:
+  belarusian: "Вітаю."
+gvl_g1r_voice03_corkalom_reactioncrimealertedpickpocket_2:
+  belarusian: "Рукі прэч!"
+gvl_g1r_voice04_corristo_addressgreetingfriendly_0:
+  belarusian: "Вітаю."
+gvl_g1r_voice04_corristo_addresspointoutcharacter_0:
+  belarusian: "Вунь там."
+gvl_g1r_voice04_corristo_reactioncrimealarmcallguards_0:
+  belarusian: "Варта! Сюды!"
+gvl_g1r_voice04_corristo_reactionwarningintruder_0:
+  belarusian: "Прэч адсюль!"
+gvl_g1r_voice05_diego_reactioncrimethiefhandsoff_0:
+  belarusian: "Рукі прэч!"
+gvl_g1r_voice05_diego_reactiongeneralnotnow_0:
+  belarusian: "Не цяпер."
+gvl_g1r_voice05_diego_reactionteachernolearnnopoints_0:
+  belarusian: "Вяртайся, як толькі набярэсься досьведу."
+gvl_g1r_voice05_diego_reactionwatchfightcheeryeahwelldone_0:
+  belarusian: "Малайчына!"
+gvl_g1r_voice05_diego_reactionwatchfightinitialtheresafight_0:
+  belarusian: "Бойка!"
+gvl_g1r_voice06_gomez_reactioncombatstartyouaskedforit_0:
+  belarusian: "Сам напрасіўся!"
+gvl_g1r_voice06_gomez_reactioncrimethieflockpicking_0:
+  belarusian: "Гэй, рукі прэч!"
+gvl_g1r_voice06_gomez_reactiongeneralnotnow_1:
+  belarusian: "Не цяпер."
+gvl_g1r_voice06_gomez_reactionwatchfightinitialtheresafight_0:
+  belarusian: "Бойка!"
+gvl_g1r_voice07_gorn_addresspointoutcharacter_0:
+  belarusian: "Вунь там."
+gvl_g1r_voice07_gorn_reactioncrimealertedpickpocket_2:
+  belarusian: "Рукі прэч!"
+gvl_g1r_voice08_lares_addresspointoutcharacter_0:
+  belarusian: "Ён там."
+gvl_g1r_voice08_lares_reactiongeneralnotnow_0:
+  belarusian: "Не цяпер."
+gvl_g1r_voice09_lee_addresspointoutcharacter_0:
+  belarusian: "Вунь там."
+gvl_g1r_voice09_lee_reactiongeneralnotnow_1:
+  belarusian: "Не цяпер."
+gvl_g1r_voice09_lee_reactiongeneralsurprisemagicuseful_0:
+  belarusian: "Малайчына!"
+gvl_g1r_voice09_lee_reactionlootnothing_0:
+  belarusian: "Вітаю."
+gvl_g1r_voice09_lee_reactionwarningweapondown_0:
+  belarusian: "Прыбяры гэтую штуку!"
+gvl_g1r_voice09_lee_reactionwatchfightcheerdeathgood_0:
+  belarusian: "Так яму і трэба!"
+gvl_g1r_voice10_lester_addresspointoutcharacter_0:
+  belarusian: "Ён там."
+gvl_g1r_voice10_lester_conversationpassby_1:
+  belarusian: "Што такое?"
+gvl_g1r_voice10_lester_conversationpassbyscnov_0:
+  belarusian: "Здароў, чалавеча."
+gvl_g1r_voice11_milten_addressgreetingfriendly_0:
+  belarusian: "Прывітаньне."
+gvl_g1r_voice11_milten_addresspointoutcharacter_0:
+  belarusian: "Ён там."
+gvl_g1r_voice11_milten_reactioncrimesuspect_0:
+  belarusian: "Чым табе дапамагчы?"
+gvl_g1r_voice12_raven_addressgreetingfriendly_0:
+  belarusian: "Прывітаньне."
+gvl_g1r_voice12_raven_addresspointoutcharacter_0:
+  belarusian: "Ён там."
+gvl_g1r_voice12_raven_conversationpassby_0:
+  belarusian: "Вітаю."
+gvl_g1r_voice12_raven_reactioncombatstartyouaskedforit_0:
+  belarusian: "Сам напрасіўся!"
+gvl_g1r_voice12_raven_reactionlootitemweapon_2:
+  belarusian: "Дзякуй за зброю!"
+gvl_g1r_voice12_raven_reactionwarninglookingfortroubleagain_2:
+  belarusian: "Зноў нарываесься?"
+gvl_g1r_voice12_raven_reactionwatchfightcheeryeahwelldone_1:
+  belarusian: "Мм! Нядрэнна."
+gvl_g1r_voice13_saturas_addressgreetingfriendly_0:
+  belarusian: "Прывітаньне."
+gvl_g1r_voice13_saturas_addresspointoutcharacter_0:
+  belarusian: "Ён там."
+gvl_g1r_voice13_saturas_reactioncombattaunttrainingfight_5:
+  belarusian: "Ну давай жа!"
+gvl_g1r_voice14_thorus_addresspointoutcharacter_0:
+  belarusian: "Ён там."
+gvl_g1r_voice14_thorus_reactioncrimealertedpickpocket_2:
+  belarusian: "Рукі прэч!"
+gvl_g1r_voice14_thorus_reactiongeneralnotnow_0:
+  belarusian: "Не цяпер."
+gvl_g1r_voice15_xardas_addresspointoutcharacter_0:
+  belarusian: "Ён там."
+gvl_g1r_voice15_xardas_conversationpassby_2:
+  belarusian: "Вітаю."
+gvl_g1r_voice15_xardas_reactioncrimethiefyouwannafoolme_3:
+  belarusian: "Ты, мусіць, жартуеш!"
+gvl_g1r_voice15_xardas_reactiongeneralnotnow_0:
+  belarusian: "Не цяпер."
+gvl_g1r_voice16_yberion_addressgreetingfriendly_0:
+  belarusian: "Прывітаньне."
+gvl_g1r_voice16_yberion_addresspointoutcharacter_0:
+  belarusian: "Ён там."
+gvl_g1r_voice16_yberion_conversationpassby_0:
+  belarusian: "Вітаю."
+gvl_g1r_voice16_yberion_reactionblockingmakeway_0:
+  belarusian: "Прапусьці."
+gvl_g1r_voice16_yberion_reactioncombattaunttrainingfight_5:
+  belarusian: "Ну давай жа!"
+gvl_g1r_voice17_mud_reactionwatchfightendkilledgood_3:
+  belarusian: "Так яму і трэба!"
+gvl_g1r_voice18_orcurshak_reactionblockingmakeway_0:
+  belarusian: "Прапусьці."
+gvl_g1r_voice18_orcurshak_reactiongeneralnotnow_0:
+  belarusian: "Не цяпер."
+gvl_g1r_voice18_orcurshak_reactionwatchfightcheercheerfight_0:
+  belarusian: "Добра!"
+gvl_g1r_voice19_orcm_conversationdailyroutinepraying_0:
+  belarusian: "Прачніся!"
+gvl_g1r_voice19_orcm_reactioncombattaunttrainingfight_1:
+  belarusian: "Мацней!"
+gvl_g1r_voice19_orcm_reactionsleepdisturbedsoundcombat_0:
+  belarusian: "Бойка!"
+gvl_g1r_voice19_orcm_reactionwatchfightcheerdeathgood_2:
+  belarusian: "Добра!"
+gvl_g1r_voice19_orcm_reactionwatchfightcheerdeathorc_3:
+  belarusian: "Вось гэта бойка!"
+gvl_g1r_voice19_orcm_reactionwatchfightcheerheyheyhey_0:
+  belarusian: "Мацней!"
+gvl_g1r_voice19_orcm_reactionwatchfightcheerooh_0:
+  belarusian: "Дай здачы!"
+gvl_g1r_voice19_orcm_reactionwatchfightinitialtheresafight_0:
+  belarusian: "Бойка!"
+gvl_g1r_voice20_orcf_conversationdailyroutinepraying_0:
+  belarusian: "Прачніся!"
+gvl_g1r_voice20_orcf_reactioncombatstartyouaskedforit_2:
+  belarusian: "Добра!"
+gvl_g1r_voice20_orcf_reactioncombattaunttrainingfight_1:
+  belarusian: "Мацней!"
+gvl_g1r_voice20_orcf_reactionwatchfightenddefeatedvictory_0:
+  belarusian: "Малайчына!"
+gvl_g1r_voice21_humanf_addressgreetingfriendly_0:
+  belarusian: "Вітаю."
+gvl_g1r_voice23_addressgreetingfriendly_0:
+  belarusian: "Прывітаньне."
+gvl_g1r_voice23_addresspointoutcharacter_0:
+  belarusian: "Ён там."
+gvl_g1r_voice23_conversationpassbybc_0:
+  belarusian: "Не цяпер."
+gvl_g1r_voice23_reactioncrimepickpocketingheard_1:
+  belarusian: "Рукі прэч!"
+gvl_g1r_voice23_reactioncrimethiefwhatdidyouinthere_0:
+  belarusian: "Што ты там рабіў?"
+gvl_g1r_voice23_reactiongeneralnotnow_0:
+  belarusian: "Не цяпер."
+gvl_g1r_voice23_reactionwarningweapondownmelee_0:
+  belarusian: "Што ты зьбіраесься рабіць з гэтай зброяй?"
+gvl_g1r_voice23_reactionwatchfightenddefeatedmercy_0:
+  belarusian: "Зь яго хопіць!"
+gvl_g1r_voice23_reactionwatchfightenddefeatedvictory_3:
+  belarusian: "Так яму і трэба!"
+gvl_g1r_voice23_reactionwatchfightendkilledgood_3:
+  belarusian: "Так яму і трэба!"
+gvl_g1r_voice24_addresspointoutcharacter_0:
+  belarusian: "Ён там."
+gvl_g1r_voice24_reactioncombatstartmonsterorc_5:
+  belarusian: "Бязь літасьці!"
+gvl_g1r_voice24_reactioncrimealarmcallguards_3:
+  belarusian: "Варта! Сюды!"
+gvl_g1r_voice24_reactioncrimealertedpickpocket_1:
+  belarusian: "Рукі прэч!"
+gvl_g1r_voice24_reactiongeneralnotnow_0:
+  belarusian: "Не цяпер."
+gvl_g1r_voice24_reactionwatchfightcheerheyheyhey_0:
+  belarusian: "Мацней!"
+gvl_g1r_voice24_reactionwatchfightenddefeatedvictory_0:
+  belarusian: "Так яму і трэба!"
+gvl_g1r_voice25_addressgreetingfriendly_0:
+  belarusian: "Прывітаньне."
+gvl_g1r_voice25_addresspointoutcharacter_0:
+  belarusian: "Ён там."
+gvl_g1r_voice25_conversationdailyroutinepatrol_0:
+  belarusian: "Так трымаць!"
+gvl_g1r_voice25_conversationpassbyscnov_0:
+  belarusian: "Здароў, чалавеча."
+gvl_g1r_voice25_reactionsleepdisturbedintruder_0:
+  belarusian: "Гэй, а ТЫ як сюды трапіў?"
+gvl_g1r_voice25_reactionwatchfightcheerheyheyhey_0:
+  belarusian: "Мацней!"
+gvl_g1r_voice25_reactionwatchfightenddefeatedvictory_0:
+  belarusian: "Так яму і трэба!"
+gvl_g1r_voice26_addressgreetingfriendly_0:
+  belarusian: "Прывітаньне."
+gvl_g1r_voice26_addresspointoutcharacter_0:
+  belarusian: "Ён там."
+gvl_g1r_voice26_conversationnovsleeperfoundambient1_0:
+  belarusian: "Прачніся!"
+gvl_g1r_voice26_reactioncrimethiefthatsmyweapon_3:
+  belarusian: "Аддай маю зброю!"
+gvl_g1r_voice27_addressgreetingfriendly_0:
+  belarusian: "Вітаю."
+gvl_g1r_voice27_addresspointoutcharacter_0:
+  belarusian: "Ён там."
+gvl_g1r_voice27_conversationpassby_3:
+  belarusian: "Вітаю."
+gvl_g1r_voice27_reactiongeneralnotnow_0:
+  belarusian: "Не цяпер."
+gvl_g1r_voice27_reactionlootitemweapon_2:
+  belarusian: "Дзякуй за зброю!"
+gvl_g1r_voice27_reactionwarningweapondown_3:
+  belarusian: "Прыбяры клятую зброю!"
+gvl_g1r_voice27_reactionwatchfightcheerheyheyhey_0:
+  belarusian: "Мацней!"
+gvl_g1r_voice27_reactionwatchfightenddefeatedvictory_0:
+  belarusian: "Так яму і трэба!"
+gvl_g1r_voice27_reactionwatchfightendkilledgood_3:
+  belarusian: "Так яму і трэба!"
+gvl_g1r_voice28_addressgreetingfriendly_0:
+  belarusian: "Вітаю."
+gvl_g1r_voice28_addresspointoutcharacter_0:
+  belarusian: "Ён там."
+gvl_g1r_voice28_conversationdailyroutinemartialtrainingnc_4:
+  belarusian: "Так трымаць!"
+gvl_g1r_voice28_conversationpassby_0:
+  belarusian: "Вітаю."
+gvl_g1r_voice28_reactionblockingoutofmyway_0:
+  belarusian: "З дарогі, чалавеча!"
+gvl_g1r_voice28_reactionsleepdisturbedintruder_0:
+  belarusian: "Гэй, а ТЫ як сюды трапіў?"
+gvl_g1r_voice28_reactionwarningweapondownmelee_9:
+  belarusian: "Ты што, зьбіраесься на мяне напасьці?"
+gvl_g1r_voice28_reactionwatchfightcheeryeahwelldone_1:
+  belarusian: "Мм! Нядрэнна."
+gvl_g1r_voice29_addressgreetingfriendly_0:
+  belarusian: "Прывітаньне."
+gvl_g1r_voice29_addressgreetingoc_0:
+  belarusian: "За Гомэза!"
+gvl_g1r_voice29_addresspointoutcharacter_0:
+  belarusian: "Ён там."
+gvl_g1r_voice29_conversationpassbyfriend_4:
+  belarusian: "Гэй, ты!"
+gvl_g1r_voice29_reactionblockinginsistoutofmyway_1:
+  belarusian: "Ну давай, прапусьці!"
+gvl_g1r_voice29_reactioncombatstartyouaskedforit_5:
+  belarusian: "Калі ты сапраўды гэтага хочаш!"
+gvl_g1r_voice29_reactioncrimealertedpickpocket_2:
+  belarusian: "Рукі прэч!"
+gvl_g1r_voice29_reactioncrimepickpocketingfailed_1:
+  belarusian: "Рукі прэч!"
+gvl_g1r_voice29_reactioncrimesuspect_0:
+  belarusian: "Чым табе дапамагчы?"
+gvl_g1r_voice29_reactiongeneralnotnow_0:
+  belarusian: "Не цяпер."
+gvl_g1r_voice29_reactionsleepawake_3:
+  belarusian: "Я што, спаў?"
+gvl_g1r_voice29_reactionwarningweapondownmelee_9:
+  belarusian: "Ты што, зьбіраесься на мяне напасьці?"
+gvl_g1r_voice29_reactionwatchfightcheercheerfight_5:
+  belarusian: "Малайчына!"
+gvl_g1r_voice29_reactionwatchfightcheerheyheyhey_0:
+  belarusian: "Мацней!"
+gvl_g1r_voice30_addressgreetingfriendly_0:
+  belarusian: "Прывітаньне."
+gvl_g1r_voice30_addressgreetingoc_0:
+  belarusian: "За Гомэза!"
+gvl_g1r_voice30_addresspointoutcharacter_0:
+  belarusian: "Ён там."
+gvl_g1r_voice30_conversationdailyroutinepatrol_0:
+  belarusian: "Так трымаць!"
+gvl_g1r_voice30_conversationpassbyncsldtosld_1:
+  belarusian: "Прывітаньне."
+gvl_g1r_voice30_reactioncrimealarmcallguards_3:
+  belarusian: "Варта! Сюды!"
+gvl_g1r_voice30_reactioncrimepickpocketingfailed_2:
+  belarusian: "Больш так не рабі!"
+gvl_g1r_voice30_reactiongeneralnotnow_0:
+  belarusian: "Не цяпер."
+gvl_g1r_voice30_reactionsleepdisturbedintruder_0:
+  belarusian: "Гэй, а ТЫ як сюды трапіў?"
+gvl_g1r_voice30_reactionwatchfightendkilledgood_3:
+  belarusian: "Так яму і трэба!"
+gvl_g1r_voice31_addresspointoutcharacter_0:
+  belarusian: "Ён там."
+gvl_g1r_voice31_conversationdailyroutinepatrol_0:
+  belarusian: "Так трымаць!"
+gvl_g1r_voice31_reactiongeneralnotnow_0:
+  belarusian: "Не цяпер."
+gvl_g1r_voice31_reactionwarningweapondownmelee_0:
+  belarusian: "Што ты зьбіраесься рабіць з гэтай зброяй?"
+gvl_g1r_voice31_reactionwatchfightcheerheyheyhey_0:
+  belarusian: "Мацней!"
+gvl_g1r_voice32_addressgreetingfriendly_0:
+  belarusian: "Прывітаньне."
+gvl_g1r_voice32_addresspointoutcharacter_0:
+  belarusian: "Ён там."
+gvl_g1r_voice32_conversationdailyroutinepatrol_0:
+  belarusian: "Так трымаць!"
+gvl_g1r_voice32_reactionblockingoutofmyway_0:
+  belarusian: "З дарогі, чалавеча!"
+gvl_g1r_voice32_reactioncombattaunttrainingfight_5:
+  belarusian: "Ну давай жа!"
+gvl_g1r_voice32_reactioncrimethiefthatsmyweapon_3:
+  belarusian: "Аддай маю зброю!"
+gvl_g1r_voice32_reactiongeneralnotnow_0:
+  belarusian: "Не цяпер."
+gvl_g1r_voice32_reactiongeneralsurprisegeneric_2:
+  belarusian: "Халера!"
+gvl_g1r_voice32_reactionsleepdisturbedintruder_0:
+  belarusian: "Гэй, а ТЫ як сюды трапіў?"
+gvl_g1r_voice32_reactionwarningweapondownmelee_0:
+  belarusian: "Што ты зьбіраесься рабіць з гэтай зброяй?"
+gvl_g1r_voice32_reactionwatchfightinitialtheresafight_0:
+  belarusian: "Бойка!"
+gvl_g1r_voice33_addressgreetingoc_0:
+  belarusian: "За Гомэза!"
+gvl_g1r_voice33_addresspointoutcharacter_0:
+  belarusian: "Ён там."
+gvl_g1r_voice33_conversationdailyroutinepatrol_0:
+  belarusian: "Так трымаць!"
+gvl_g1r_voice33_reactioncrimealarmcallguards_3:
+  belarusian: "Варта! Сюды!"
+gvl_g1r_voice33_reactionlootitemweapon_2:
+  belarusian: "Дзякуй за зброю!"
+gvl_g1r_voice33_reactionwarningweapondownmelee_0:
+  belarusian: "Што ты зьбіраесься рабіць з гэтай зброяй?"
+gvl_g1r_voice33_reactionwatchfightcheeryeahwelldone_1:
+  belarusian: "Мм! Нядрэнна."
+gvl_g1r_voice34_addresspointoutcharacter_0:
+  belarusian: "Ён там."
+gvl_g1r_voice34_reactioncrimealarmcallguards_3:
+  belarusian: "Варта! Сюды!"
+gvl_g1r_voice34_reactiongeneralnotnow_0:
+  belarusian: "Не цяпер."
+gvl_g1r_voice34_reactionwarningweapondownrangedcrossbow_4:
+  belarusian: "Што ты спрабуеш зрабіць?"
+gvl_g1r_voice34_reactionwatchfightendkilledgood_3:
+  belarusian: "Так яму і трэба!"
+gvl_g1r_voice34_reactionwatchfightinitialtheresafight_0:
+  belarusian: "Бойка!"
+gvl_g1r_voice35_addressgreetingfriendly_0:
+  belarusian: "Прывітаньне."
+gvl_g1r_voice35_addressgreetingoc_0:
+  belarusian: "За Гомэза!"
+gvl_g1r_voice35_addresspointoutcharacter_0:
+  belarusian: "Ён там."
+gvl_g1r_voice35_conversationdailyroutinepatrol_0:
+  belarusian: "Так трымаць!"
+gvl_g1r_voice35_conversationpassbyncsldtosld_1:
+  belarusian: "Прывітаньне."
+gvl_g1r_voice35_reactioncombatstartmonsterorc_5:
+  belarusian: "Бязь літасьці!"
+gvl_g1r_voice35_reactioncombatstartyouaskedforit_0:
+  belarusian: "Сам напрасіўся!"
+gvl_g1r_voice35_reactioncrimepickpocketingheard_1:
+  belarusian: "Рукі прэч!"
+gvl_g1r_voice35_reactiongeneralnotnow_0:
+  belarusian: "Не цяпер."
+gvl_g1r_voice35_reactionsleepdisturbedintruder_0:
+  belarusian: "Гэй, а ТЫ як сюды трапіў?"
+gvl_g1r_voice35_reactionwarningweapondownmelee_0:
+  belarusian: "Што ты зьбіраесься рабіць з гэтай зброяй?"
+gvl_g1r_voice35_reactionwatchfightcheerheyheyhey_0:
+  belarusian: "Мацней!"
+gvl_g1r_voice35_reactionwatchfightenddefeatedvictory_0:
+  belarusian: "Так яму і трэба!"
+gvl_g1r_voice35_reactionwatchfightinitialtheresafight_0:
+  belarusian: "Бойка!"
+gvl_g1r_voice36_addressgreetingfriendly_0:
+  belarusian: "Прывітаньне."
+gvl_g1r_voice36_addresspointoutcharacter_0:
+  belarusian: "Ён там."
+gvl_g1r_voice36_conversationdailyroutinepatrol_0:
+  belarusian: "Так трымаць!"
+gvl_g1r_voice36_reactioncrimepickpocketingfailed_1:
+  belarusian: "Рукі прэч!"
+gvl_g1r_voice36_reactionsleepdisturbedintruder_0:
+  belarusian: "Гэй, а ТЫ як сюды трапіў?"
+gvl_g1r_voice36_reactionwarningweapondownmelee_0:
+  belarusian: "Што ты зьбіраесься рабіць з гэтай зброяй?"
+gvl_g1r_voice36_reactionwatchfightcheerheyheyhey_0:
+  belarusian: "Мацней!"
+gvl_g1r_voice36_reactionwatchfightinitialtheresafight_0:
+  belarusian: "Бойка!"
+gvl_g1r_voice37_addressgreetingfriendly_0:
+  belarusian: "Прывітаньне."
+gvl_g1r_voice37_conversationpassbyscnov_0:
+  belarusian: "Здароў, чалавеча."
+gvl_g1r_voice37_reactioncombattaunttrainingfight_5:
+  belarusian: "Ну давай жа!"
+gvl_g1r_voice37_reactioncrimealarmcallguards_3:
+  belarusian: "Варта! Сюды!"
+gvl_g1r_voice37_reactionwarningweapondownrangedcrossbow_4:
+  belarusian: "Што ты спрабуеш зрабіць?"
+gvl_g1r_voice37_reactionwatchfightendkilledgood_3:
+  belarusian: "Так яму і трэба!"
+gvl_g1r_voice38_addressgreetingoc_0:
+  belarusian: "За Гомэза!"
+gvl_g1r_voice38_addresspointoutcharacter_0:
+  belarusian: "Вунь там."
+gvl_g1r_voice38_reactioncombatdamagecontrolledfriendly_0:
+  belarusian: "Гэй! Глядзі мне!"
+gvl_g1r_voice38_reactioncombatstartyouaskedforit_5:
+  belarusian: "Сам напрасіўся!"
+gvl_g1r_voice38_reactioncrimealarmcallguards_3:
+  belarusian: "Варта! Сюды!"
+gvl_g1r_voice38_reactionsleepdisturbedintruder_0:
+  belarusian: "Гэй, а ТЫ як сюды трапіў?"
+gvl_g1r_voice38_reactionwatchfightcheerheyheyhey_0:
+  belarusian: "Мацней!"
+gvl_g1r_voice39_addressgreetingfriendly_0:
+  belarusian: "Гэй, ты!"
+gvl_g1r_voice39_addressgreetingoc_0:
+  belarusian: "За Гомэза!"
+gvl_g1r_voice39_addresspointoutcharacter_0:
+  belarusian: "Ён там."
+gvl_g1r_voice39_reactioncombatdamagecontrolledfriendly_0:
+  belarusian: "Гэй! Глядзі мне!"
+gvl_g1r_voice39_reactioncombattaunttrainingfight_5:
+  belarusian: "Ну давай жа!"
+gvl_g1r_voice39_reactioncrimethiefhandsoff_1:
+  belarusian: "Рукі прэч!"
+gvl_g1r_voice39_reactiongeneralnotnow_0:
+  belarusian: "Не цяпер."
+gvl_g1r_voice39_reactionsleepdisturbedintruder_0:
+  belarusian: "Гэй, а ТЫ як сюды трапіў?"
+gvl_g1r_voice39_reactionwatchfightenddefeatedvictory_0:
+  belarusian: "Так яму і трэба!"
+gvl_g1r_voice39_reactionwatchfightendkilledgood_3:
+  belarusian: "Так яму і трэба!"
+gvl_g1r_voice39_reactionwatchfightinitialtheresafight_0:
+  belarusian: "Бойка!"
+gvl_g1r_voice40_addressgreetingfriendly_0:
+  belarusian: "Прывітаньне."
+gvl_g1r_voice40_addresspointoutcharacter_0:
+  belarusian: "Ён там."
+gvl_g1r_voice40_conversationnovsleeperfoundambient1_0:
+  belarusian: "Прачніся!"
+gvl_g1r_voice40_reactioncombatdamagecontrolledfriendly_0:
+  belarusian: "Гэй! Глядзі мне!"
+gvl_g1r_voice40_reactioncombatstartmonsterorc_5:
+  belarusian: "Бязь літасьці!"
+gvl_g1r_voice40_reactioncombatstartyouaskedforit_0:
+  belarusian: "Сам напрасіўся!"
+gvl_g1r_voice40_reactionsleepdisturbedinteraction_3:
+  belarusian: "Ты парушаеш мой спакой!"
+gvl_g1r_voice40_reactionsleepdisturbedintruder_0:
+  belarusian: "Гэй, а ТЫ як сюды трапіў?"
+gvl_g1r_voice40_reactionwarningweapondownrangedcrossbow_4:
+  belarusian: "Што ты спрабуеш зрабіць?"
+gvl_g1r_voice40_reactionwatchfightendkilledgood_3:
+  belarusian: "Так яму і трэба!"
+gvl_g1r_voice41_addressgreetingfriendly_0:
+  belarusian: "Прывітаньне."
+gvl_g1r_voice41_addresspointoutcharacter_0:
+  belarusian: "Ён там."
+gvl_g1r_voice41_conversationdailyroutinepatrol_0:
+  belarusian: "Так трымаць!"
+gvl_g1r_voice41_reactioncombatdamagecontrolledfriendly_0:
+  belarusian: "Гэй! Глядзі мне!"
+gvl_g1r_voice41_reactioncombatstartyouaskedforit_0:
+  belarusian: "Сам напрасіўся!"
+gvl_g1r_voice41_reactioncrimepickpocketingheard_1:
+  belarusian: "Рукі прэч!"
+gvl_g1r_voice41_reactiongeneralnotnow_0:
+  belarusian: "Не цяпер."
+gvl_g1r_voice41_reactionwarningweapondownrangedcrossbow_4:
+  belarusian: "Што ты спрабуеш зрабіць?"
+gvl_g1r_voice41_reactionwatchfightcheerheyheyhey_0:
+  belarusian: "Мацней!"
+gvl_g1r_voice41_reactionwatchfightenddefeatedvictory_0:
+  belarusian: "Так яму і трэба!"
+gvl_g1r_voice41_reactionwatchfightendkilledgood_3:
+  belarusian: "Так яму і трэба!"
+gvl_g1r_voice42_addressgreetingfriendly_0:
+  belarusian: "Прывітаньне."
+gvl_g1r_voice42_addresspointoutcharacter_0:
+  belarusian: "Вунь там."
+gvl_g1r_voice42_conversationdailyroutinepatrol_0:
+  belarusian: "Так трымаць!"
+gvl_g1r_voice42_reactioncrimealarmcallguards_3:
+  belarusian: "Варта! Сюды!"
+gvl_g1r_voice42_reactioncrimealertedpickpocket_1:
+  belarusian: "Рукі прэч!"
+gvl_g1r_voice42_reactioncrimesuspect_0:
+  belarusian: "Чым табе дапамагчы?"
+gvl_g1r_voice42_reactiongeneralsurprisegeneric_2:
+  belarusian: "Халера!"
+gvl_g1r_voice43_addressgreetingfriendly_0:
+  belarusian: "Прывітаньне."
+gvl_g1r_voice43_addresspointoutcharacter_0:
+  belarusian: "Ён там."
+gvl_g1r_voice43_conversationdailyroutinepatrol_0:
+  belarusian: "Так трымаць!"
+gvl_g1r_voice43_conversationpassbyncsldtosld_1:
+  belarusian: "Прывітаньне."
+gvl_g1r_voice43_reactioncombatstartyouaskedforit_0:
+  belarusian: "Сам напрасіўся!"
+gvl_g1r_voice43_reactioncombattaunttrainingfight_5:
+  belarusian: "Ну давай жа!"
+gvl_g1r_voice43_reactioncrimealarmcallguards_3:
+  belarusian: "Варта! Сюды!"
+gvl_g1r_voice43_reactioncrimealertedpickpocket_1:
+  belarusian: "Гэй, рукі прэч!"
+gvl_g1r_voice43_reactioncrimepickpocketingfailed_1:
+  belarusian: "Рукі прэч!"
+gvl_g1r_voice43_reactiongeneralnotnow_0:
+  belarusian: "Не цяпер."
+gvl_g1r_voice43_reactionsleepdisturbedintruder_0:
+  belarusian: "Гэй, а ТЫ як сюды трапіў?"
+gvl_g1r_voice43_reactionwarningweapondownrangedcrossbow_4:
+  belarusian: "Што ты спрабуеш зрабіць?"
+gvl_g1r_voice43_reactionwatchfightendkilledgood_3:
+  belarusian: "Так яму і трэба!"
+gvl_g1r_voice44_addressgreetingfriendly_0:
+  belarusian: "Прывітаньне."
+gvl_g1r_voice44_addressgreetingoc_0:
+  belarusian: "За Гомэза!"
+gvl_g1r_voice44_addresspointoutcharacter_0:
+  belarusian: "Ён там."
+gvl_g1r_voice44_conversationdailyroutinepatrol_0:
+  belarusian: "Так трымаць!"
+gvl_g1r_voice44_reactionblockinginsistoutofmyway_0:
+  belarusian: "Ты што, глухі? ПРАЧ З ДАРОГІ!!"
+gvl_g1r_voice44_reactioncombatstartyouaskedforit_0:
+  belarusian: "Сам напрасіўся!"
+gvl_g1r_voice44_reactioncrimealarmcallguards_3:
+  belarusian: "Варта! Сюды!"
+gvl_g1r_voice44_reactioncrimepickpocketingfailed_1:
+  belarusian: "І што гэта павінна азначаць?"
+gvl_g1r_voice44_reactiongeneralnotnow_0:
+  belarusian: "Не цяпер."
+gvl_g1r_voice44_reactiongeneralsurprisegeneric_2:
+  belarusian: "Халера!"
+gvl_g1r_voice44_reactionwarningweapondownmelee_0:
+  belarusian: "Што ты зьбіраесься рабіць з гэтай зброяй?"
+gvl_g1r_voice45_addressgreetingfriendly_0:
+  belarusian: "Прывітаньне."
+gvl_g1r_voice45_addresspointoutcharacter_0:
+  belarusian: "Ён там."
+gvl_g1r_voice45_conversationdailyroutinepatrol_0:
+  belarusian: "Так трымаць!"
+gvl_g1r_voice45_conversationpassby_3:
+  belarusian: "Прывітаньне."
+gvl_g1r_voice45_conversationpassbyncsldtosld_1:
+  belarusian: "Прывітаньне."
+gvl_g1r_voice45_conversationpassbyocgrdtogrd_1:
+  belarusian: "Прывітаньне."
+gvl_g1r_voice45_conversationpassbyscnov_0:
+  belarusian: "Здароў, чалавеча."
+gvl_g1r_voice45_reactioncombatstartyouaskedforit_0:
+  belarusian: "Сам напрасіўся!"
+gvl_g1r_voice45_reactioncrimealarmcallguards_3:
+  belarusian: "Варта! Сюды!"
+gvl_g1r_voice45_reactioncrimealertedpickpocket_2:
+  belarusian: "Рукі прэч!"
+gvl_g1r_voice45_reactiongeneralnotnowban_0:
+  belarusian: "Не цяпер."
+gvl_g1r_voice45_reactiongeneralsurprisegeneric_2:
+  belarusian: "Халера!"
+gvl_g1r_voice45_reactionsleepdisturbedintruder_0:
+  belarusian: "Гэй, а ТЫ як сюды трапіў?"
+gvl_g1r_voice45_reactionwarningweapondownmelee_0:
+  belarusian: "Што ты зьбіраесься рабіць з гэтай зброяй?"
+gvl_g1r_voice45_reactionwatchfightendkilledgood_3:
+  belarusian: "Так яму і трэба!"
+gvl_g1r_voice45_reactionwatchfightinitialtheresafight_0:
+  belarusian: "Бойка!"
+gvl_g1r_voice46_addressgreetingfriendly_0:
+  belarusian: "Прывітаньне."
+gvl_g1r_voice46_addresspointoutcharacter_0:
+  belarusian: "Ён там."
+gvl_g1r_voice46_conversationdailyroutinepatrol_0:
+  belarusian: "Так трымаць!"
+gvl_g1r_voice46_conversationnovsleeperfoundambient1_0:
+  belarusian: "Прачніся!"
+gvl_g1r_voice46_conversationpassbyncsldtosld_1:
+  belarusian: "Прывітаньне."
+gvl_g1r_voice46_conversationpassbyscnov_0:
+  belarusian: "Здароў, чалавеча."
+gvl_g1r_voice46_reactioncombatstartmonsterorc_5:
+  belarusian: "Бязь літасьці!"
+gvl_g1r_voice46_reactioncombatstartyouaskedforit_0:
+  belarusian: "Сам напрасіўся!"
+gvl_g1r_voice46_reactiongeneralnotnow_0:
+  belarusian: "Не цяпер."
+gvl_g1r_voice46_reactionsleepdisturbedintruder_0:
+  belarusian: "Гэй, а ТЫ як сюды трапіў?"
+gvl_g1r_voice47_addressgreetingfriendly_0:
+  belarusian: "Вітаю."
+gvl_g1r_voice47_addressgreetingoc_0:
+  belarusian: "За Гомэза!"
+gvl_g1r_voice47_addresspointoutcharacter_0:
+  belarusian: "Ён там."
+gvl_g1r_voice47_conversationdailyroutineswamppropaganda_7:
+  belarusian: "Прачніся!"
+gvl_g1r_voice47_reactionblockingoutofmyway_0:
+  belarusian: "Прэч з дарогі!"
+gvl_g1r_voice47_reactioncombattaunttrainingfight_5:
+  belarusian: "Ну давай жа!"
+gvl_g1r_voice47_reactioncrimealarmcallguards_3:
+  belarusian: "Варта! Сюды!"
+gvl_g1r_voice47_reactioncrimesuspect_0:
+  belarusian: "Чым табе дапамагчы?"
+gvl_g1r_voice47_reactionsleepdisturbedintruder_0:
+  belarusian: "Гэй, а ТЫ як сюды трапіў?"
+gvl_g1r_voice47_reactionwarningweapondownrangedcrossbow_4:
+  belarusian: "Што ты спрабуеш зрабіць?"
+gvl_g1r_voice47_reactionwatchfightcheerheyheyhey_0:
+  belarusian: "Мацней!"
+gvl_g1r_voice47_reactionwatchfightenddefeatedvictory_0:
+  belarusian: "Так яму і трэба!"
+gvl_g1r_voice47_reactionwatchfightendkilledgood_3:
+  belarusian: "Так яму і трэба!"
+gvl_g1r_voice48_addressgreetingfriendly_0:
+  belarusian: "Вітаю."
+gvl_g1r_voice48_addresspointoutcharacter_0:
+  belarusian: "Ён там."
+gvl_g1r_voice48_conversationdailyroutinepatrol_0:
+  belarusian: "Так трымаць!"
+gvl_g1r_voice48_conversationpassbyncsldtosld_1:
+  belarusian: "Прывітаньне."
+gvl_g1r_voice48_conversationpassbyscnov_0:
+  belarusian: "Здароў, чалавеча."
+gvl_g1r_voice48_reactionblockingoutofmyway_0:
+  belarusian: "Прэч з дарогі!"
+gvl_g1r_voice48_reactioncombatstartyouaskedforit_0:
+  belarusian: "Сам напрасіўся!"
+gvl_g1r_voice48_reactioncombattaunttrainingfight_5:
+  belarusian: "Ну давай жа!"
+gvl_g1r_voice48_reactioncrimealertedpickpocket_2:
+  belarusian: "Рукі прэч!"
+gvl_g1r_voice48_reactioncrimepickpocketingheard_1:
+  belarusian: "Рукі прэч!"
+gvl_g1r_voice48_reactiongeneralnotnow_0:
+  belarusian: "Не цяпер."
+gvl_g1r_voice48_reactionsleepdisturbedintruder_0:
+  belarusian: "Гэй, а ТЫ як сюды трапіў?"
+gvl_g1r_voice48_reactionwarningweapondownmelee_0:
+  belarusian: "Што ты зьбіраесься рабіць з гэтай зброяй?"
+gvl_g1r_voice48_reactionwatchfightinitialtheresafight_0:
+  belarusian: "Бойка!"
+gvl_g1r_voice49_addressgreetingfriendly_0:
+  belarusian: "Вітаю."
+gvl_g1r_voice49_addressgreetingoc_0:
+  belarusian: "Вітаю."
+gvl_g1r_voice49_addresspointoutcharacter_0:
+  belarusian: "Ён там."
+gvl_g1r_voice49_conversationdailyroutinepatrol_0:
+  belarusian: "Так трымаць!"
+gvl_g1r_voice49_reactiongeneralnotnow_0:
+  belarusian: "Не цяпер."
+gvl_g1r_voice49_reactionsleepdisturbedinteraction_3:
+  belarusian: "Ты парушаеш мой спакой!"
+gvl_g1r_voice49_reactionwatchfightenddefeatedvictory_0:
+  belarusian: "Так яму і трэба!"
+gvl_g1r_voice49_reactionwatchfightendkilledgood_3:
+  belarusian: "Так яму і трэба!"
+gvl_g1r_voice51_jan_addressgreetingfriendly_0:
+  belarusian: "Прывітаньне."
+gvl_g1r_voice51_jan_addresspointoutcharacter_0:
+  belarusian: "Ён там."
+gvl_g1r_voice51_jan_conversationpassby_1:
+  belarusian: "Што такое?"
+gvl_g1r_voice51_jan_reactioncombatstartyouaskedforit_0:
+  belarusian: "Сам напрасіўся!"
+gvl_g1r_voice51_jan_reactioncombattaunttrainingfight_5:
+  belarusian: "Ну давай жа!"
+gvl_g1r_voice51_jan_reactionsleepdisturbedintruder_0:
+  belarusian: "Гэй, а ТЫ як сюды трапіў?"
+gvl_g1r_voice51_jan_reactionwarningweapondownmelee_0:
+  belarusian: "Што ты зьбіраесься рабіць з гэтай зброяй?"
+gvl_g1r_voice51_jan_reactionwatchfightendkilledgood_3:
+  belarusian: "Так яму і трэба!"
+gvl_g1r_voice52_haenno_reactioncrimethiefhandsoff_0:
+  belarusian: "Рукі прэч!"
+gvl_g1r_voice52_haenno_reactiongeneralnotnow_0:
+  belarusian: "Не цяпер."
+gvl_g1r_voice52_haenno_reactionwatchfightcheerooh_0:
+  belarusian: "О-о-ох!"
+gvl_g1r_voice52_haenno_reactionwatchfightinitialtheresafight_0:
+  belarusian: "Бойка!"
+gvl_g1r_voice53_cohsel_addressgreetingfriendly_0:
+  belarusian: "Прывітаньне."
+gvl_g1r_voice53_cohsel_addresspointoutcharacter_0:
+  belarusian: "Ён там."
+gvl_g1r_voice53_cohsel_conversationpassby_1:
+  belarusian: "Што такое?"
+gvl_g1r_voice53_cohsel_reactioncrimealertedpickpocket_2:
+  belarusian: "Рукі прэч!"
+gvl_g1r_voice53_cohsel_reactiongeneralnotnow_0:
+  belarusian: "Не цяпер."
+gvl_g1r_voice53_cohsel_reactiongeneralsurprisegeneric_2:
+  belarusian: "Халера!"
+gvl_g1r_voice53_cohsel_reactionlootitemweapon_2:
+  belarusian: "Дзякуй за зброю!"
+gvl_g1r_voice53_cohsel_reactionwarningweapondownrangedcrossbow_4:
+  belarusian: "Што ты спрабуеш зрабіць?"
+gvl_g1r_voice53_cohsel_reactionwatchfightcheerheyheyhey_0:
+  belarusian: "Мацней!"
+gvl_g1r_voice53_cohsel_reactionwatchfightenddefeatedvictory_0:
+  belarusian: "Так яму і трэба!"
+gvl_g1r_voice53_cohsel_reactionwatchfightendkilledgood_3:
+  belarusian: "Так яму і трэба!"
+gvl_g1r_voice54_maddiego_reactionnoisedamage_0:
+  belarusian: "Аргх"
+gvl_g1r_voice55_madgorn_reactionnoisedamage_0:
+  belarusian: "Аргх"
+gvl_g1r_voice56_madlester_reactioncombattaunttodeathselfhealthhigh_0:
+  belarusian: "Сам напрасіўся!"
+gvl_g1r_voice56_madlester_reactionnoisedamage_0:
+  belarusian: "Аргх"
+gvl_g1r_voice56_madlester_reactionnoisedamagehealthlow_0:
+  belarusian: "Гэй! Глядзі мне!"
+gvl_g1r_voice60_undeadorcm_reactioncombatstart_0:
+  belarusian: "Цяпер атрымаеш у пысу…"
+gvl_g1r_voice60_undeadorcm_reactionnoisedamage_0:
+  belarusian: "Аргх"
+gvl_g1r_voice61_flex_addressgreetingfriendly_0:
+  belarusian: "Прывітаньне."
+gvl_g1r_voice61_flex_reactioncrimethiefthatsmyweapon_3:
+  belarusian: "Аддай маю зброю!"
+gvl_g1r_voice62_lutter_reactioncrimealertedpickpocket_1:
+  belarusian: "Рукі прэч!"
+gvl_g1r_voice62_lutter_reactiongeneralnotnow_0:
+  belarusian: "Не цяпер."
+gvl_g1r_voice62_lutter_reactionwatchfightcheerheyheyhey_0:
+  belarusian: "Мацней!"
+gvl_g1r_voice62_lutter_reactionwatchfightenddefeatedvictory_0:
+  belarusian: "Так яму і трэба!"
+gvl_g1r_voice63_drpymonte_addressgreetingfriendly_0:
+  belarusian: "Прывітаньне."
+gvl_g1r_voice63_drpymonte_reactiongeneralnotnow_0:
+  belarusian: "Не цяпер."
+gvl_g1r_voice63_drpymonte_reactionsleepdisturbedintruder_0:
+  belarusian: "Гэй, а ТЫ як сюды трапіў?"
+gvl_g1r_voice64_vanlange_addressgreetingfriendly_0:
+  belarusian: "Прывітаньне."
+gvl_g1r_voice64_vanlange_reactioncombatbeatenyoullbesorryforthis_1:
+  belarusian: "Ты пра гэта пашкадуеш!"
+gvl_g1r_voice64_vanlange_reactioncrimepickpocketingheard_1:
+  belarusian: "Рукі прэч!"
+gvl_g1r_voice64_vanlange_reactioncrimethiefwhatdidyouinthere_0:
+  belarusian: "Што ты там рабіў?"
+gvl_g1r_voice64_vanlange_reactiongeneralnotnow_0:
+  belarusian: "Не цяпер."
+gvl_g1r_voice64_vanlange_reactionwatchfightenddefeatedmercy_0:
+  belarusian: "Зь яго хопіць!"
+gvl_g1r_voice64_vanlange_reactionwatchfightenddefeatedvictory_3:
+  belarusian: "Так яму і трэба!"
+gvl_g1r_voice64_vanlange_reactionwatchfightendkilledgood_3:
+  belarusian: "Так яму і трэба!"
+gvl_g1r_voice64_vanlange_reactionwatchfightinitialtheresafight_0:
+  belarusian: "Бойка!"
+gvl_g1r_voice65_specki_addressgreetingfriendly_0:
+  belarusian: "Прывітаньне."
+gvl_g1r_voice65_specki_reactioncrimepickpocketingheard_1:
+  belarusian: "Рукі прэч!"
+gvl_g1r_voice65_specki_reactiongeneralnotnow_0:
+  belarusian: "Не цяпер."
+gvl_g1r_voice65_specki_reactionwatchfightcheerheyheyhey_0:
+  belarusian: "Мацней!"
+gvl_g1r_voice65_specki_reactionwatchfightenddefeatedvictory_0:
+  belarusian: "Так яму і трэба!"
+gvl_g1r_voice65_specki_reactionwatchfightendkilledgood_3:
+  belarusian: "Так яму і трэба!"
+gvl_g1r_voice66_unicorn_addressgreetingfriendly_0:
+  belarusian: "Прывітаньне."
+gvl_g1r_voice66_unicorn_reactioncrimealertedpickpocket_1:
+  belarusian: "Гэй, рукі прэч!"
+gvl_g1r_voice66_unicorn_reactioncrimepickpocketingfailed_1:
+  belarusian: "Рукі прэч!"
+gvl_g1r_voice66_unicorn_reactiongeneralnotnow_0:
+  belarusian: "Не цяпер."
+gvl_g1r_voice66_unicorn_reactionsleepdisturbedintruder_0:
+  belarusian: "Гэй, а ТЫ як сюды трапіў?"
+gvl_g1r_voice66_unicorn_reactionwatchfightendkilledgood_3:
+  belarusian: "Так яму і трэба!"
+svm_10_aargh_1:
+  belarusian: "Аргх"
+svm_10_aargh_2:
+  belarusian: "Аргх"
+svm_10_aargh_3:
+  belarusian: "Аргх"
+svm_10_alarm:
+  belarusian: "Варта! Сюды!"
+svm_10_algreetings:
+  belarusian: "За Гомэза!"
+svm_10_awake:
+  belarusian: "(пазяхае)"
+svm_10_berzerk:
+  belarusian: "У-У-А-А-А-Р-Р-Г-Г-Г-Х-Х!!!"
+svm_10_cheerfight:
+  belarusian: "Бязь літасьці!"
+svm_10_cheerfriend:
+  belarusian: "Дабі яго!!"
+svm_10_dead:
+  belarusian: "А-аргл"
+svm_10_diemonster:
+  belarusian: "Брудныя пачвары!"
+svm_10_diemortalenemy:
+  belarusian: "Цяпер табе канец!"
+svm_10_dirtythief:
+  belarusian: "Злодзей! Я цябе прыкончу!"
+svm_10_friendlygreetings:
+  belarusian: "Прывітаньне."
+svm_10_getoutofhere:
+  belarusian: "Прэч адсюль!"
+svm_10_getthingsright:
+  belarusian: "Гэта будзе нялёгка выправіць!"
+svm_10_giveittome:
+  belarusian: "Дай сюды!"
+svm_10_handsoff:
+  belarusian: "Пацук! Рукі прэч!"
+svm_10_hedefeatedhim:
+  belarusian: "Ды ён і ад лёгкага ветрыку сам бы паваліўся."
+svm_10_hedeservedit:
+  belarusian: "Так яму і трэба!"
+svm_10_hekilledhim:
+  belarusian: "Ты ўжо, лічы, мярцьвяк! Будзеш ведаць, як забіваць людзей."
+svm_10_help:
+  belarusian: "Адыходзім!"
+svm_10_heyheyhey:
+  belarusian: "Мацней!"
+svm_10_intruderalert:
+  belarusian: "ТРЫВОГА!!! ЧУЖЫНЕЦ!!!"
+svm_10_isaidstopmagic:
+  belarusian: "Неадкладна перастань!!!"
+svm_10_isaidweapondown:
+  belarusian: "Ты што робіш? Сутычкі са мной шукаеш?"
+svm_10_isaidwhatdoyouwant:
+  belarusian: "Чым табе дапамагчы?"
+svm_10_itakeyourweapon:
+  belarusian: "Гэтая зброя цяпер мая!"
+svm_10_itookyourore:
+  belarusian: "Вазьму ў цябе крыху руды!"
+svm_10_itwasagoodfight:
+  belarusian: "Ты яго правучыў!"
+svm_10_iwillteachyourespectforforeignproperty:
+  belarusian: "Я цябе папярэджваў. Кранеш мае рэчы — будзе табе бяда!"
+svm_10_letsforgetourlittlefight:
+  belarusian: "Гэй, чалавеча! Давай забудзем нашу невялікую сварку, добра?"
+svm_10_lookaway:
+  belarusian: "Мяне тут, можна сказаць, няма…"
+svm_10_lookingfortroubleagain:
+  belarusian: "Зноў на мяне нарываесься?"
+svm_10_magegreetings:
+  belarusian: "За гонар магіі!"
+svm_10_makeway:
+  belarusian: "Прапусьці."
+svm_10_nevertrythatagain:
+  belarusian: "Паспрабуй яшчэ раз — пашкадуеш."
+svm_10_nolearnnopoints:
+  belarusian: "Я нічога не магу цябе навучыць. Табе не хапае досьведу."
+svm_10_nolearnovermax:
+  belarusian: "Ты дасягнуў мяжы сваіх магчымасьцяў. Лепш навучыся чаму-небудзь іншаму."
+svm_10_nolearnyoualreadyknow:
+  belarusian: "Каб стаць майстрам, спачатку трэба стаць дасьведчаным!"
+svm_10_nolearnyourebetter:
+  belarusian: "Цяпер у цябе ўжо лепей выходзіць!"
+svm_10_notnow:
+  belarusian: "Не цяпер."
+svm_10_nowwait:
+  belarusian: "Пара расплачвацца!"
+svm_10_nowwaitintruder:
+  belarusian: "Цяпер ты мой, чужынец!"
+svm_10_okaykeepit:
+  belarusian: "Ды пакінь сабе гэты хлам!"
+svm_10_om:
+  belarusian: "Омм"
+svm_10_ooh:
+  belarusian: "Не даруй яму!"
+svm_10_outofmyway:
+  belarusian: "З дарогі!"
+svm_10_runcoward:
+  belarusian: "Баязьлівец, вярніся!"
+svm_10_sectgreetings:
+  belarusian: "Прачніся!"
+svm_10_shitnoore:
+  belarusian: "Халера, ані руды!"
+svm_10_shitwhatamonster:
+  belarusian: "Ну і пачвара, ратуйся хто можа!"
+svm_10_smalltalk01:
+  belarusian: "…калі ты так лічыш…"
+svm_10_smalltalk03:
+  belarusian: "…гэта было ня вельмі разумна…"
+svm_10_smalltalk04:
+  belarusian: "…лепш мне ў гэта ня лезьці…"
+svm_10_smalltalk06:
+  belarusian: "…было ясна, што будзе ліха…"
+svm_10_smalltalk07:
+  belarusian: "…але нікому пра гэта ні слова, людзям ня трэба ведаць."
+svm_10_smalltalk08:
+  belarusian: "…такога больш не паўторыцца…"
+svm_10_smalltalk09:
+  belarusian: "…нешта ў гэтай гісторыі ўсё ж ёсьць…"
+svm_10_smalltalk10:
+  belarusian: "…трэба думаць, што кажаш людзям…"
+svm_10_smalltalk11:
+  belarusian: "…абы мяне гэта ня тычылася…"
+svm_10_smalltalk12:
+  belarusian: "…ня вер усяму, што чуеш…"
+svm_10_smalltalk13:
+  belarusian: "…але на ягоным месцы быць не хацелася б…"
+svm_10_smalltalk14:
+  belarusian: "…кожны раз адно і тое ж…"
+svm_10_smalltalk16:
+  belarusian: "…калісьці ўсё пайшло б зусім інакш…"
+svm_10_smalltalk17:
+  belarusian: "…людзі заўсёды балбочуць…"
+svm_10_smalltalk18:
+  belarusian: "…слухаць тваю балбатню я больш ня буду…"
+svm_10_smalltalk19:
+  belarusian: "…спадзявайся на кагосьці — і трапіш у бяду, так ужо ёсьць…"
+svm_10_smalltalk20:
+  belarusian: "…сумняваюся, што гэта калі-небудзь зьменіцца…"
+svm_10_smalltalk22:
+  belarusian: "…пачакай. Лепш нікуды не сьпяшацца…"
+svm_10_smalltalk23:
+  belarusian: "…я думаў, гэта даўно высьветлілі…"
+svm_10_smalltalk24:
+  belarusian: "…давай лепш пагаворым пра нешта іншае…"
+svm_10_stolefrommage:
+  belarusian: "Ты, гляджу, пазычыў у магаў пару рэчаў, га?"
+svm_10_stopmagic:
+  belarusian: "Спыні гэтае чарадзейства!"
+svm_10_strange:
+  belarusian: "Выходзь! Пакажыся!"
+svm_10_suckerdefeatedebr:
+  belarusian: "Ты зваліў руднага барона!"
+svm_10_suckerdefeatedgur:
+  belarusian: "Ты адолеў аднаго з гуру."
+svm_10_suckerdefeatedmage:
+  belarusian: "Перамагчы мага…"
+svm_10_suckerdefeatednov_guard:
+  belarusian: "Перш чым біць паслушнікаў, даведайся, каму ты пераходзіш дарогу!"
+svm_10_suckerdefeatedvlk_guard:
+  belarusian: "Мне тут трэба трымаць парадак! Дай маім людзям спакой!"
+svm_10_suckergotsome:
+  belarusian: "Га? Пысу табе адпаліравалі? Так табе і трэба!"
+svm_10_thatsmyweapon:
+  belarusian: "Аддай маю зброю!"
+svm_10_thereheis:
+  belarusian: "Ён там."
+svm_10_theresafight:
+  belarusian: "О, бойка!"
+svm_10_theykilledmyfriend:
+  belarusian: "Яны забілі аднаго з нашых. Мяне гэта страшэнна злуе!"
+svm_10_watchyouraim:
+  belarusian: "Прыбяры гэтую штуку, а то я прыбяру яе за цябе!"
+svm_10_watchyouraimangry:
+  belarusian: "Шукаеш бяды — цэлься ў мяне й далей!"
+svm_10_weapondown:
+  belarusian: "Апусьці зброю!"
+svm_10_wewillmeetagain:
+  belarusian: "Ты мяне яшчэ ўспомніш!!"
+svm_10_whatareyoudoing:
+  belarusian: "Гэй! Асьцярожна! Яшчэ раз — і атрымаеш!"
+svm_10_whatdidyouinthere:
+  belarusian: "Што ты там рабіў?"
+svm_10_whatsthissupposedtobe:
+  belarusian: "Гэй, ты! Чаго ты тут крадзесься?"
+svm_10_whyyouareinhere:
+  belarusian: "Выйдзі, а то паклічу варту!"
+svm_10_wisemove:
+  belarusian: "Пашанцавала табе."
+svm_10_yeahwelldone:
+  belarusian: "Урэж яму па пысе!"
+svm_10_yesyes:
+  belarusian: "Добра, добра! Не панікуй! Ты перамог."
+svm_10_youaskedforit:
+  belarusian: "Ты сам гэтага хацеў!"
+svm_10_youattackedmycharge:
+  belarusian: "Маіх хлопцаў ніхто не чапае!"
+svm_10_youcankeepthecrap:
+  belarusian: "Бяры. Мне яно ўсё роўна не патрэбнае."
+svm_10_youdeaforwhat:
+  belarusian: "Табе што, у мазгі гэта ўбіць? Валі адсюль!"
+svm_10_youdefeatedmewell:
+  belarusian: "Віншую! Ты перамог. Добры быў бой."
+svm_10_youdefeatedmycomrade:
+  belarusian: "Ты зваліў майго сябра."
+svm_10_youdefeatednov_guard:
+  belarusian: "Кранеш паслушніка яшчэ раз — пашкадуеш!"
+svm_10_youdefeatedvlk_guard:
+  belarusian: "За кожнага з маіх падапечных дорага заплаціш."
+svm_10_youdisturbedmyslumber:
+  belarusian: "Навошта ты мяне разбудзіў?"
+svm_10_youkilledebr:
+  belarusian: "Ты забіў руднага барона! Чалавеча, ты што, зусім звар’яцеў?!"
+svm_10_youkilledgur:
+  belarusian: "Ты забіў гуру! Божа, ня веру!"
+svm_10_youkilledmage:
+  belarusian: "Ты забіў мага! І як ты зьбіраесься гэта апраўдаць?"
+svm_10_youkilledmyfriend:
+  belarusian: "На тваім сумленьні адзін з нашых. Яшчэ адна маленькая памылка — і наступны будзеш ты!"
+svm_10_youkilledncfolk:
+  belarusian: "Новы лягер панёс трагічную страту, і, здаецца, ты да гэтага датычны!"
+svm_10_youkilledocfolk:
+  belarusian: "Адзін са Старога лягера мёртвы, і ў сувязі зь ягонай сьмерцю называюць тваё імя…"
+svm_10_youkilledoneofus:
+  belarusian: "Ты забіў аднаго з маіх людзей. Цяпер я заб’ю ЦЯБЕ!"
+svm_10_youkilledpsifolk:
+  belarusian: "У Брацтве на аднаго верніка менш, і ён на тваім сумленьні!"
+svm_10_youllbesorryforthis:
+  belarusian: "Ты гэта адчуеш! Гад!"
+svm_10_youstillnothaveenough:
+  belarusian: "Бачу, табе ў пысу захацелася!"
+svm_10_youstolefromebr:
+  belarusian: "Чалавеча! Ты абакраў рудных баронаў! Яны будуць шалець!"
+svm_10_youstolefromgur:
+  belarusian: "Ты, гляджу, пазычыў у гуру пару рэчаў. Толькі папасьціся на гэтым было ня надта разумна!"
+svm_10_youstolefromme:
+  belarusian: "Не спрабуй больш, злодзею!"
+svm_10_youstolefromus:
+  belarusian: "У цябе нашы рэчы. Лепш вярні."
+svm_10_youviolatedforbiddenterritory:
+  belarusian: "Гэй! Адкуль ты ўзяўся?"
+svm_10_youwannafoolme:
+  belarusian: "Ты што, мяне за дурня маеш?!"
+svm_11_aargh_1:
+  belarusian: "Аргх"
+svm_11_aargh_2:
+  belarusian: "Аргх"
+svm_11_aargh_3:
+  belarusian: "Аргх"
+svm_11_alarm:
+  belarusian: "Варта! Сюды!"
+svm_11_algreetings:
+  belarusian: "За Гомэза!"
+svm_11_awake:
+  belarusian: "(пазяхае)"
+svm_11_berzerk:
+  belarusian: "У-У-А-А-А-Р-Р-Г-Г-Г-Х-Х!!!"
+svm_11_cheerfight:
+  belarusian: "Хопіць зь ім гуляцца!"
+svm_11_cheerfriend:
+  belarusian: "Ну давай, ты ж зь ім справісься, праўда?"
+svm_11_dead:
+  belarusian: "А-аргл"
+svm_11_diemonster:
+  belarusian: "Калі будуць і далей трапляцца мне на шляху, дык і выздыхаюць!"
+svm_11_diemortalenemy:
+  belarusian: "Нажываеш ворагаў — умей зь імі спраўляцца. Памры."
+svm_11_dirtythief:
+  belarusian: "Красьці — справа нявыгадная!"
+svm_11_friendlygreetings:
+  belarusian: "Прывітаньне."
+svm_11_getoutofhere:
+  belarusian: "Прэч адсюль, а то ў мяне пабяжыш!"
+svm_11_getthingsright:
+  belarusian: "Гэта будзе нялёгка выправіць!"
+svm_11_giveittome:
+  belarusian: "Ну давай, аддай!"
+svm_11_handsoff:
+  belarusian: "Прыбяры свае брудныя рукі!"
+svm_11_hedefeatedhim:
+  belarusian: "Добры быў удар!"
+svm_11_hedeservedit:
+  belarusian: "Ды ўсё роўна! Ён заслужыў!"
+svm_11_hekilledhim:
+  belarusian: "Ты яго забіў! Будзе вялікая бяда!"
+svm_11_help:
+  belarusian: "Адыходзім!"
+svm_11_heyheyhey:
+  belarusian: "Ну давай жа!"
+svm_11_heyyou:
+  belarusian: "Эй, ты!"
+svm_11_intruderalert:
+  belarusian: "ТРЫВОГА!!! ЧУЖЫНЕЦ!!!"
+svm_11_isaidstopmagic:
+  belarusian: "Перастань, кажу! Неадкладна!"
+svm_11_isaidweapondown:
+  belarusian: "Прыбяры гэтую штуку, а то табе канец!"
+svm_11_isaidwhatdoyouwant:
+  belarusian: "Чым табе дапамагчы?"
+svm_11_itakeyourweapon:
+  belarusian: "Я буду даглядаць тваю зброю лепш, чым ты!"
+svm_11_itookyourore:
+  belarusian: "Як міла, што ты пакінуў мне крыху сваёй руды!"
+svm_11_itwasagoodfight:
+  belarusian: "Малайчына! Чыстая работа!"
+svm_11_iwillteachyourespectforforeignproperty:
+  belarusian: "Здаецца, давядзецца даць табе па пальцах!"
+svm_11_letsforgetourlittlefight:
+  belarusian: "Добра, забудзем нашу невялікую сварку."
+svm_11_lookaway:
+  belarusian: "Я ў гэта ня ўмешваюся!"
+svm_11_lookingfortroubleagain:
+  belarusian: "Зноў на мяне нарываесься?"
+svm_11_magegreetings:
+  belarusian: "За гонар магіі!"
+svm_11_makeway:
+  belarusian: "Можна мне тут прайсьці?"
+svm_11_nevertrythatagain:
+  belarusian: "Больш так не рабі!"
+svm_11_nolearnnopoints:
+  belarusian: "Я нічога не магу цябе навучыць. Табе не хапае досьведу."
+svm_11_nolearnovermax:
+  belarusian: "Ты дасягнуў мяжы сваіх магчымасьцяў. Лепш навучыся чаму-небудзь іншаму."
+svm_11_nolearnyoualreadyknow:
+  belarusian: "Каб стаць майстрам, спачатку трэба стаць дасьведчаным!"
+svm_11_nolearnyourebetter:
+  belarusian: "Ты ўжо ўмееш лепей!"
+svm_11_notnow:
+  belarusian: "Не цяпер."
+svm_11_nowwait:
+  belarusian: "Ня трэба было гэтага рабіць!"
+svm_11_nowwaitintruder:
+  belarusian: "Гэй, чужынец. Зараз я цябе правучу!"
+svm_11_okaykeepit:
+  belarusian: "Добра! Яно тваё."
+svm_11_om:
+  belarusian: "Омм"
+svm_11_ooh:
+  belarusian: "Ой! Кепска!"
+svm_11_outofmyway:
+  belarusian: "Адыдзі ўбок!"
+svm_11_runcoward:
+  belarusian: "І каб тут болей і носу не паказваў!"
+svm_11_sectgreetings:
+  belarusian: "Прачніся!"
+svm_11_shitnoore:
+  belarusian: "Нічога, ані руды!"
+svm_11_shitwhatamonster:
+  belarusian: "Гэты для мяне завялікі!"
+svm_11_smalltalk01:
+  belarusian: "…калі ты так лічыш…"
+svm_11_smalltalk03:
+  belarusian: "…гэта было ня вельмі разумна…"
+svm_11_smalltalk04:
+  belarusian: "…лепш мне ў гэта ня лезьці…"
+svm_11_smalltalk06:
+  belarusian: "…было ясна, што будзе ліха…"
+svm_11_smalltalk07:
+  belarusian: "…але нікому пра гэта ні слова, людзям ня трэба ведаць."
+svm_11_smalltalk08:
+  belarusian: "…такога больш не паўторыцца…"
+svm_11_smalltalk09:
+  belarusian: "…нешта ў гэтай гісторыі ўсё ж ёсьць, бо…"
+svm_11_smalltalk10:
+  belarusian: "…трэба думаць, што кажаш людзям…"
+svm_11_smalltalk11:
+  belarusian: "…абы толькі мяне гэта не закранала…"
+svm_11_smalltalk12:
+  belarusian: "…ня вер усяму, што чуеш…"
+svm_11_smalltalk13:
+  belarusian: "…але на ягоным месцы я б быць не хацеў, бо ён"
+svm_11_smalltalk14:
+  belarusian: "…і кожны раз тая самая гісторыя…"
+svm_11_smalltalk16:
+  belarusian: "…ну, калісьці ўсё пайшло б зусім інакш…"
+svm_11_smalltalk17:
+  belarusian: "…людзі заўсёды балбочуць…"
+svm_11_smalltalk18:
+  belarusian: "…больш ня буду слухаць усю гэтую балбатню…"
+svm_11_smalltalk19:
+  belarusian: "…спадзявайся на кагосьці — і трапіш у бяду, так ужо ёсьць…"
+svm_11_smalltalk20:
+  belarusian: "…сумняваюся, што гэта калі-небудзь зьменіцца…"
+svm_11_smalltalk21:
+  belarusian: "…ты, мусіць, маеш рацыю…"
+svm_11_smalltalk22:
+  belarusian: "…пачакай. Лепш нікуды не сьпяшацца…"
+svm_11_smalltalk23:
+  belarusian: "…я думаў, гэта даўно высьветлілі…"
+svm_11_smalltalk24:
+  belarusian: "…давай лепш пагаворым пра нешта іншае…"
+svm_11_stolefrommage:
+  belarusian: "Ты, гляджу, пазычыў у магаў пару рэчаў, га?"
+svm_11_stopmagic:
+  belarusian: "Каля мяне — ніякага чарадзейства!"
+svm_11_strange:
+  belarusian: "Мм! Халера! Куды ён падзеўся?"
+svm_11_suckerdefeatedebr:
+  belarusian: "Ты адолеў аднаго з рудных баронаў. Уражвае, але дурна. Вельмі дурна."
+svm_11_suckerdefeatedgur:
+  belarusian: "Ты адолеў аднаго з гуру."
+svm_11_suckerdefeatedmage:
+  belarusian: "Перамагчы мага… ня самы разумны ўчынак!"
+svm_11_suckerdefeatednov_guard:
+  belarusian: "Я ахоўваю тутэйшых хлопцаў, а ты аднаго зь іх паклаў…"
+svm_11_suckerdefeatedvlk_guard:
+  belarusian: "Хто чапае капачоў, той лезе ў мой заробак!"
+svm_11_suckergotsome:
+  belarusian: "Атрымаў па шыі? Так табе і трэба!"
+svm_11_thatsmyweapon:
+  belarusian: "Гэта ў цябе мая зброя…?"
+svm_11_theresafight:
+  belarusian: "Паглядзім, хто на гэты раз возьме верх!"
+svm_11_theykilledmyfriend:
+  belarusian: "Яны забілі аднаго з нашых. Калі я дабяруся да той сьвіньні…"
+svm_11_watchyouraim:
+  belarusian: "Апусьці гэтую штуку!"
+svm_11_watchyouraimangry:
+  belarusian: "Дык ты сутычкі са мной шукаеш? Ты ўпэўнены?"
+svm_11_weapondown:
+  belarusian: "Шукаеш бяды — ідзі сюды!"
+svm_11_wewillmeetagain:
+  belarusian: "Ты за гэта яшчэ адкажаш, браток!"
+svm_11_whatareyoudoing:
+  belarusian: "Што ты робіш! Перастань!"
+svm_11_whatdidyouinthere:
+  belarusian: "Што ты там рабіў? Зьнікні, пакуль я цябе не адлупцаваў!"
+svm_11_whatsthissupposedtobe:
+  belarusian: "І што гэта павінна азначаць?"
+svm_11_whyyouareinhere:
+  belarusian: "Гэта мая хаціна. Выйдзі, а то паклічу варту!"
+svm_11_wisemove:
+  belarusian: "Добра! Больш так не рабі!"
+svm_11_yeahwelldone:
+  belarusian: "Мм! Нядрэнна."
+svm_11_yesyes:
+  belarusian: "Добра, добра! Ты перамог!"
+svm_11_youaskedforit:
+  belarusian: "Ня слухаеш — дык і нарвесься на бяду!"
+svm_11_youattackedmycharge:
+  belarusian: "Ты муціш спакой на маім участку! Цяпер мушу цябе прыкончыць!"
+svm_11_youcankeepthecrap:
+  belarusian: "Пакінь сабе, мне яно ўсё роўна не патрэбнае."
+svm_11_youdeaforwhat:
+  belarusian: "Табе што, у мазгі гэта ўбіць? Валі адсюль!"
+svm_11_youdefeatedmewell:
+  belarusian: "Добры быў бой. Балець будзе яшчэ некалькі дзён. Але цяпер усё скончана!"
+svm_11_youdefeatedmycomrade:
+  belarusian: "Хто крыўдзіць маіх сяброў, той крыўдзіць мяне."
+svm_11_youdefeatednov_guard:
+  belarusian: "Кранеш паслушніка яшчэ раз — пашкадуеш!"
+svm_11_youdefeatedvlk_guard:
+  belarusian: "Напад на майго падапечнага можа каштаваць табе галавы."
+svm_11_youdisturbedmyslumber:
+  belarusian: "Ну, што здарылася?"
+svm_11_youkilledebr:
+  belarusian: "Ты забіў руднага барона! Чалавеча, ты што, зусім звар’яцеў?!"
+svm_11_youkilledgur:
+  belarusian: "Ты забіў гуру! Божа, ня веру!"
+svm_11_youkilledmage:
+  belarusian: "Ты забіў мага! І як ты зьбіраесься гэта апраўдаць?"
+svm_11_youkilledmyfriend:
+  belarusian: "Ты парушыў правіла нумар адзін! Ніякіх забойстваў!"
+svm_11_youkilledncfolk:
+  belarusian: "Новы лягер панёс трагічную страту, і, здаецца, ты да гэтага датычны!"
+svm_11_youkilledocfolk:
+  belarusian: "Адзін са Старога лягера мёртвы, і ў сувязі зь ягонай сьмерцю называюць тваё імя…"
+svm_11_youkilledoneofus:
+  belarusian: "Забойства аднаго з нас было тваёй апошняй памылкай!"
+svm_11_youkilledpsifolk:
+  belarusian: "У Брацтве на аднаго верніка менш, і ён на тваім сумленьні!"
+svm_11_youllbesorryforthis:
+  belarusian: "Ня трэба было гэтага рабіць!"
+svm_11_youstillnothaveenough:
+  belarusian: "Я ж ужо аднойчы ўтаптаў цябе ў пыл? Ну, зноў пачынаецца…"
+svm_11_youstolefromebr:
+  belarusian: "Чалавеча! Ты абакраў рудных баронаў! Ох, яны ж будуць лютаваць!"
+svm_11_youstolefromgur:
+  belarusian: "Ты, гляджу, пазычыў у гуру пару рэчаў, так?"
+svm_11_youstolefromme:
+  belarusian: "Ты яшчэ насьмельваесься тут зьяўляцца, брудны злодзей?"
+svm_11_youstolefromus:
+  belarusian: "У цябе нашы рэчы. Лепш аддай іх назад."
+svm_11_youviolatedforbiddenterritory:
+  belarusian: "Гэй, а ТЫ як сюды трапіў?"
+svm_11_youwannafoolme:
+  belarusian: "Са мной такое ня пройдзе, браток!"
+svm_12_aargh_1:
+  belarusian: "Аргх"
+svm_12_aargh_2:
+  belarusian: "Аргх"
+svm_12_aargh_3:
+  belarusian: "Аргх"
+svm_12_alarm:
+  belarusian: "Варта! Сюды!"
+svm_12_algreetings:
+  belarusian: "За Гомэза!"
+svm_12_awake:
+  belarusian: "(пазяхае)"
+svm_12_berzerk:
+  belarusian: "У-У-А-А-А-Р-Р-Г-Г-Г-Х-Х!!!"
+svm_12_cheerfight:
+  belarusian: "Добра!"
+svm_12_cheerfriend:
+  belarusian: "Ну, урэж яму!"
+svm_12_dead:
+  belarusian: "А-аргл"
+svm_12_diemonster:
+  belarusian: "Твой час прыйшоў, гад!!"
+svm_12_diemortalenemy:
+  belarusian: "Пара расплачвацца!"
+svm_12_dirtythief:
+  belarusian: "Злодзей! Я цябе розуму навучу!"
+svm_12_friendlygreetings:
+  belarusian: "Прывітаньне, сябра!"
+svm_12_getoutofhere:
+  belarusian: "Прэч адсюль!"
+svm_12_getthingsright:
+  belarusian: "Гэта будзе нялёгка выправіць!"
+svm_12_giveittome:
+  belarusian: "Проста дай мне гэта!"
+svm_12_handsoff:
+  belarusian: "Рукі прэч!"
+svm_12_hedefeatedhim:
+  belarusian: "Чыстая перамога, я б сказаў!"
+svm_12_hedeservedit:
+  belarusian: "Ён гэта заслужыў!"
+svm_12_hekilledhim:
+  belarusian: "Ты проста бярэш і забіваеш людзей. Ну, цяпер табе не пазайздросьціш!"
+svm_12_help:
+  belarusian: "Халера!"
+svm_12_heyheyhey:
+  belarusian: "Давай, урэж!"
+svm_12_intruderalert:
+  belarusian: "ТРЫВОГА!!!!"
+svm_12_isaidstopmagic:
+  belarusian: "Калі я кажу «хопіць чараваць», я не жартую!"
+svm_12_isaidweapondown:
+  belarusian: "Апусьці гэтую штуку!"
+svm_12_itakeyourweapon:
+  belarusian: "Мне падабаецца гэтая зброя!"
+svm_12_itookyourore:
+  belarusian: "Я ўжо паклапачуся, каб твая руда была добра ўкладзена!"
+svm_12_itwasagoodfight:
+  belarusian: "Вось гэта бойка!"
+svm_12_iwillteachyourespectforforeignproperty:
+  belarusian: "Я цябе папярэджваў. Кранеш мае рэчы — будзе табе бяда!"
+svm_12_letsforgetourlittlefight:
+  belarusian: "Давай забудзем пра тую невялікую сварку, добра?"
+svm_12_lookaway:
+  belarusian: "Нешта здарылася? Я НІЧОГА ня бачыў…"
+svm_12_lookingfortroubleagain:
+  belarusian: "Зноў на мяне нарываесься?"
+svm_12_magegreetings:
+  belarusian: "За гонар магіі!"
+svm_12_makeway:
+  belarusian: "Прапусьці."
+svm_12_nevertrythatagain:
+  belarusian: "Больш так не рабі!"
+svm_12_nolearnnopoints:
+  belarusian: "Я нічому не магу цябе навучыць: ты зусім недасьведчаны."
+svm_12_nolearnovermax:
+  belarusian: "Ты дасягнуў мяжы сваіх магчымасьцяў. Лепш навучыся чаму-небудзь іншаму."
+svm_12_nolearnyoualreadyknow:
+  belarusian: "Каб стаць майстрам, спачатку трэба стаць дасьведчаным!"
+svm_12_nolearnyourebetter:
+  belarusian: "Цяпер у цябе ўжо лепей выходзіць!"
+svm_12_notnow:
+  belarusian: "Не цяпер."
+svm_12_nowwait:
+  belarusian: "Ты напрошваесься на добрае лупцаваньне!"
+svm_12_nowwaitintruder:
+  belarusian: "Цябе адсюль вынесуць!"
+svm_12_okaykeepit:
+  belarusian: "Добра, пакінь сабе!"
+svm_12_om:
+  belarusian: "Омм"
+svm_12_ooh:
+  belarusian: "Асьцярожна!"
+svm_12_outofmyway:
+  belarusian: "Ну давай, прапусьці!"
+svm_12_runcoward:
+  belarusian: "Гэты тып уцякае!"
+svm_12_sectgreetings:
+  belarusian: "Прачніся!"
+svm_12_shitnoore:
+  belarusian: "Халера! Руды няма!"
+svm_12_shitwhatamonster:
+  belarusian: "Гэты для мяне завялікі, я змываюся!"
+svm_12_smalltalk01:
+  belarusian: "…калі ты так лічыш…"
+svm_12_smalltalk03:
+  belarusian: "…гэта было ня вельмі разумна…"
+svm_12_smalltalk04:
+  belarusian: "…лепш мне ў гэта ня лезьці…"
+svm_12_smalltalk06:
+  belarusian: "…было ясна, што будзе ліха…"
+svm_12_smalltalk07:
+  belarusian: "…але нікому пра гэта ні слова, людзям ня трэба ведаць."
+svm_12_smalltalk08:
+  belarusian: "…такога больш не паўторыцца…"
+svm_12_smalltalk09:
+  belarusian: "…нешта ў гэтай гісторыі ўсё ж ёсьць…"
+svm_12_smalltalk10:
+  belarusian: "…трэба думаць, што кажаш людзям…"
+svm_12_smalltalk11:
+  belarusian: "…абы мяне гэта ня тычылася…"
+svm_12_smalltalk12:
+  belarusian: "…ня вер усяму, што чуеш…"
+svm_12_smalltalk13:
+  belarusian: "…але на ягоным месцы быць не хацелася б…"
+svm_12_smalltalk14:
+  belarusian: "…кожны раз адно і тое ж…"
+svm_12_smalltalk16:
+  belarusian: "…калісьці ўсё пайшло б зусім інакш…"
+svm_12_smalltalk17:
+  belarusian: "…людзі заўсёды балбочуць…"
+svm_12_smalltalk18:
+  belarusian: "…больш ня буду слухаць усю гэтую балбатню…"
+svm_12_smalltalk19:
+  belarusian: "…спадзявайся на кагосьці — і трапіш у бяду, так ужо ёсьць…"
+svm_12_smalltalk20:
+  belarusian: "…сумняваюся, што гэта калі-небудзь зьменіцца…"
+svm_12_smalltalk21:
+  belarusian: "…ты, мусіць, маеш рацыю…"
+svm_12_smalltalk22:
+  belarusian: "…пачакай. Лепш нікуды ня кідацца стрымгалоў…"
+svm_12_smalltalk23:
+  belarusian: "…я думаў, гэта даўно ўжо высьветлілася…"
+svm_12_smalltalk24:
+  belarusian: "…давай лепш пагаворым пра нешта іншае…"
+svm_12_stolefrommage:
+  belarusian: "Магі ня любяць, калі хтосьці корпаецца ў іхніх рэчах!"
+svm_12_stopmagic:
+  belarusian: "Хопіць чараваць!"
+svm_12_strange:
+  belarusian: "Але ж ён толькі што быў тут!? Дзіўна!"
+svm_12_suckerdefeatedebr:
+  belarusian: "Ты зваліў руднага барона. Ён уражаны!"
+svm_12_suckerdefeatedgur:
+  belarusian: "Ты адолеў аднаго з гуру. Я ўражаны. Але нават ня думай спрабаваць зноў."
+svm_12_suckerdefeatedmage:
+  belarusian: "Перамагчы мага… ну ты і сьмяльчак!"
+svm_12_suckerdefeatednov_guard:
+  belarusian: "Трэба быць вар’ятам, каб вось так паваліць паслушніка."
+svm_12_suckerdefeatedvlk_guard:
+  belarusian: "І што ты сабе думаў, калі біў капача?"
+svm_12_suckergotsome:
+  belarusian: "Га? Пысу табе адпаліравалі? Так табе і трэба!"
+svm_12_thatsmyweapon:
+  belarusian: "Я б вельмі хацеў вярнуць сваю зброю!"
+svm_12_thereheis:
+  belarusian: "Вунь там."
+svm_12_theresafight:
+  belarusian: "Бойка!"
+svm_12_theykilledmyfriend:
+  belarusian: "Яны забілі аднаго з нашых. Калі я дабяруся да той сьвіньні…"
+svm_12_watchyouraim:
+  belarusian: "Ты цэлісься ў мяне!"
+svm_12_watchyouraimangry:
+  belarusian: "Калі не перастанеш, будзе бяда!"
+svm_12_weapondown:
+  belarusian: "Што ты зьбіраесься рабіць са зброяй, чалавеча!"
+svm_12_wewillmeetagain:
+  belarusian: "У наступны раз усё будзе інакш!"
+svm_12_whatareyoudoing:
+  belarusian: "Гэй, ты сьляпы, ці што?"
+svm_12_whatdidyouinthere:
+  belarusian: "Нечага табе там рабіць!"
+svm_12_whatdoyouwant:
+  belarusian: "Чым табе дапамагчы?"
+svm_12_whatsthissupposedtobe:
+  belarusian: "Чаго ты тут крадзесься?"
+svm_12_whyyouareinhere:
+  belarusian: "Прэч адсюль, а то паклічу варту!"
+svm_12_wisemove:
+  belarusian: "Хутка вучысься!"
+svm_12_yeahwelldone:
+  belarusian: "Даўно пара было!"
+svm_12_yesyes:
+  belarusian: "Спакойна! Ты перамог."
+svm_12_youaskedforit:
+  belarusian: "Добра, ты сам напрасіўся!"
+svm_12_youattackedmycharge:
+  belarusian: "Хто чапае маіх хлопцаў, той потым горка шкадуе!"
+svm_12_youcankeepthecrap:
+  belarusian: "Хм, ды гэта ня страшна! У мяне яшчэ ёсьць!"
+svm_12_youdeaforwhat:
+  belarusian: "Ты глухі ці нарываесься?"
+svm_12_youdefeatedmewell:
+  belarusian: "Ты мне добра наваляў, чалавеча. Сумленны быў бой. Але цяпер усё скончана!"
+svm_12_youdefeatedmycomrade:
+  belarusian: "Ты зваліў майго сябрука, за што?"
+svm_12_youdefeatednov_guard:
+  belarusian: "Кранеш паслушніка яшчэ раз — пашкадуеш!"
+svm_12_youdefeatedvlk_guard:
+  belarusian: "Ты занадта сьмелы: чапаць майго падапечнага можа быць для цябе вельмі небясьпечна."
+svm_12_youdisturbedmyslumber:
+  belarusian: "Хм, што такое? Навошта ты мяне будзіш?"
+svm_12_youkilledebr:
+  belarusian: "Ты забіў руднага барона? Чалавеча, ты зусім з глузду зьехаў?!"
+svm_12_youkilledgur:
+  belarusian: "Ты забіў гуру? Ну і ну, ня веру!"
+svm_12_youkilledmage:
+  belarusian: "Ты забіў мага! І як ты зьбіраесься гэта апраўдаць?"
+svm_12_youkilledmyfriend:
+  belarusian: "На тваім сумленьні адзін з нашых. Яшчэ адна маленькая памылка — і наступны будзеш ты!"
+svm_12_youkilledncfolk:
+  belarusian: "Новы лягер панёс трагічную страту, і, здаецца, ты да гэтага датычны!"
+svm_12_youkilledocfolk:
+  belarusian: "Адзін са Старога лягера мёртвы, і ў сувязі зь ягонай сьмерцю называлі тваё імя…"
+svm_12_youkilledoneofus:
+  belarusian: "Ты забіў аднаго з маіх людзей. Цяпер я заб’ю ЦЯБЕ!"
+svm_12_youkilledpsifolk:
+  belarusian: "У Брацтве на аднаго верніка менш, і ён на тваім сумленьні!"
+svm_12_youllbesorryforthis:
+  belarusian: "Ты пра гэта пашкадуеш!"
+svm_12_youstillnothaveenough:
+  belarusian: "Табе ўсё яшчэ мала?"
+svm_12_youstolefromebr:
+  belarusian: "Чалавеча! Ты абакраў рудных баронаў! Яны ж лютаваць будуць!"
+svm_12_youstolefromgur:
+  belarusian: "Ты абакраў гуру? Мог бы хоць не папасьціся!"
+svm_12_youstolefromme:
+  belarusian: "Ты насьмельваесься тут паказвацца, брудны злодзей?"
+svm_12_youstolefromus:
+  belarusian: "У цябе нашы рэчы. Лепш вярні."
+svm_12_youviolatedforbiddenterritory:
+  belarusian: "Гэй! Адкуль ты ўзяўся?"
+svm_12_youwannafoolme:
+  belarusian: "Ты думаеш, я такі дурны?!"
+svm_13_aargh_1:
+  belarusian: "Аргх"
+svm_13_aargh_2:
+  belarusian: "Аргх"
+svm_13_aargh_3:
+  belarusian: "Аргх"
+svm_13_alarm:
+  belarusian: "Варта, сюды!"
+svm_13_algreetings:
+  belarusian: "За Гомэза!"
+svm_13_awake:
+  belarusian: "(пазяхае)"
+svm_13_berzerk:
+  belarusian: "У-У-А-А-А-Р-Р-Г-Г-Г-Х-Х!!!"
+svm_13_cheerfight:
+  belarusian: "Хачу бачыць кроў!"
+svm_13_cheerfriend:
+  belarusian: "Перакульвай яго!!"
+svm_13_dead:
+  belarusian: "А-аргл"
+svm_13_diemonster:
+  belarusian: "Сёньня ўвечары будзе мяса!"
+svm_13_diemortalenemy:
+  belarusian: "Цяпер твая чарга! Бязь літасьці!"
+svm_13_dirtythief:
+  belarusian: "Брудны злодзей! Я табе рукі паламаю…"
+svm_13_friendlygreetings:
+  belarusian: "У цябе ўсё ў парадку?"
+svm_13_getoutofhere:
+  belarusian: "Шчэзьні! Прэч адсюль!"
+svm_13_getthingsright:
+  belarusian: "Гэта будзе нялёгка выправіць!"
+svm_13_giveittome:
+  belarusian: "Дай сюды!"
+svm_13_handsoff:
+  belarusian: "Пацук! Рукі прэч! Я табе пакажу!"
+svm_13_hedefeatedhim:
+  belarusian: "Жаласнае відовішча! Ад маленькага подыху ветру ён і так бы паваліўся."
+svm_13_hedeservedit:
+  belarusian: "Тфу, так яму і трэба!"
+svm_13_hekilledhim:
+  belarusian: "Забіць кагосьці пры сьведках — гэта самагубства."
+svm_13_help:
+  belarusian: "Уоааааа! Уцякай!"
+svm_13_heyheyhey:
+  belarusian: "Так, яшчэ!"
+svm_13_intruderalert:
+  belarusian: "ТРЫВОГА!!"
+svm_13_isaidstopmagic:
+  belarusian: "Прыбяры гэта, ПРЫБЯРЫ!!"
+svm_13_isaidweapondown:
+  belarusian: "Апусьці зброю!"
+svm_13_isaidwhatdoyouwant:
+  belarusian: "Чым табе дапамагчы?!"
+svm_13_itakeyourweapon:
+  belarusian: "Добрая зброя! Твая? Не? Ну і добра!"
+svm_13_itookyourore:
+  belarusian: "Мяркую, ты ня супраць, калі я пакіну сабе крыху руды."
+svm_13_itwasagoodfight:
+  belarusian: "Добрая бойка!"
+svm_13_iwillteachyourespctforforeignproperty:
+  belarusian: "Пальцы б табе адсячы!"
+svm_13_letsforgetourlittlefight:
+  belarusian: "Давай забудзем пра тую сварку, добра?"
+svm_13_lookaway:
+  belarusian: "Я НІЧОГА ня бачыў!"
+svm_13_lookingfortroubleagain:
+  belarusian: "Зноў на мяне нарываесься?"
+svm_13_magegreetings:
+  belarusian: "За гонар магіі!"
+svm_13_makeway:
+  belarusian: "Прапусьці."
+svm_13_nevertrythatagain:
+  belarusian: "У наступны раз я цябе заб’ю!"
+svm_13_nolearnnopoints:
+  belarusian: "Я нічога не магу цябе навучыць. Табе не хапае досьведу."
+svm_13_nolearnovermax:
+  belarusian: "Ты дасягнуў мяжы сваіх магчымасьцяў. Лепш навучыся чаму-небудзь іншаму."
+svm_13_nolearnyoualreadyknow:
+  belarusian: "Каб стаць майстрам, спачатку трэба стаць дасьведчаным!"
+svm_13_nolearnyourebetter:
+  belarusian: "Цяпер у цябе ўжо лепей выходзіць!"
+svm_13_notnow:
+  belarusian: "Не цяпер!"
+svm_13_nowwait:
+  belarusian: "Ну, будзе табе добрае лупцаваньне…"
+svm_13_nowwaitintruder:
+  belarusian: "Цяпер табе канец, чужынец!"
+svm_13_okaykeepit:
+  belarusian: "Спакойна. Гэтая штука твая."
+svm_13_om:
+  belarusian: "Омм"
+svm_13_ooh:
+  belarusian: "Дай здачы, ідыёт!"
+svm_13_outofmyway:
+  belarusian: "Прэч з дарогі!"
+svm_13_runcoward:
+  belarusian: "Ага, шчэзьні!"
+svm_13_sectgreetings:
+  belarusian: "Прачніся!"
+svm_13_shitnoore:
+  belarusian: "У цябе нават руды ў кішэнях няма!"
+svm_13_shitwhatamonster:
+  belarusian: "У мяне няма патрэбнай зброі. Яшчэ сустрэнемся…"
+svm_13_smalltalk01:
+  belarusian: "…калі ты так лічыш…"
+svm_13_smalltalk03:
+  belarusian: "…гэта было ня вельмі разумна…"
+svm_13_smalltalk04:
+  belarusian: "…лепш мне ў гэта ня лезьці…"
+svm_13_smalltalk06:
+  belarusian: "…было ясна, што наперадзе бяда…"
+svm_13_smalltalk07:
+  belarusian: "…але нікому пра гэта ні слова, людзям ня трэба ведаць."
+svm_13_smalltalk08:
+  belarusian: "…такога больш не паўторыцца…"
+svm_13_smalltalk09:
+  belarusian: "…нешта ў гэтай гісторыі ўсё ж ёсьць…"
+svm_13_smalltalk10:
+  belarusian: "…трэба думаць, што кажаш людзям…"
+svm_13_smalltalk11:
+  belarusian: "…абы мяне гэта ня тычылася…"
+svm_13_smalltalk12:
+  belarusian: "…ня вер усяму, што чуеш…"
+svm_13_smalltalk13:
+  belarusian: "…але на ягоным месцы быць не хацелася б…"
+svm_13_smalltalk14:
+  belarusian: "…кожны раз адно і тое ж…"
+svm_13_smalltalk16:
+  belarusian: "…былі часы, калі ўсё пайшло б зусім інакш…"
+svm_13_smalltalk17:
+  belarusian: "…людзі заўсёды балбочуць…"
+svm_13_smalltalk18:
+  belarusian: "…больш ня буду слухаць усю гэтую балбатню…"
+svm_13_smalltalk19:
+  belarusian: "…спадзявайся на кагосьці — і трапіш у бяду, так ужо ёсьць…"
+svm_13_smalltalk20:
+  belarusian: "…сумняваюся, што гэта калі-небудзь зьменіцца…"
+svm_13_smalltalk21:
+  belarusian: "…ты, мусіць, маеш рацыю…"
+svm_13_smalltalk22:
+  belarusian: "…пачакай. Лепш нікуды не сьпяшацца…"
+svm_13_smalltalk23:
+  belarusian: "…я думаў, гэта даўно высьветлілі…"
+svm_13_smalltalk24:
+  belarusian: "…давай лепш пагаворым пра нешта іншае…"
+svm_13_stolefrommage:
+  belarusian: "Ты абакраў магаў! Паршывая ідэя!"
+svm_13_stopmagic:
+  belarusian: "Спыні сваё чарадзейства!"
+svm_13_strange:
+  belarusian: "Куды ён зьнік? Ня можа быць!"
+svm_13_suckerdefeatedebr:
+  belarusian: "Ты зваліў руднага барона! Ён на цябе страшна злуецца!"
+svm_13_suckerdefeatedgur:
+  belarusian: "Ты зваліў гуру. Бяду ты, здаецца, прыцягваеш, як магніт!"
+svm_13_suckerdefeatedmage:
+  belarusian: "Перамагчы мага — сапраўды кепская задума!"
+svm_13_suckerdefeatednov_guard:
+  belarusian: "Дык гэта ты б’еш паслушнікаў!"
+svm_13_suckerdefeatedvlk_guard:
+  belarusian: "Дай маім хлопцам спакой!"
+svm_13_suckergotsome:
+  belarusian: "Так табе і трэба, што цябе адлупцавалі!"
+svm_13_thatsmyweapon:
+  belarusian: "Аддай маю зброю!"
+svm_13_thereheis:
+  belarusian: "Ты сьляпы? Вунь там!"
+svm_13_theresafight:
+  belarusian: "Паглядзім, хто зараз будзе зямлю грызьці."
+svm_13_theykilledmyfriend:
+  belarusian: "Адзін з нас загінуў! За гэта трэба адпомсьціць!"
+svm_13_watchyouraim:
+  belarusian: "Ты цэлісься ў мяне? Глядзі мне!"
+svm_13_watchyouraimangry:
+  belarusian: "Ты проста ідзеш насустрач сваёй сьмерці. Лепш цэлься кудысьці ў іншы бок!"
+svm_13_weapondown:
+  belarusian: "Апусьці зброю!"
+svm_13_wewillmeetagain:
+  belarusian: "Яшчэ пабачымся!"
+svm_13_whatareyoudoing:
+  belarusian: "Гэта яшчэ навошта?!"
+svm_13_whatdidyouinthere:
+  belarusian: "Нечага табе там рабіць!"
+svm_13_whatsthissupposedtobe:
+  belarusian: "Гэй, ты! Чаго ты тут крадзесься?"
+svm_13_whyyouareinhere:
+  belarusian: "Што ты тут робіш? Шуруй адсюль, а то паклічу варту!"
+svm_13_wisemove:
+  belarusian: "Пашанцавала табе! А я б з задавальненьнем адпаліраваў табе пысу!"
+svm_13_yeahwelldone:
+  belarusian: "Та-а-ак!!!"
+svm_13_yesyes:
+  belarusian: "Усё добра, усё ў парадку!"
+svm_13_youaskedforit:
+  belarusian: "Ты сам напрасіўся!"
+svm_13_youattackedmycharge:
+  belarusian: "Тут ніхто нікога ня б’е, акрамя мяне!"
+svm_13_youcankeepthecrap:
+  belarusian: "Добра! Пакінь сабе! Знайду іншае выйсьце!"
+svm_13_youdeaforwhat:
+  belarusian: "Нарываесься? Валі адсюль!"
+svm_13_youdefeatedmewell:
+  belarusian: "Ты мяне добра адлупцаваў, чалавеча. Сумленны быў бой. Але цяпер усё скончана!"
+svm_13_youdefeatedmycomrade:
+  belarusian: "Ня варта набліжацца да маіх сяброў."
+svm_13_youdefeatednov_guard:
+  belarusian: "Цярпець, як ты тут бузіш, ніхто ня будзе!"
+svm_13_youdefeatedvlk_guard:
+  belarusian: "Паб’еш каго-небудзь пад маёй абаронай — пашкадуеш!"
+svm_13_youdisturbedmyslumber:
+  belarusian: "Навошта ты мяне разбудзіў?"
+svm_13_youkilledebr:
+  belarusian: "Ты забіў руднага барона! Чалавеча, ты што, зусім звар’яцеў?!"
+svm_13_youkilledgur:
+  belarusian: "Ты забіў гуру! Божа, ня веру!"
+svm_13_youkilledmage:
+  belarusian: "Ты забіў мага! Як ты наогул зьбіраесься гэта апраўдаць?"
+svm_13_youkilledmyfriend:
+  belarusian: "Адзін з нашых загінуў, і ты да гэтага датычны! Адна малюсенькая памылка — і табе канец!"
+svm_13_youkilledncfolk:
+  belarusian: "Новы лягер панёс трагічную страту, і, здаецца, ты да гэтага датычны!"
+svm_13_youkilledocfolk:
+  belarusian: "Адзін са Старога лягера мёртвы, і ў сувязі зь ягонай сьмерцю называлі тваё імя…"
+svm_13_youkilledoneofus:
+  belarusian: "Ты забіў аднаго з нас!"
+svm_13_youkilledpsifolk:
+  belarusian: "У Брацтве на аднаго верніка менш, і ён на тваім сумленьні!"
+svm_13_youllbesorryforthis:
+  belarusian: "Доўга шкадаваць табе не давядзецца!"
+svm_13_youstillnothaveenough:
+  belarusian: "Ты ж ня хочаш паспрабаваць яшчэ раз, праўда?"
+svm_13_youstolefromebr:
+  belarusian: "Ты абакраў рудных баронаў! Якога чорта?"
+svm_13_youstolefromgur:
+  belarusian: "Ты абакраў гуру? Шкада, што яны цябе выкрылі."
+svm_13_youstolefromme:
+  belarusian: "Ты мяне абакраў! Больш так не рабі!"
+svm_13_youstolefromus:
+  belarusian: "Мы хочам вярнуць свае рэчы! Аддавай!"
+svm_13_youviolatedforbiddenterritory:
+  belarusian: "А што ты тут наогул робіш?"
+svm_13_youwannafoolme:
+  belarusian: "Ты сапраўды спрабуеш зрабіць зь мяне дурня!"
+svm_14_aargh_1:
+  belarusian: "Аргх"
+svm_14_aargh_2:
+  belarusian: "Аргх"
+svm_14_aargh_3:
+  belarusian: "Аргх"
+svm_14_alarm:
+  belarusian: "Варта, сюды, сюды!"
+svm_14_algreetings:
+  belarusian: "За Гомэза!"
+svm_14_awake:
+  belarusian: "Я што, спаў?"
+svm_14_berzerk:
+  belarusian: "У-У-А-А-А-Р-Р-Г-Г-Г-Х-Х!!!"
+svm_14_cheerfight:
+  belarusian: "Як няўмела!"
+svm_14_cheerfriend:
+  belarusian: "Нешта цяжка яму даецца!"
+svm_14_dead:
+  belarusian: "А-аргл"
+svm_14_diemonster:
+  belarusian: "Надакучлівая тварына."
+svm_14_diemortalenemy:
+  belarusian: "Я мушу цябе забіць… Нічога асабістага, разумееш!"
+svm_14_dirtythief:
+  belarusian: "Ты ў мяне сёе-тое пазычыў! Цяпер давядзецца заплаціць!"
+svm_14_friendlygreetings:
+  belarusian: "Вітаю."
+svm_14_getoutofhere:
+  belarusian: "Прэч адсюль!"
+svm_14_getthingsright:
+  belarusian: "Гэта будзе нялёгка выправіць!"
+svm_14_giveittome:
+  belarusian: "Дай сюды!"
+svm_14_handsoff:
+  belarusian: "Рукі прэч!"
+svm_14_hedefeatedhim:
+  belarusian: "Ну, вось і ўсё."
+svm_14_hedeservedit:
+  belarusian: "Так яму і трэба!"
+svm_14_hekilledhim:
+  belarusian: "Забіваць яго не было патрэбы — цяпер табе за гэта будзе вялікая бяда!"
+svm_14_help:
+  belarusian: "Мне трэба вяртацца да сваіх заняткаў!"
+svm_14_intruderalert:
+  belarusian: "ЧУЖЫНЕЦ!!!"
+svm_14_isaidstopmagic:
+  belarusian: "Ты чуў: спыні сваё чарадзейства!"
+svm_14_isaidweapondown:
+  belarusian: "Апусьці зброю!"
+svm_14_isaidwhatdoyouwant:
+  belarusian: "Чым табе дапамагчы?"
+svm_14_itakeyourweapon:
+  belarusian: "Гэтую зброю я вазьму!"
+svm_14_itookyourore:
+  belarusian: "Руда, бясспрэчна, спатрэбіцца!"
+svm_14_itwasagoodfight:
+  belarusian: "Надакучылі мне гэтыя бойкі!"
+svm_14_iwillteachyourespectforforeignproperty:
+  belarusian: "Мая маёмасьць — не для цябе!"
+svm_14_letsforgetourlittlefight:
+  belarusian: "Давай забудзем пра нашы невялікія рознагалосьсі!"
+svm_14_lookaway:
+  belarusian: "Мне нецікава, што ты там задумаў!"
+svm_14_lookingfortroubleagain:
+  belarusian: "Зноў на мяне нарываесься?"
+svm_14_magegreetings:
+  belarusian: "За гонар магіі!"
+svm_14_makeway:
+  belarusian: "Адыдзі ўбок!"
+svm_14_nevertrythatagain:
+  belarusian: "Лепш больш так не рабі!"
+svm_14_nolearnnopoints:
+  belarusian: "Я нічога не магу цябе навучыць. Табе не хапае досьведу."
+svm_14_nolearnovermax:
+  belarusian: "Ты дасягнуў мяжы сваіх магчымасьцяў. Лепш навучыся чаму-небудзь іншаму."
+svm_14_nolearnyoualreadyknow:
+  belarusian: "Перш чым стаць майстрам, трэба стаць дасьведчаным!"
+svm_14_nolearnyourebetter:
+  belarusian: "Цяпер у цябе ўжо лепей выходзіць!"
+svm_14_notnow:
+  belarusian: "Не цяпер."
+svm_14_nowwait:
+  belarusian: "На сёньня хопіць!"
+svm_14_nowwaitintruder:
+  belarusian: "Цябе сюды не запрашалі!"
+svm_14_okaykeepit:
+  belarusian: "Пакінь сабе!"
+svm_14_om:
+  belarusian: "Омм"
+svm_14_ooh:
+  belarusian: "Гэта было балюча!"
+svm_14_outofmyway:
+  belarusian: "Прапусьці."
+svm_14_runcoward:
+  belarusian: "Ён сёе-чаму навучыўся!"
+svm_14_sectgreetings:
+  belarusian: "Прачніся!"
+svm_14_shitnoore:
+  belarusian: "У цябе няма руды!"
+svm_14_shitwhatamonster:
+  belarusian: "Не хачу я зараз прымаць гэты выклік!"
+svm_14_smalltalk01:
+  belarusian: "…калі ты так лічыш…"
+svm_14_smalltalk03:
+  belarusian: "…гэта было ня вельмі разумна…"
+svm_14_smalltalk04:
+  belarusian: "…лепш мне ў гэта ня лезьці…"
+svm_14_smalltalk06:
+  belarusian: "…было ясна, што наперадзе бяда…"
+svm_14_smalltalk07:
+  belarusian: "…але нікому пра гэта ні слова, людзям ня трэба ведаць."
+svm_14_smalltalk08:
+  belarusian: "…такога больш не паўторыцца…"
+svm_14_smalltalk09:
+  belarusian: "…нешта ў гэтай гісторыі ўсё ж ёсьць…"
+svm_14_smalltalk10:
+  belarusian: "…трэба думаць, што кажаш людзям…"
+svm_14_smalltalk11:
+  belarusian: "…абы мяне гэта ня тычылася…"
+svm_14_smalltalk12:
+  belarusian: "…ня вер усяму, што чуеш…"
+svm_14_smalltalk13:
+  belarusian: "…але на ягоным месцы быць не хацелася б…"
+svm_14_smalltalk14:
+  belarusian: "…кожны раз адно і тое ж…"
+svm_14_smalltalk16:
+  belarusian: "…былі часы, калі ўсё магло пайсьці зусім інакш…"
+svm_14_smalltalk17:
+  belarusian: "…людзі заўсёды балбочуць…"
+svm_14_smalltalk18:
+  belarusian: "…больш ня буду слухаць усю гэтую балбатню…"
+svm_14_smalltalk19:
+  belarusian: "…спадзявайся на кагосьці — і трапіш у бяду, так ужо ёсьць…"
+svm_14_smalltalk20:
+  belarusian: "…сумняваюся, што гэта калі-небудзь зьменіцца…"
+svm_14_smalltalk21:
+  belarusian: "…ты, мусіць, маеш рацыю…"
+svm_14_smalltalk22:
+  belarusian: "…пачакай. Лепш нікуды ня кідацца стрымгалоў…"
+svm_14_smalltalk23:
+  belarusian: "…а я думаў, гэта даўно высьветлілі…"
+svm_14_smalltalk24:
+  belarusian: "…давай лепш пагаворым пра нешта іншае…"
+svm_14_stolefrommage:
+  belarusian: "Ты, гляджу, пазычыў у магаў пару рэчаў."
+svm_14_stopmagic:
+  belarusian: "Спыні сваю магію!"
+svm_14_strange:
+  belarusian: "Добры фокус — ён проста зьнік!"
+svm_14_suckerdefeatedebr:
+  belarusian: "Ты зваліў руднага барона. Ён уражаны!"
+svm_14_suckerdefeatedgur:
+  belarusian: "Ты адолеў аднаго з гуру. Я ўражаны."
+svm_14_suckerdefeatedmage:
+  belarusian: "Перамагчы мага…"
+svm_14_suckerdefeatednov_guard:
+  belarusian: "Ты ж ведаеш, што паслушнікі пад маёй абаронай. І ўсё роўна іх чапаеш?"
+svm_14_suckerdefeatedvlk_guard:
+  belarusian: "Хто чапае капачоў, той лезе ў мой заробак!"
+svm_14_suckergotsome:
+  belarusian: "Чуў, табе перапала!"
+svm_14_thatsmyweapon:
+  belarusian: "Аддай маю зброю!"
+svm_14_thereheis:
+  belarusian: "Ён там."
+svm_14_theresafight:
+  belarusian: "Бойка!"
+svm_14_theykilledmyfriend:
+  belarusian: "Аднаго з нас забілі. Мы знойдзем вінаватага…"
+svm_14_watchyouraim:
+  belarusian: "Ты цэлісься ў мяне!"
+svm_14_watchyouraimangry:
+  belarusian: "Можа, перастанеш цэліцца ў мяне?!"
+svm_14_weapondown:
+  belarusian: "Што ты зьбіраесься рабіць з гэтай зброяй?"
+svm_14_wewillmeetagain:
+  belarusian: "Упэўнены, мы яшчэ сустрэнемся!"
+svm_14_whatareyoudoing:
+  belarusian: "Асьцярожна!"
+svm_14_whatdidyouinthere:
+  belarusian: "Нечага табе там рабіць! Зразумеў?"
+svm_14_whatsthissupposedtobe:
+  belarusian: "Чаго ты тут крадзесься?"
+svm_14_whyyouareinhere:
+  belarusian: "Проста ідзі, пакуль я не паклікаў варту!"
+svm_14_wisemove:
+  belarusian: "Разумнае рашэньне!"
+svm_14_yeahwelldone:
+  belarusian: "Можна і так…"
+svm_14_yesyes:
+  belarusian: "Добра, добра!"
+svm_14_youaskedforit:
+  belarusian: "Ты сам гэтага хацеў!"
+svm_14_youattackedmycharge:
+  belarusian: "Табе трэба навучыцца трымацца правілаў!"
+svm_14_youcankeepthecrap:
+  belarusian: "Добра. Мне яно больш ня трэба!"
+svm_14_youdeaforwhat:
+  belarusian: "А цяпер шчэзьні!"
+svm_14_youdefeatedmewell:
+  belarusian: "Ты мне добра наваляў, чалавеча. Сумленны быў бой. Але цяпер усё скончана!"
+svm_14_youdefeatedmycomrade:
+  belarusian: "Ня варта табе сварыцца з маімі сябрамі."
+svm_14_youdefeatednov_guard:
+  belarusian: "Кранеш паслушніка яшчэ раз — пашкадуеш!"
+svm_14_youdefeatedvlk_guard:
+  belarusian: "Нападзеш на майго падапечнага — можаш галавой заплаціць."
+svm_14_youdisturbedmyslumber:
+  belarusian: "Ты перашкаджаеш маім заняткам!"
+svm_14_youkilledebr:
+  belarusian: "Ты забіў руднага барона! Чалавеча, ты што, зусім звар’яцеў?!"
+svm_14_youkilledgur:
+  belarusian: "Ты забіў гуру! Божа, ня веру!"
+svm_14_youkilledmage:
+  belarusian: "Ты забіў мага! Як ты наогул зьбіраесься гэта апраўдаць?"
+svm_14_youkilledmyfriend:
+  belarusian: "Ты забіў аднаго з нас. Яшчэ адна маленькая памылка — і табе канец!"
+svm_14_youkilledncfolk:
+  belarusian: "Новы лягер панёс трагічную страту, і, здаецца, ты да гэтага датычны!"
+svm_14_youkilledocfolk:
+  belarusian: "Адзін са Старога лягера мёртвы, і ў сувязі зь ягонай сьмерцю называлі тваё імя…"
+svm_14_youkilledoneofus:
+  belarusian: "Ты кагосьці забіў!"
+svm_14_youkilledpsifolk:
+  belarusian: "У Брацтве на аднаго верніка менш, і ён на тваім сумленьні!"
+svm_14_youllbesorryforthis:
+  belarusian: "Ты пра гэта пашкадуеш!"
+svm_14_youstillnothaveenough:
+  belarusian: "Ты ж ня хочаш зноў нарвацца, праўда?"
+svm_14_youstolefromebr:
+  belarusian: "Чалавеча! Ты абакраў рудных баронаў! Яны ж лютаваць будуць!"
+svm_14_youstolefromgur:
+  belarusian: "Ты, гляджу, пазычыў у гуру пару рэчаў."
+svm_14_youstolefromme:
+  belarusian: "Як ты насьмельваесься тут зьяўляцца, брудны злодзей?"
+svm_14_youstolefromus:
+  belarusian: "У цябе нашы рэчы. Лепш вярні іх."
+svm_14_youwannafoolme:
+  belarusian: "Ты, мусіць, жартуеш!"
+svm_15_aargh_1:
+  belarusian: "Аргх"
+svm_15_aargh_2:
+  belarusian: "Аргх"
+svm_15_aargh_3:
+  belarusian: "Аргх"
+svm_15_algreetings:
+  belarusian: "За Гомэза!"
+svm_15_awake:
+  belarusian: "(пазяхае)"
+svm_15_dead:
+  belarusian: "А-аргл"
+svm_15_doesntwork:
+  belarusian: "Не атрымліваецца."
+svm_15_invfull:
+  belarusian: "Больш я не ўнясу."
+svm_15_magegreetings:
+  belarusian: "Вітаю!"
+svm_15_needkey:
+  belarusian: "Тут патрэбны ключ…"
+svm_15_nomorepicks:
+  belarusian: "Адмычкі скончыліся…"
+svm_15_pickbroke:
+  belarusian: "Хм, зламалася."
+svm_15_sc_heywaitasecond:
+  belarusian: "Пачакай!"
+svm_15_sectgreetings:
+  belarusian: "Прачніся!"
+svm_16_aargh_1:
+  belarusian: "Аргх"
+svm_16_aargh_2:
+  belarusian: "Аргх"
+svm_16_aargh_3:
+  belarusian: "Аргх"
+svm_16_dead:
+  belarusian: "А-аргл"
+svm_16_help:
+  belarusian: "(крык)"
+svm_16_notnow:
+  belarusian: "Проста ідзі! Табе нельга са мной размаўляць!"
+svm_17_orcsound02:
+  belarusian: "РОК КРУШАК КОР ГАНОРГ"
+svm_17_orcsound03:
+  belarusian: "НЭМРОК КА ВАРОК"
+svm_1_aargh_1:
+  belarusian: "Аргх"
+svm_1_aargh_2:
+  belarusian: "Аргх"
+svm_1_aargh_3:
+  belarusian: "Аргх"
+svm_1_alarm:
+  belarusian: "Варта! Сюды!"
+svm_1_algreetings:
+  belarusian: "За Гомэза!"
+svm_1_awake:
+  belarusian: "(пазяхае)"
+svm_1_berzerk:
+  belarusian: "У-У-А-А-А-Р-Р-Г-Г-Г-Х-Х!!!"
+svm_1_cheerfight:
+  belarusian: "Вы б’яцеся, як бабы!"
+svm_1_cheerfriend:
+  belarusian: "Дабі яго!!"
+svm_1_dead:
+  belarusian: "А-а-а-аргл!"
+svm_1_diemonster:
+  belarusian: "Пракляты сукін сын!"
+svm_1_diemortalenemy:
+  belarusian: "Цяпер табе канец!"
+svm_1_dirtythief:
+  belarusian: "Я цябе прыкончу, злодзей!"
+svm_1_friendlygreetings:
+  belarusian: "Вітаю."
+svm_1_getoutofhere:
+  belarusian: "Шчэзьні!"
+svm_1_getthingsright:
+  belarusian: "Гэта будзе нялёгка выправіць!"
+svm_1_giveittome:
+  belarusian: "Аддай мне гэтую штуку!"
+svm_1_handsoff:
+  belarusian: "Гэй, рукі прэч!"
+svm_1_hedefeatedhim:
+  belarusian: "Зь яго хопіць!"
+svm_1_hedeservedit:
+  belarusian: "Так яму і трэба!"
+svm_1_hekilledhim:
+  belarusian: "Навошта ты яго забіў? Ты ўжо, лічы, труп!"
+svm_1_help:
+  belarusian: "Халера!"
+svm_1_heyheyhey:
+  belarusian: "Мацней!"
+svm_1_intruderalert:
+  belarusian: "ТРЫВОГА!!! ЧУЖЫНЕЦ!!!"
+svm_1_isaidstopmagic:
+  belarusian: "Па мордзе захацеў? Зараз жа перастань!!!"
+svm_1_isaidweapondown:
+  belarusian: "Прыбяры сваю чортаву зброю, зараз жа!!"
+svm_1_isaidwhatdoyouwant:
+  belarusian: "Чым табе дапамагчы?!"
+svm_1_itakeyourweapon:
+  belarusian: "Добрая зброя! Давай сюды!"
+svm_1_itookyourore:
+  belarusian: "Дзякуй за руду, герой!"
+svm_1_itwasagoodfight:
+  belarusian: "Добрая бойка!"
+svm_1_iwillteachyourespectforforeignproperty:
+  belarusian: "Я ж цябе ўжо папярэджваў: рукі прэч ад маіх рэчаў!"
+svm_1_letsforgetourlittlefight:
+  belarusian: "Давай забудзем пра тую невялікую сварку, добра?"
+svm_1_lookaway:
+  belarusian: "Ы-ы-ы! Я нічога ня бачыў!"
+svm_1_lookingfortroubleagain:
+  belarusian: "Зноў нарываесься?"
+svm_1_magegreetings:
+  belarusian: "За гонар магіі!"
+svm_1_makeway:
+  belarusian: "Прапусьці!"
+svm_1_nevertrythatagain:
+  belarusian: "Паспрабуй яшчэ раз — пашкадуеш."
+svm_1_nolearnnopoints:
+  belarusian: "Вяртайся, як толькі набярэсься досьведу."
+svm_1_nolearnovermax:
+  belarusian: "Ты дасягнуў мяжы сваіх магчымасьцяў. Лепш навучыся чаму-небудзь іншаму."
+svm_1_nolearnyoualreadyknow:
+  belarusian: "Каб стаць майстрам, спачатку трэба стаць дасьведчаным!"
+svm_1_nolearnyourebetter:
+  belarusian: "Цяпер у цябе ўжо лепей выходзіць!"
+svm_1_notnow:
+  belarusian: "Не цяпер!"
+svm_1_nowwait:
+  belarusian: "Цяпер атрымаеш у пысу…"
+svm_1_nowwaitintruder:
+  belarusian: "Цяпер я паклапачуся, каб цябе адсюль вынесьлі па кавалках."
+svm_1_okaykeepit:
+  belarusian: "Добра, добра! Пакінь сабе!"
+svm_1_om:
+  belarusian: "Омм"
+svm_1_ooh:
+  belarusian: "Ды дай жа ў адказ!"
+svm_1_outofmyway:
+  belarusian: "З дарогі, чалавеча!"
+svm_1_runcoward:
+  belarusian: "Вяртайся, ссыкун!"
+svm_1_sectgreetings:
+  belarusian: "Прачніся!"
+svm_1_shitnoore:
+  belarusian: "Ну ты і галадранец, нават руды пры сабе няма!"
+svm_1_shitwhatamonster:
+  belarusian: "Халера! Уцякай з усіх ног!"
+svm_1_smalltalk01:
+  belarusian: "…найгоршае гаўно…"
+svm_1_smalltalk02:
+  belarusian: "…можа, і так, але каму яно трэба?…"
+svm_1_smalltalk03:
+  belarusian: "…поўная дурасьць…"
+svm_1_smalltalk04:
+  belarusian: "…лепш мне ў гэта ня лезьці…"
+svm_1_smalltalk06:
+  belarusian: "…было ясна, што будзе ліха…"
+svm_1_smalltalk07:
+  belarusian: "…чаму гэта здараецца зноў і зноў?…"
+svm_1_smalltalk08:
+  belarusian: "…такога больш не паўторыцца…"
+svm_1_smalltalk09:
+  belarusian: "…нешта ў гэтай гісторыі ўсё ж ёсьць…"
+svm_1_smalltalk10:
+  belarusian: "…не балбачы столькі, ага, ага, ага…"
+svm_1_smalltalk11:
+  belarusian: "…абы мяне гэта ня тычылася…"
+svm_1_smalltalk12:
+  belarusian: "…не ўсяму трэба верыць…"
+svm_1_smalltalk13:
+  belarusian: "…але на ягоным месцы быць не хацелася б…"
+svm_1_smalltalk14:
+  belarusian: "…кожны раз адно і тое ж…"
+svm_1_smalltalk16:
+  belarusian: "…калісьці ўсё пайшло б зусім інакш…"
+svm_1_smalltalk17:
+  belarusian: "…людзі заўсёды балбочуць…"
+svm_1_smalltalk18:
+  belarusian: "…больш ня буду слухаць усю гэтую балбатню…"
+svm_1_smalltalk19:
+  belarusian: "…спадзяесься на кагосьці — і ўляпаўся, так яно і бывае…"
+svm_1_smalltalk20:
+  belarusian: "…сумняваюся, што гэта калі-небудзь зьменіцца…"
+svm_1_smalltalk21:
+  belarusian: "…ты, мусіць, маеш рацыю…"
+svm_1_smalltalk22:
+  belarusian: "…пачакай. Лепш нікуды не сьпяшацца…"
+svm_1_smalltalk23:
+  belarusian: "…я думаў, гэта даўно высьветлілі…"
+svm_1_smalltalk24:
+  belarusian: "…давай лепш пагаворым пра нешта іншае…"
+svm_1_stolefrommage:
+  belarusian: "Ты абакраў магаў! Ну і дурная ж ідэя!"
+svm_1_stopmagic:
+  belarusian: "Спыні гэтае чарадзейства!"
+svm_1_strange:
+  belarusian: "Прэч, сволач!"
+svm_1_suckerdefeatedebr:
+  belarusian: "Ты зваліў руднага барона! Ён на цябе страшна злуецца!"
+svm_1_suckerdefeatedgur:
+  belarusian: "Ты зваліў гуру. Бяду ты, здаецца, прыцягваеш, як магніт!"
+svm_1_suckerdefeatedmage:
+  belarusian: "Перамагчы мага — сапраўды кепская задума!"
+svm_1_suckerdefeatednov_guard:
+  belarusian: "Тут нельга бегаць і лупцаваць паслушнікаў!"
+svm_1_suckerdefeatedvlk_guard:
+  belarusian: "Дай маім хлопцам спакой!"
+svm_1_suckergotsome:
+  belarusian: "Атрымаў па шыі? Так табе і трэба!"
+svm_1_thatsmyweapon:
+  belarusian: "Ты бегаеш з МАЁЙ зброяй!"
+svm_1_thereheis:
+  belarusian: "Ён там."
+svm_1_theresafight:
+  belarusian: "О, бойка!"
+svm_1_theykilledmyfriend:
+  belarusian: "Яны забілі аднаго з нашых. Калі я дабяруся да той сьвіньні…"
+svm_1_watchyouraim:
+  belarusian: "Апусьці!!"
+svm_1_watchyouraimangry:
+  belarusian: "Хочаш у пысу — дык цэлься ў мяне яшчэ!"
+svm_1_weapondown:
+  belarusian: "Апусьці зброю!"
+svm_1_wewillmeetagain:
+  belarusian: "Мы яшчэ сустрэнемся!"
+svm_1_whatareyoudoing:
+  belarusian: "Асьцярожна! Паспрабуй яшчэ раз — і я табе пысу начышчу."
+svm_1_whatdidyouinthere:
+  belarusian: "Няма чаго табе там рабіць! Валі адсюль!"
+svm_1_whatsthissupposedtobe:
+  belarusian: "Гэй, ты! Чаго ты тут крадзесься?"
+svm_1_whyyouareinhere:
+  belarusian: "Прэч з маёй хаціны, а то паклічу стражнікаў!"
+svm_1_wisemove:
+  belarusian: "Разумны хлопец!"
+svm_1_yeahwelldone:
+  belarusian: "Дай яму!"
+svm_1_yesyes:
+  belarusian: "Спакойна! Ты перамог!"
+svm_1_youaskedforit:
+  belarusian: "Ты сам гэтага хацеў!"
+svm_1_youattackedmycharge:
+  belarusian: "Маіх сяброў ніхто не чапае!"
+svm_1_youcankeepthecrap:
+  belarusian: "Дык пакінь сабе! Мне яно ўсё роўна не патрэбна!"
+svm_1_youdeaforwhat:
+  belarusian: "Ты што, глухі? ПРАЧ З ДАРОГІ!!"
+svm_1_youdefeatedmewell:
+  belarusian: "Бойка была чэсная! Ну ты мне і пысу адпаліраваў, чалавеча!"
+svm_1_youdefeatedmycomrade:
+  belarusian: "Ты зваліў майго братку…"
+svm_1_youdefeatednov_guard:
+  belarusian: "Цярпець, як ты тут бузіш, ніхто ня будзе!"
+svm_1_youdefeatedvlk_guard:
+  belarusian: "Паб’еш каго-небудзь пад маёй абаронай — пашкадуеш!"
+svm_1_youdisturbedmyslumber:
+  belarusian: "Халера, навошта ты мяне разбудзіў?"
+svm_1_youkilledebr:
+  belarusian: "Ты забіў руднага барона! Чалавеча, ты што, зусім звар’яцеў?!"
+svm_1_youkilledgur:
+  belarusian: "Ты забіў гуру! Божа, ня веру!"
+svm_1_youkilledmage:
+  belarusian: "Ты забіў мага! Як ты наогул зьбіраесься гэта апраўдаць?"
+svm_1_youkilledmyfriend:
+  belarusian: "Адзін з нашых загінуў, і ты маеш да гэтага дачыненьне! Найменшая памылка — і табе канец!"
+svm_1_youkilledncfolk:
+  belarusian: "Новы лягер панёс трагічную страту, і, здаецца, ты да гэтага датычны!"
+svm_1_youkilledocfolk:
+  belarusian: "Адзін са Старога лягера мёртвы, і ў сувязі зь ягонай сьмерцю называлі тваё імя…"
+svm_1_youkilledoneofus:
+  belarusian: "Ты зваліў аднаго з нашых. Цяпер я звалю ЦЯБЕ!"
+svm_1_youkilledpsifolk:
+  belarusian: "У Брацтве на аднаго верніка менш, і ён на тваім сумленьні!"
+svm_1_youllbesorryforthis:
+  belarusian: "Ты пра гэта пашкадуеш!"
+svm_1_youstillnothaveenough:
+  belarusian: "Здаецца, ты хочаш яшчэ ў пысу!"
+svm_1_youstolefromebr:
+  belarusian: "Ты абакраў рудных баронаў! Якога чорта?"
+svm_1_youstolefromgur:
+  belarusian: "Ты абакраў гуру? Шкада, што яны цябе выкрылі."
+svm_1_youstolefromme:
+  belarusian: "Ты мяне абакраў, мудак! Нават не спрабуй яшчэ раз!"
+svm_1_youstolefromus:
+  belarusian: "Мы хочам вярнуць свае рэчы! Аддавай!"
+svm_1_youviolatedforbiddenterritory:
+  belarusian: "Гэй! Як ты сюды трапіў?"
+svm_1_youwannafoolme:
+  belarusian: "Думаеш, я дурань?"
+svm_2_aargh_1:
+  belarusian: "Аргх"
+svm_2_aargh_2:
+  belarusian: "Аргх"
+svm_2_aargh_3:
+  belarusian: "Аргх"
+svm_2_alarm:
+  belarusian: "Варта! Сюды!"
+svm_2_algreetings:
+  belarusian: "За Гомэза!"
+svm_2_awake:
+  belarusian: "(пазяхае)"
+svm_2_berzerk:
+  belarusian: "У-У-А-А-А-Р-Р-Г-Г-Г-Х-Х!!!"
+svm_2_cheerfight:
+  belarusian: "Прачніся, сонная муха!"
+svm_2_cheerfriend:
+  belarusian: "Добры ўдар!"
+svm_2_dead:
+  belarusian: "А-аргл"
+svm_2_diemonster:
+  belarusian: "Яшчэ адзін!"
+svm_2_diemortalenemy:
+  belarusian: "Баюся, давядзецца цябе прыбраць!"
+svm_2_dirtythief:
+  belarusian: "Ты мяне абакраў! Я гэтага не забуду!"
+svm_2_friendlygreetings:
+  belarusian: "Прывітаньне."
+svm_2_getoutofhere:
+  belarusian: "Прэч адсюль!"
+svm_2_getthingsright:
+  belarusian: "Ты хоць уяўляеш, як цяжка гэта цяпер зноў выправіць?!"
+svm_2_giveittome:
+  belarusian: "Ну давай, аддай!"
+svm_2_handsoff:
+  belarusian: "Рукі прэч!"
+svm_2_hedefeatedhim:
+  belarusian: "Зь яго хопіць!"
+svm_2_hedeservedit:
+  belarusian: "Ён гэта заслужыў!"
+svm_2_hekilledhim:
+  belarusian: "Ты яго забіў! А ці трэба было?"
+svm_2_help:
+  belarusian: "Мне няма калі, у мяне справы!"
+svm_2_heyheyhey:
+  belarusian: "І гэта ўсё!"
+svm_2_intruderalert:
+  belarusian: "ТРЫВОГА!!"
+svm_2_isaidstopmagic:
+  belarusian: "ГЭЙ! Я сказаў: ніякай магіі!"
+svm_2_isaidweapondown:
+  belarusian: "Апусьці зброю!"
+svm_2_isaidwhatdoyouwant:
+  belarusian: "Чым табе дапамагчы?"
+svm_2_itakeyourweapon:
+  belarusian: "Гэтую зброю я вазьму!"
+svm_2_itookyourore:
+  belarusian: "Табе столькі руды ўсё роўна ня трэба!"
+svm_2_itwasagoodfight:
+  belarusian: "Добрая была бойка, толькі занадта кароткая!"
+svm_2_iwillteachyourespectforforeignproperty:
+  belarusian: "Чаго ты корпаесься ў чужых рэчах?!"
+svm_2_letsforgetourlittlefight:
+  belarusian: "Давай забудзем пра гэта, добра?"
+svm_2_lookaway:
+  belarusian: "Я НІЧОГА ня бачыў! УСЁ добра!"
+svm_2_lookingfortroubleagain:
+  belarusian: "Зноў на мяне нарываесься?"
+svm_2_magegreetings:
+  belarusian: "За гонар магіі!"
+svm_2_makeway:
+  belarusian: "Прапусьці!"
+svm_2_nevertrythatagain:
+  belarusian: "Больш так не рабі!"
+svm_2_nolearnnopoints:
+  belarusian: "Я нічога не магу цябе навучыць. Табе не хапае досьведу."
+svm_2_nolearnovermax:
+  belarusian: "Ты дасягнуў мяжы сваіх магчымасьцяў. Лепш навучыся чаму-небудзь іншаму."
+svm_2_nolearnyoualreadyknow:
+  belarusian: "Каб стаць майстрам, спачатку трэба стаць дасьведчаным!"
+svm_2_nolearnyourebetter:
+  belarusian: "Цяпер у цябе ўжо лепей выходзіць!"
+svm_2_notnow:
+  belarusian: "Не цяпер."
+svm_2_nowwait:
+  belarusian: "Сам вінаваты!"
+svm_2_nowwaitintruder:
+  belarusian: "Ты ж ведаеш, што табе тут абсалютна няма чаго рабіць!"
+svm_2_okaykeepit:
+  belarusian: "Добра! Яно тваё!"
+svm_2_om:
+  belarusian: "Омм"
+svm_2_ooh:
+  belarusian: "Ажно балюча!"
+svm_2_outofmyway:
+  belarusian: "Прэч з дарогі!"
+svm_2_runcoward:
+  belarusian: "Стой, ссыкун!"
+svm_2_sectgreetings:
+  belarusian: "Прачніся!"
+svm_2_shitnoore:
+  belarusian: "Няма руды? Здаецца, сёньня ня твой дзень!"
+svm_2_shitwhatamonster:
+  belarusian: "Я — гэ-э — проста па дапамогу!"
+svm_2_smalltalk01:
+  belarusian: "…калі ты так лічыш…"
+svm_2_smalltalk03:
+  belarusian: "…гэта было ня вельмі разумна…"
+svm_2_smalltalk04:
+  belarusian: "…лепш мне ў гэта ня лезьці…"
+svm_2_smalltalk06:
+  belarusian: "…было ясна, што будзе ліха…"
+svm_2_smalltalk07:
+  belarusian: "…але нікому пра гэта ні слова, людзям ня трэба ведаць."
+svm_2_smalltalk08:
+  belarusian: "…такога больш не паўторыцца…"
+svm_2_smalltalk09:
+  belarusian: "…нешта ў гэтай гісторыі ўсё ж ёсьць…"
+svm_2_smalltalk10:
+  belarusian: "…трэба думаць, што кажаш людзям…"
+svm_2_smalltalk11:
+  belarusian: "…абы мяне гэта ня тычылася…"
+svm_2_smalltalk12:
+  belarusian: "…ня вер усяму, што чуеш…"
+svm_2_smalltalk13:
+  belarusian: "…але на ягоным месцы быць не хацелася б…"
+svm_2_smalltalk14:
+  belarusian: "…кожны раз адно і тое ж…"
+svm_2_smalltalk16:
+  belarusian: "…калісьці ўсё пайшло б зусім інакш…"
+svm_2_smalltalk17:
+  belarusian: "…людзі заўсёды балбочуць…"
+svm_2_smalltalk18:
+  belarusian: "…больш я ўсю гэтую балбатню слухаць ня буду…"
+svm_2_smalltalk19:
+  belarusian: "…спадзявайся на кагосьці — і трапіш у бяду, так ужо ёсьць…"
+svm_2_smalltalk20:
+  belarusian: "…сумняваюся, што гэта калі-небудзь зьменіцца…"
+svm_2_smalltalk21:
+  belarusian: "…ты, мусіць, маеш рацыю…"
+svm_2_smalltalk22:
+  belarusian: "…пачакай. Лепш нікуды ня кідацца стрымгалоў…"
+svm_2_smalltalk23:
+  belarusian: "…я думаў, гэта даўно высьветлілі…"
+svm_2_smalltalk24:
+  belarusian: "…давай лепш пагаворым пра нешта іншае…"
+svm_2_stolefrommage:
+  belarusian: "Магі ня любяць, калі хтосьці корпаецца ў іхніх рэчах!"
+svm_2_stopmagic:
+  belarusian: "Ніякіх чараў!"
+svm_2_strange:
+  belarusian: "Дзіўна! Куды ён падзеўся?!"
+svm_2_suckerdefeatedebr:
+  belarusian: "Ты зваліў руднага барона!"
+svm_2_suckerdefeatedgur:
+  belarusian: "Зваліць гуру! Ня ведаю, сьмеласьць гэта ці вар’яцтва!"
+svm_2_suckerdefeatedmage:
+  belarusian: "Перамагчы мага… ну ты і сьмяльчак!"
+svm_2_suckerdefeatednov_guard:
+  belarusian: "Я пільную, каб тут быў парадак!"
+svm_2_suckerdefeatedvlk_guard:
+  belarusian: "Няважна, за што! Ударыш капача — нажывеш бяды!"
+svm_2_suckergotsome:
+  belarusian: "Цябе звалілі! Мушу прызнаць, мне гэта падабаецца!"
+svm_2_thatsmyweapon:
+  belarusian: "Здаецца, ты носіш маю зброю!"
+svm_2_thereheis:
+  belarusian: "Вунь там."
+svm_2_theresafight:
+  belarusian: "О, бойка!"
+svm_2_theykilledmyfriend:
+  belarusian: "Нехта забіў аднаго з нашых! Калі мы яго зловім — яму канец!"
+svm_2_watchyouraim:
+  belarusian: "Глядзі, куды цэлісься!"
+svm_2_watchyouraimangry:
+  belarusian: "Будзеш і далей цэліцца ў мяне — прыму гэта на свой рахунак!"
+svm_2_weapondown:
+  belarusian: "Ну годзе, прыбяры гэтую штуку!"
+svm_2_wewillmeetagain:
+  belarusian: "Упэўнены, мы яшчэ сустрэнемся!"
+svm_2_whatareyoudoing:
+  belarusian: "Гэй, гэта яшчэ навошта??"
+svm_2_whatdidyouinthere:
+  belarusian: "Ня лезь у хаціны!"
+svm_2_whatsthat:
+  belarusian: "Га? Што?"
+svm_2_whatsthissupposedtobe:
+  belarusian: "Чаго ты там крадзесься?"
+svm_2_whyyouareinhere:
+  belarusian: "Прэч з маёй хаціны, а то паклічу стражнікаў!"
+svm_2_wisemove:
+  belarusian: "Правільнае рашэньне!"
+svm_2_yeahwelldone:
+  belarusian: "Ён яшчэ варушыцца."
+svm_2_yesyes:
+  belarusian: "Спакойна, спакойна, ты перамог!"
+svm_2_youaskedforit:
+  belarusian: "Калі ты сапраўды гэтага хочаш!"
+svm_2_youattackedmycharge:
+  belarusian: "Маіх хлопцаў ніхто не чапае!"
+svm_2_youcankeepthecrap:
+  belarusian: "Мне яно ўсё роўна не спатрэбіцца!"
+svm_2_youdeaforwhat:
+  belarusian: "Згінь, а то растапчу!"
+svm_2_youdefeatedmewell:
+  belarusian: "Так, ты мяне перамог. Бойка была добрая! Але цяпер усё!"
+svm_2_youdefeatedmycomrade:
+  belarusian: "Ты зваліў майго сябра!"
+svm_2_youdefeatedvlk_guard:
+  belarusian: "Маіх хлопцаў не лупцаваць! Зразумела?"
+svm_2_youdisturbedmyslumber:
+  belarusian: "Навошта ты мяне разбудзіў?"
+svm_2_youkilledebr:
+  belarusian: "Ты забіў руднага барона! Чалавеча, ты што, зусім звар’яцеў?!"
+svm_2_youkilledgur:
+  belarusian: "Ты забіў гуру! Божа, ня веру!"
+svm_2_youkilledmage:
+  belarusian: "Ты забіў мага! Як ты наогул зьбіраесься гэта апраўдаць?"
+svm_2_youkilledmyfriend:
+  belarusian: "На тваім сумленьні адзін з нашых. Яшчэ адна маленькая памылка — і наступны будзеш ты!"
+svm_2_youkilledncfolk:
+  belarusian: "Новы лягер панёс трагічную страту, і, здаецца, ты да гэтага датычны!"
+svm_2_youkilledocfolk:
+  belarusian: "Чалавек са Старога лягера мёртвы, і ў сувязі зь ягонай сьмерцю называлі тваё імя…"
+svm_2_youkilledoneofus:
+  belarusian: "Ты забіў аднаго з нашых! За гэта давядзецца заплаціць!"
+svm_2_youkilledpsifolk:
+  belarusian: "У Брацтве на аднаго верніка менш, і ён на тваім сумленьні!"
+svm_2_youllbesorryforthis:
+  belarusian: "Ты пра гэта пашкадуеш!"
+svm_2_youstillnothaveenough:
+  belarusian: "Табе што, яшчэ мала?"
+svm_2_youstolefromebr:
+  belarusian: "Чалавеча! Ты абакраў рудных баронаў! Яны ж лютаваць будуць!"
+svm_2_youstolefromgur:
+  belarusian: "Ты абакраў гуру! Шчасьце тваё, што цябе не злавілі!"
+svm_2_youstolefromme:
+  belarusian: "Навошта ты мяне абрабаваў?"
+svm_2_youstolefromus:
+  belarusian: "У цябе ёсьць нешта нашае. Мы хацелі б гэта вярнуць!"
+svm_2_youviolatedforbiddenterritory:
+  belarusian: "Гэй! Як ты сюды трапіў?"
+svm_2_youwannafoolme:
+  belarusian: "Ня вельмі разумна з твайго боку рабіць зь мяне дурня!"
+svm_3_aargh_1:
+  belarusian: "Аргх"
+svm_3_aargh_2:
+  belarusian: "Аргх"
+svm_3_aargh_3:
+  belarusian: "Аргх"
+svm_3_alarm:
+  belarusian: "Варта! Сюды!"
+svm_3_algreetings:
+  belarusian: "За Гомэза, ага, ага."
+svm_3_awake:
+  belarusian: "Новы дзень, і нічога не зьмянілася…"
+svm_3_berzerk:
+  belarusian: "У-У-А-А-А-Р-Р-Г-Г-Г-Х-Х!!!"
+svm_3_cheerfight:
+  belarusian: "Што ты спрабуеш зрабіць?"
+svm_3_cheerfriend:
+  belarusian: "Добры ўдар!"
+svm_3_dead:
+  belarusian: "А-аргл"
+svm_3_diemonster:
+  belarusian: "Гнілая пачвара. Больш ты мне не перашкодзіш!"
+svm_3_diemortalenemy:
+  belarusian: "Хутка ўсё скончыцца!"
+svm_3_dirtythief:
+  belarusian: "Ты ў мяне крадзеш! Вачам ня веру!"
+svm_3_friendlygreetings:
+  belarusian: "Здароў, чалавеча."
+svm_3_getoutofhere:
+  belarusian: "Валі адсюль!"
+svm_3_getthingsright:
+  belarusian: "Гэта будзе нялёгка выправіць!"
+svm_3_giveittome:
+  belarusian: "Дай сюды!"
+svm_3_handsoff:
+  belarusian: "Рукі прэч!"
+svm_3_hedefeatedhim:
+  belarusian: "Ён яго дабіў!"
+svm_3_hedeservedit:
+  belarusian: "Даўно на гэта напрошваўся!"
+svm_3_hekilledhim:
+  belarusian: "Ён больш не зварухнецца. Ты яго забіў."
+svm_3_help:
+  belarusian: "Мне трэба ісьці!"
+svm_3_heyheyhey:
+  belarusian: "Урэж яму!"
+svm_3_intruderalert:
+  belarusian: "ТРЫВОГА!!"
+svm_3_isaidstopmagic:
+  belarusian: "Зараз жа спыні гэтую магію."
+svm_3_isaidweapondown:
+  belarusian: "Калі будзеш і далей махаць гэтай зброяй, у мяне сапсуецца настрой!!"
+svm_3_isaidwhatdoyouwant:
+  belarusian: "Чым табе дапамагчы?"
+svm_3_itakeyourweapon:
+  belarusian: "Дзякуй за зброю!"
+svm_3_itookyourore:
+  belarusian: "Вазьму яшчэ крыху тваёй руды!"
+svm_3_itwasagoodfight:
+  belarusian: "Адны бойкі…"
+svm_3_iwillteachyourespectforforeignproperty:
+  belarusian: "Давядзецца, мусіць, даць табе па пальцах — іншай мовы ты, відаць, не разумееш!"
+svm_3_letsforgetourlittlefight:
+  belarusian: "Ну добра, будзем лічыць нашу сварку непаразуменьнем."
+svm_3_lookaway:
+  belarusian: "Я НІЧОГА ня бачыў! Мяне тут увогуле няма!"
+svm_3_lookingfortroubleagain:
+  belarusian: "Зноў на мяне нарываесься?"
+svm_3_magegreetings:
+  belarusian: "За гонар магіі!"
+svm_3_makeway:
+  belarusian: "Прапусьці!"
+svm_3_nevertrythatagain:
+  belarusian: "Ніколі больш так не рабі!"
+svm_3_nolearnnopoints:
+  belarusian: "Табе не хапае досьведу. Гэтаму я цябе навучыць не змагу!"
+svm_3_nolearnovermax:
+  belarusian: "Ты дасягнуў мяжы сваіх магчымасьцяў. Лепш навучыся чаму-небудзь іншаму."
+svm_3_nolearnyoualreadyknow:
+  belarusian: "Каб стаць майстрам, спачатку трэба стаць дасьведчаным!"
+svm_3_nolearnyourebetter:
+  belarusian: "Цяпер у цябе ўжо лепей выходзіць!"
+svm_3_notnow:
+  belarusian: "Не цяпер!"
+svm_3_nowwait:
+  belarusian: "Здаецца, трэба растлумачыць ясьней!"
+svm_3_nowwaitintruder:
+  belarusian: "Табе тут няма чаго рабіць! Цяпер давядзецца цябе зваліць!"
+svm_3_okaykeepit:
+  belarusian: "Добра, добра, пакінь сабе!"
+svm_3_om:
+  belarusian: "Омм"
+svm_3_ooh:
+  belarusian: "О-о-ох!"
+svm_3_outofmyway:
+  belarusian: "З дарогі, чалавеча!"
+svm_3_runcoward:
+  belarusian: "Ды ён уцякае!"
+svm_3_sectgreetings:
+  belarusian: "Прачніся!"
+svm_3_shitnoore:
+  belarusian: "Няма руды? Сумна, чалавеча, вельмі сумна!"
+svm_3_shitwhatamonster:
+  belarusian: "Халера! Уцякай з усіх ног!"
+svm_3_smalltalk01:
+  belarusian: "…калі ты так лічыш…"
+svm_3_smalltalk03:
+  belarusian: "…гэта было ня вельмі разумна…"
+svm_3_smalltalk04:
+  belarusian: "…лепш мне ў гэта ня лезьці…"
+svm_3_smalltalk06:
+  belarusian: "…было ясна, што будзе ліха…"
+svm_3_smalltalk07:
+  belarusian: "…але нікому пра гэта ні слова, людзям ведаць не абавязкова."
+svm_3_smalltalk08:
+  belarusian: "…такога больш не паўторыцца…"
+svm_3_smalltalk09:
+  belarusian: "…нешта ў гэтай гісторыі ўсё ж ёсьць…"
+svm_3_smalltalk10:
+  belarusian: "…трэба думаць, што кажаш людзям…"
+svm_3_smalltalk11:
+  belarusian: "…абы мяне гэта ня тычылася…"
+svm_3_smalltalk12:
+  belarusian: "…ня вер усяму, што чуеш…"
+svm_3_smalltalk13:
+  belarusian: "…але на ягоным месцы быць не хацелася б…"
+svm_3_smalltalk14:
+  belarusian: "…кожны раз адно і тое ж…"
+svm_3_smalltalk16:
+  belarusian: "…калісьці ўсё пайшло б зусім інакш…"
+svm_3_smalltalk17:
+  belarusian: "…людзі заўсёды балбочуць…"
+svm_3_smalltalk18:
+  belarusian: "…больш ня буду слухаць усю гэтую балбатню…"
+svm_3_smalltalk19:
+  belarusian: "…спадзявайся на кагосьці — і трапіш у бяду, так ужо ёсьць…"
+svm_3_smalltalk20:
+  belarusian: "…сумняваюся, што гэта калі-небудзь зьменіцца…"
+svm_3_smalltalk21:
+  belarusian: "…ты, мусіць, маеш рацыю…"
+svm_3_smalltalk22:
+  belarusian: "…пачакай. Лепш нікуды не сьпяшацца…"
+svm_3_smalltalk23:
+  belarusian: "…я думаў, гэта даўно ўжо высьветлілася…"
+svm_3_smalltalk24:
+  belarusian: "…давай лепш пагаворым пра нешта іншае…"
+svm_3_stolefrommage:
+  belarusian: "Калі ўжо крадзеш у магаў, трэба быць шпарчэйшым!"
+svm_3_stopmagic:
+  belarusian: "Хопіць чараваць!"
+svm_3_strange:
+  belarusian: "Ён зьнік, проста растварыўся?!"
+svm_3_suckerdefeatedebr:
+  belarusian: "Ты зваліў руднага барона! Табе што, бяды захацелася?"
+svm_3_suckerdefeatedgur:
+  belarusian: "Ты зваліў аднаго з гуру. Яны табе гэтага не даруюць!"
+svm_3_suckerdefeatedmage:
+  belarusian: "Перамагчы мага — гэта наклікаць вялікую бяду!"
+svm_3_suckerdefeatednov_guard:
+  belarusian: "Наступным разам лепш дай паслушнікам спакой!"
+svm_3_suckerdefeatedvlk_guard:
+  belarusian: "Наб’еш капача — давядзецца і мне набіць цябе!"
+svm_3_suckergotsome:
+  belarusian: "Так табе і трэба, што цябе адлупцавалі!"
+svm_3_thatsmyweapon:
+  belarusian: "У цябе мая зброя!"
+svm_3_thereheis:
+  belarusian: "Ён там."
+svm_3_theresafight:
+  belarusian: "Бойка!"
+svm_3_theykilledmyfriend:
+  belarusian: "Забілі яшчэ аднаго з нашых. Ніхто з нас ня выйдзе адсюль жывым…"
+svm_3_watchyouraim:
+  belarusian: "Чаго ты ў мяне цэлісься?"
+svm_3_watchyouraimangry:
+  belarusian: "Апусьці зброю, а то я раззлуюся!"
+svm_3_weapondown:
+  belarusian: "Апусьці зброю!"
+svm_3_wewillmeetagain:
+  belarusian: "Мы яшчэ сустрэнемся!"
+svm_3_whatareyoudoing:
+  belarusian: "Гэ-э-эй! Гэта навошта??"
+svm_3_whatdidyouinthere:
+  belarusian: "Што ты робіш? Калі я цябе злаўлю — табе канец!"
+svm_3_whatdoyouwant:
+  belarusian: "Табе нешта трэба было?"
+svm_3_whatsthissupposedtobe:
+  belarusian: "Годзе тут красьціся!"
+svm_3_whyyouareinhere:
+  belarusian: "Згінь з маёй хаціны, а то паклічу стражнікаў!"
+svm_3_wisemove:
+  belarusian: "Значыць, ты ўсё ж ведаеш, што табе на карысьць!"
+svm_3_yeahwelldone:
+  belarusian: "Так! Малайчына!"
+svm_3_yesyes:
+  belarusian: "Ты перамог! Добра!"
+svm_3_youaskedforit:
+  belarusian: "Сам хацеў!"
+svm_3_youattackedmycharge:
+  belarusian: "Тут нельга лупцаваць кожнага сустрэчнага!"
+svm_3_youcankeepthecrap:
+  belarusian: "Як скажаш! Мне яно ўсё роўна ня трэба."
+svm_3_youdeaforwhat:
+  belarusian: "Колькі можна паўтараць? Прапусьці!"
+svm_3_youdefeatedmewell:
+  belarusian: "Бойка была чэсная! Няважна, што ты мяне вырубіў!"
+svm_3_youdefeatedmycomrade:
+  belarusian: "Ты зваліў аднаго з маіх сяброў!"
+svm_3_youdefeatedvlk_guard:
+  belarusian: "Капачы плацяць мне, каб іх ніхто не чапаў! І я пільную, каб так і заставалася!"
+svm_3_youdisturbedmyslumber:
+  belarusian: "Навошта ты вырваў мяне са сну?"
+svm_3_youkilledebr:
+  belarusian: "Ты забіў руднага барона! Чалавеча, ты што, зусім звар’яцеў?!"
+svm_3_youkilledgur:
+  belarusian: "Ты забіў гуру! Божа, ня веру!"
+svm_3_youkilledmage:
+  belarusian: "Ты забіў мага! І як ты зьбіраесься гэта апраўдаць?"
+svm_3_youkilledmyfriend:
+  belarusian: "На тваім сумленьні адзін з нашых. Яшчэ адна маленькая памылка — і будзе твая чарга!"
+svm_3_youkilledncfolk:
+  belarusian: "Новы лягер панёс трагічную страту, і, здаецца, ты да гэтага датычны!"
+svm_3_youkilledocfolk:
+  belarusian: "Адзін са Старога лягера мёртвы, і ў сувязі зь ягонай сьмерцю называюць тваё імя…"
+svm_3_youkilledoneofus:
+  belarusian: "Ты забіў аднаго з нашых! Гэта была твая апошняя памылка!"
+svm_3_youkilledpsifolk:
+  belarusian: "У Брацтве на аднаго верніка менш, і ён на тваім сумленьні!"
+svm_3_youllbesorryforthis:
+  belarusian: "Ты пра гэта пашкадуеш!"
+svm_3_youstillnothaveenough:
+  belarusian: "Здаецца, табе яшчэ мала!"
+svm_3_youstolefromebr:
+  belarusian: "Чалавеча! Ты абакраў рудных баронаў! Яны ж лютаваць будуць!"
+svm_3_youstolefromgur:
+  belarusian: "Ты абакраў гуру! Шкада, што цябе выкрылі."
+svm_3_youstolefromme:
+  belarusian: "Ты мяне абакраў, брудны злодзей!"
+svm_3_youstolefromus:
+  belarusian: "У цябе нашы рэчы. Лепш вярні."
+svm_3_youviolatedforbiddenterritory:
+  belarusian: "Гэй! Адкуль ты ўзяўся?"
+svm_3_youwannafoolme:
+  belarusian: "Я не такі дурны, як ты думаеш!"
+svm_4_aargh_1:
+  belarusian: "Аргх"
+svm_4_aargh_2:
+  belarusian: "Аргх"
+svm_4_aargh_3:
+  belarusian: "Аргх"
+svm_4_alarm:
+  belarusian: "Варта! Сюды!"
+svm_4_algreetings:
+  belarusian: "За Гомэза!"
+svm_4_awake:
+  belarusian: "(пазяхае)"
+svm_4_berzerk:
+  belarusian: "У-У-А-А-А-Р-Р-Г-Г-Г-Х-Х!!!"
+svm_4_cheerfight:
+  belarusian: "Гэта ўсё, на што ты здольны?!"
+svm_4_cheerfriend:
+  belarusian: "Дай яму!"
+svm_4_dead:
+  belarusian: "А-аргл"
+svm_4_diemonster:
+  belarusian: "Колькі іх ні забівай — а яны ўсё лезуць!"
+svm_4_diemortalenemy:
+  belarusian: "Старэйшым ты ўжо ня станеш!"
+svm_4_dirtythief:
+  belarusian: "Ты пасьмеў у мяне скрасьці!"
+svm_4_friendlygreetings:
+  belarusian: "Вітаю."
+svm_4_getoutofhere:
+  belarusian: "Шчэзьні!"
+svm_4_getthingsright:
+  belarusian: "Гэта будзе нялёгка выправіць!"
+svm_4_giveittome:
+  belarusian: "Ну давай, аддай!"
+svm_4_handsoff:
+  belarusian: "Рукі прэч!"
+svm_4_hedefeatedhim:
+  belarusian: "Вось у маладосьці маёй мужыкі былі моцныя!"
+svm_4_hedeservedit:
+  belarusian: "Сам вінаваты!"
+svm_4_hekilledhim:
+  belarusian: "Ты яго забіў! Гэта была вялікая памылка!"
+svm_4_help:
+  belarusian: "Я ўжо стары для такога!"
+svm_4_heyheyhey:
+  belarusian: "Мацней!"
+svm_4_heyyou:
+  belarusian: "Гэй, ты!"
+svm_4_intruderalert:
+  belarusian: "ЧУЖЫНЕЦ!!!"
+svm_4_isaidstopmagic:
+  belarusian: "Лепей паслухай маёй парады і спыні свае чары!"
+svm_4_isaidweapondown:
+  belarusian: "А ну апусьці зброю!"
+svm_4_isaidwhatdoyouwant:
+  belarusian: "Табе нешта трэба было?"
+svm_4_itakeyourweapon:
+  belarusian: "Гэтую зброю я лепей забяру з сабой!"
+svm_4_itookyourore:
+  belarusian: "Я паклапачуся пра тваю руду лепей, чым ты!"
+svm_4_itwasagoodfight:
+  belarusian: "У старыя часы бойкі былі лепшыя."
+svm_4_iwillteachyourespectforforeignproperty:
+  belarusian: "Тут нельга бяскарна корпацца!"
+svm_4_letsforgetourlittlefight:
+  belarusian: "Давай забудзем нашу невялікую сварку!"
+svm_4_lookaway:
+  belarusian: "Нічога ня бачу, нічога ня чую, нічога не кажу…"
+svm_4_lookingfortroubleagain:
+  belarusian: "Зноў на мяне нарываесься?"
+svm_4_magegreetings:
+  belarusian: "За гонар магіі!"
+svm_4_makeway:
+  belarusian: "Прапусьці."
+svm_4_nevertrythatagain:
+  belarusian: "Глядзі, больш так не рабі!"
+svm_4_nolearnnopoints:
+  belarusian: "Я нічога не магу цябе навучыць. Табе не хапае досьведу."
+svm_4_nolearnovermax:
+  belarusian: "Ты дасягнуў мяжы сваіх магчымасьцяў. Лепш навучыся чаму-небудзь іншаму."
+svm_4_nolearnyoualreadyknow:
+  belarusian: "Каб стаць майстрам, спачатку трэба стаць дасьведчаным!"
+svm_4_nolearnyourebetter:
+  belarusian: "Ты ўжо ўмееш лепей!"
+svm_4_notnow:
+  belarusian: "Не цяпер."
+svm_4_nowwait:
+  belarusian: "Я цябе навучу, як са мной зачапляцца…"
+svm_4_nowwaitintruder:
+  belarusian: "Вельмі дурна было з твайго боку сюды ўлезьці!!"
+svm_4_okaykeepit:
+  belarusian: "Пакінь сабе!"
+svm_4_om:
+  belarusian: "Омм"
+svm_4_ooh:
+  belarusian: "Дай здачы!"
+svm_4_outofmyway:
+  belarusian: "Зараз жа з дарогі!"
+svm_4_runcoward:
+  belarusian: "Гэты баязьлівец уцякае!"
+svm_4_sectgreetings:
+  belarusian: "Прачніся!"
+svm_4_shitnoore:
+  belarusian: "Нават ніводнага нікчэмнага самародка"
+svm_4_shitwhatamonster:
+  belarusian: "Хутчэй адсюль!"
+svm_4_smalltalk01:
+  belarusian: "…калі ты так лічыш…"
+svm_4_smalltalk03:
+  belarusian: "…гэта было ня вельмі разумна…"
+svm_4_smalltalk04:
+  belarusian: "…лепш мне ў гэта ня лезьці…"
+svm_4_smalltalk06:
+  belarusian: "…было ясна, што будзе ліха…"
+svm_4_smalltalk07:
+  belarusian: "…але нікому пра гэта ні слова, людзям ня трэба ведаць."
+svm_4_smalltalk08:
+  belarusian: "…такога больш не паўторыцца…"
+svm_4_smalltalk09:
+  belarusian: "…нешта ў гэтай гісторыі ўсё ж ёсьць…"
+svm_4_smalltalk10:
+  belarusian: "…трэба думаць, што кажаш людзям…"
+svm_4_smalltalk11:
+  belarusian: "…абы мяне гэта ня тычылася…"
+svm_4_smalltalk12:
+  belarusian: "…ня вер усяму, што чуеш…"
+svm_4_smalltalk13:
+  belarusian: "…але на ягоным месцы быць не хацелася б…"
+svm_4_smalltalk14:
+  belarusian: "…кожны раз адно і тое ж…"
+svm_4_smalltalk16:
+  belarusian: "…калісьці ўсё пайшло б зусім інакш…"
+svm_4_smalltalk17:
+  belarusian: "…людзі заўсёды балбочуць…"
+svm_4_smalltalk18:
+  belarusian: "…больш ня буду слухаць усю гэтую балбатню…"
+svm_4_smalltalk19:
+  belarusian: "…спадзявайся на кагосьці — і трапіш у бяду, так ужо ёсьць…"
+svm_4_smalltalk20:
+  belarusian: "…сумняваюся, што гэта калі-небудзь зьменіцца…"
+svm_4_smalltalk21:
+  belarusian: "…ты, мусіць, маеш рацыю…"
+svm_4_smalltalk22:
+  belarusian: "…пачакай. Лепш нікуды ня кідацца стрымгалоў…"
+svm_4_smalltalk23:
+  belarusian: "…я думаў, гэта даўно ўжо высьветлілася…"
+svm_4_smalltalk24:
+  belarusian: "…давай лепш пагаворым пра нешта іншае…"
+svm_4_stolefrommage:
+  belarusian: "Магі ня любяць, калі хтосьці корпаецца ў іхніх рэчах!"
+svm_4_stopmagic:
+  belarusian: "Спыні магію!"
+svm_4_strange:
+  belarusian: "Выходзь! Пакажыся!"
+svm_4_suckerdefeatedebr:
+  belarusian: "Ты зваліў руднага барона!"
+svm_4_suckerdefeatedgur:
+  belarusian: "Ты адолеў аднаго з гуру. Я ўражаны. Але нават ня думай спрабаваць зноў."
+svm_4_suckerdefeatedmage:
+  belarusian: "Перамагчы мага… ну ты і сьмяльчак!"
+svm_4_suckerdefeatednov_guard:
+  belarusian: "Трэба быць вар’ятам, каб вось так паваліць паслушніка."
+svm_4_suckerdefeatedvlk_guard:
+  belarusian: "І што ты сабе думаў, калі біў капача?"
+svm_4_suckergotsome:
+  belarusian: "Цябе звалілі! Табе ўсё роўна трэба было ўсыпаць!"
+svm_4_thatsmyweapon:
+  belarusian: "Будзь добрым хлопчыкам і вярні мне маю зброю!"
+svm_4_thereheis:
+  belarusian: "Ён вунь там!"
+svm_4_theresafight:
+  belarusian: "Зноў бойка."
+svm_4_theykilledmyfriend:
+  belarusian: "Калі я даведаюся, хто забіў аднаго з нашых…"
+svm_4_watchyouraim:
+  belarusian: "Глядзі, у каго цэлісься!"
+svm_4_watchyouraimangry:
+  belarusian: "Калі не перастанеш — забяру тваю цацку!"
+svm_4_weapondown:
+  belarusian: "Прыбяры зброю, калі ня хочаш бяды!"
+svm_4_wewillmeetagain:
+  belarusian: "Гэтага я хутка не забуду!"
+svm_4_whatareyoudoing:
+  belarusian: "Гэй, ты! Глядзі мне!"
+svm_4_whatdidyouinthere:
+  belarusian: "Што ты там рабіў?"
+svm_4_whatsthissupposedtobe:
+  belarusian: "Гэй, ты! Чаго ты тут крадзесься?"
+svm_4_whyyouareinhere:
+  belarusian: "Прэч, а то паклічу стражнікаў!"
+svm_4_wisemove:
+  belarusian: "Пашанцавала табе."
+svm_4_yeahwelldone:
+  belarusian: "Малайчына!"
+svm_4_yesyes:
+  belarusian: "Спакойна, ты перамог!"
+svm_4_youaskedforit:
+  belarusian: "Сам напрасіўся!"
+svm_4_youattackedmycharge:
+  belarusian: "Зачапляцца з намі — табе ж горш."
+svm_4_youcankeepthecrap:
+  belarusian: "Ну і не аддавай! Я рады, што пазбыўся!"
+svm_4_youdeaforwhat:
+  belarusian: "Прэч з дарогі, а то пашкадуеш!"
+svm_4_youdefeatedmewell:
+  belarusian: "Ты мяне добра адлупцаваў, чалавеча. Сумленны быў бой. Але цяпер усё скончана!"
+svm_4_youdefeatedmycomrade:
+  belarusian: "Ты зачапіўся з маім сябрам! Гэта вельмі рызыкоўна!"
+svm_4_youdefeatednov_guard:
+  belarusian: "Кранеш паслушніка яшчэ раз — пашкадуеш!"
+svm_4_youdefeatedvlk_guard:
+  belarusian: "Занадта ты сьмелы: чапаць тых, каго я ахоўваю, можа быць для цябе вельмі небясьпечна."
+svm_4_youdisturbedmyslumber:
+  belarusian: "Ты парушаеш мой спакой!"
+svm_4_youkilledebr:
+  belarusian: "Ты забіў руднага барона! Чалавеча, ты што, зусім звар’яцеў?!"
+svm_4_youkilledgur:
+  belarusian: "Ты забіў гуру! Божа, ня веру!"
+svm_4_youkilledmage:
+  belarusian: "Ты забіў мага! Як ты наогул зьбіраесься гэта апраўдаць?"
+svm_4_youkilledmyfriend:
+  belarusian: "На тваім сумленьні адзін з нашых. Яшчэ адна маленькая памылка — і будзе твая чарга!"
+svm_4_youkilledncfolk:
+  belarusian: "У Новым лягеры вызвалілася яшчэ адна хаціна, і, здаецца, ты маеш да гэтага нейкае дачыненьне!"
+svm_4_youkilledocfolk:
+  belarusian: "Адзін са Старога лягера мёртвы, і ў сувязі зь ягонай сьмерцю называюць тваё імя…"
+svm_4_youkilledoneofus:
+  belarusian: "Ты забіў аднаго з нашых! Вока за вока!"
+svm_4_youkilledpsifolk:
+  belarusian: "У Брацтве на аднаго верніка менш, і ён на тваім сумленьні!"
+svm_4_youllbesorryforthis:
+  belarusian: "Ты пра гэта пашкадуеш!"
+svm_4_youstillnothaveenough:
+  belarusian: "Табе што, яшчэ мала?"
+svm_4_youstolefromebr:
+  belarusian: "Чалавеча! Ты абакраў рудных баронаў! Яны ж лютаваць будуць!"
+svm_4_youstolefromgur:
+  belarusian: "Ты абакраў гуру! Мог бы хоць не трапляцца!"
+svm_4_youstolefromme:
+  belarusian: "Не чапай маіх рэчаў, зразумеў?"
+svm_4_youstolefromus:
+  belarusian: "У цябе нешта нашае. Аддай!"
+svm_4_youviolatedforbiddenterritory:
+  belarusian: "Табе тут няма чаго рабіць!"
+svm_4_youwannafoolme:
+  belarusian: "Мне не да такіх жартаў!"
+svm_5_aargh_1:
+  belarusian: "Аргх"
+svm_5_aargh_2:
+  belarusian: "Аргх"
+svm_5_aargh_3:
+  belarusian: "Аргх"
+svm_5_alarm:
+  belarusian: "Варта! Сюды!"
+svm_5_algreetings:
+  belarusian: "За Гомэза!"
+svm_5_awake:
+  belarusian: "(пазяхае)"
+svm_5_berzerk:
+  belarusian: "У-У-А-А-А-Р-Р-Г-Г-Г-Х-Х!!!"
+svm_5_cheerfight:
+  belarusian: "Добра!"
+svm_5_cheerfriend:
+  belarusian: "Ну, урэж яму!"
+svm_5_dead:
+  belarusian: "А-аргл"
+svm_5_diemonster:
+  belarusian: "Цяпер твая чарга, сволач!"
+svm_5_diemortalenemy:
+  belarusian: "Пара расплачвацца!"
+svm_5_dirtythief:
+  belarusian: "Злодзей! Я цябе розуму навучу!"
+svm_5_friendlygreetings:
+  belarusian: "Прывітаньне, сябра!"
+svm_5_getoutofhere:
+  belarusian: "Прэч адсюль!"
+svm_5_getthingsright:
+  belarusian: "Гэта будзе нялёгка выправіць!"
+svm_5_giveittome:
+  belarusian: "Проста дай мне гэта!"
+svm_5_handsoff:
+  belarusian: "Рукі прэч!"
+svm_5_hedefeatedhim:
+  belarusian: "Чыстая перамога, я б сказаў!"
+svm_5_hedeservedit:
+  belarusian: "Ён гэта заслужыў!"
+svm_5_hekilledhim:
+  belarusian: "Ты проста бярэш і забіваеш людзей. Ну, цяпер табе не пазайздросьціш!"
+svm_5_help:
+  belarusian: "Халера!"
+svm_5_heyheyhey:
+  belarusian: "Давай, урэж!"
+svm_5_intruderalert:
+  belarusian: "ТРЫВОГА!!!!"
+svm_5_isaidstopmagic:
+  belarusian: "Калі я кажу «хопіць чараваць», я не жартую!"
+svm_5_isaidweapondown:
+  belarusian: "Ну годзе, прыбяры гэтую штуку!"
+svm_5_itakeyourweapon:
+  belarusian: "Мне падабаецца гэтая зброя!"
+svm_5_itookyourore:
+  belarusian: "Я ўжо паклапачуся, каб твая руда была добра ўкладзена!"
+svm_5_itwasagoodfight:
+  belarusian: "Вось гэта бойка!"
+svm_5_iwillteachyourespectforforeignproperty:
+  belarusian: "Я цябе папярэджваў. Кранеш мае рэчы — будзе табе бяда!"
+svm_5_letsforgetourlittlefight:
+  belarusian: "Пра гэтую дробную сварку забудзем, добра?"
+svm_5_lookaway:
+  belarusian: "Я НІЧОГА ня бачыў… А што здарылася?"
+svm_5_lookingfortroubleagain:
+  belarusian: "Зноў на мяне нарываесься?"
+svm_5_magegreetings:
+  belarusian: "За гонар магіі!"
+svm_5_makeway:
+  belarusian: "Прапусьці."
+svm_5_nevertrythatagain:
+  belarusian: "Больш так не рабі!"
+svm_5_nolearnnopoints:
+  belarusian: "Я нічому не магу цябе навучыць: ты зусім недасьведчаны."
+svm_5_nolearnovermax:
+  belarusian: "Ты дасягнуў мяжы сваіх магчымасьцяў. Лепш навучыся чаму-небудзь іншаму."
+svm_5_nolearnyoualreadyknow:
+  belarusian: "Каб стаць майстрам, спачатку трэба стаць дасьведчаным!"
+svm_5_nolearnyourebetter:
+  belarusian: "Цяпер у цябе ўжо лепей выходзіць!"
+svm_5_notnow:
+  belarusian: "Не цяпер."
+svm_5_nowwait:
+  belarusian: "Табе, бачу, тэрмінова трэба ўсыпаць!"
+svm_5_nowwaitintruder:
+  belarusian: "Цябе адсюль вынесуць!"
+svm_5_okaykeepit:
+  belarusian: "Добра, пакінь сабе!"
+svm_5_om:
+  belarusian: "Омм"
+svm_5_ooh:
+  belarusian: "Асьцярожна!"
+svm_5_outofmyway:
+  belarusian: "Ну ж, дай прайсьці!"
+svm_5_runcoward:
+  belarusian: "Гэты тып уцякае!"
+svm_5_sectgreetings:
+  belarusian: "Прачніся!"
+svm_5_shitnoore:
+  belarusian: "Не пашанцавала! Руды няма!"
+svm_5_shitwhatamonster:
+  belarusian: "Гэты для мяне завялікі!"
+svm_5_smalltalk01:
+  belarusian: "…калі ты так лічыш…"
+svm_5_smalltalk03:
+  belarusian: "…гэта было ня вельмі разумна…"
+svm_5_smalltalk04:
+  belarusian: "…лепш мне ў гэта ня лезьці…"
+svm_5_smalltalk05:
+  belarusian: "…гэта, увогуле, ня мой клопат…"
+svm_5_smalltalk06:
+  belarusian: "…было ясна, што будзе ліха…"
+svm_5_smalltalk07:
+  belarusian: "…але нікому пра гэта ні слова, людзям ня трэба ведаць."
+svm_5_smalltalk08:
+  belarusian: "…такога больш не паўторыцца…"
+svm_5_smalltalk09:
+  belarusian: "…нешта ў гэтай гісторыі ўсё ж ёсьць…"
+svm_5_smalltalk10:
+  belarusian: "…трэба думаць, што кажаш людзям…"
+svm_5_smalltalk11:
+  belarusian: "…абы мяне гэта ня тычылася…"
+svm_5_smalltalk12:
+  belarusian: "…ня вер усяму, што чуеш…"
+svm_5_smalltalk13:
+  belarusian: "…але на ягоным месцы быць не хацелася б…"
+svm_5_smalltalk14:
+  belarusian: "…кожны раз адно і тое ж…"
+svm_5_smalltalk16:
+  belarusian: "…калісьці ўсё пайшло б зусім інакш…"
+svm_5_smalltalk17:
+  belarusian: "…людзі заўсёды балбочуць…"
+svm_5_smalltalk18:
+  belarusian: "…больш ня буду слухаць усю гэтую балбатню…"
+svm_5_smalltalk19:
+  belarusian: "…спадзявайся на кагосьці — і трапіш у бяду, так ужо ёсьць…"
+svm_5_smalltalk20:
+  belarusian: "…сумняваюся, што гэта калі-небудзь зьменіцца…"
+svm_5_smalltalk21:
+  belarusian: "…ты, мусіць, маеш рацыю…"
+svm_5_smalltalk22:
+  belarusian: "…пачакай. Лепш нікуды не сьпяшацца…"
+svm_5_smalltalk23:
+  belarusian: "…я думаў, гэта даўно высьветлілі…"
+svm_5_smalltalk24:
+  belarusian: "…давай лепш пагаворым пра нешта іншае…"
+svm_5_stolefrommage:
+  belarusian: "Магі ня любяць, калі хтосьці корпаецца ў іхніх рэчах!"
+svm_5_stopmagic:
+  belarusian: "Лепей спыні гэтую магію!"
+svm_5_strange:
+  belarusian: "Але ж ён толькі што быў тут!? Дзіўна!"
+svm_5_suckerdefeatedebr:
+  belarusian: "Ты зваліў руднага барона. Ён уражаны!"
+svm_5_suckerdefeatedgur:
+  belarusian: "Ты адолеў аднаго з гуру. Я ўражаны. Але нават ня думай спрабаваць зноў."
+svm_5_suckerdefeatedmage:
+  belarusian: "Перамагчы мага… ну ты і сьмяльчак!"
+svm_5_suckerdefeatednov_guard:
+  belarusian: "Трэба быць вар’ятам, каб вось так паваліць паслушніка."
+svm_5_suckerdefeatedvlk_guard:
+  belarusian: "І што ты сабе думаў, калі біў капача?"
+svm_5_suckergotsome:
+  belarusian: "Га? Пысу табе адпаліравалі? Так табе і трэба!"
+svm_5_thatsmyweapon:
+  belarusian: "Я б хацеў вярнуць сваю зброю!"
+svm_5_thereheis:
+  belarusian: "Вунь там."
+svm_5_theresafight:
+  belarusian: "Бойка!"
+svm_5_theykilledmyfriend:
+  belarusian: "Яны забілі аднаго з нашых. Калі я дабяруся да той сьвіньні…"
+svm_5_watchyouraim:
+  belarusian: "Ты ў мяне цэлісься, блазан!"
+svm_5_watchyouraimangry:
+  belarusian: "Калі не перастанеш, я і на табе патрэніруюся!"
+svm_5_weapondown:
+  belarusian: "Што ты зьбіраесься рабіць са зброяй, чалавеча!"
+svm_5_wewillmeetagain:
+  belarusian: "У наступны раз усё будзе інакш!"
+svm_5_whatareyoudoing:
+  belarusian: "Гэй, ты сьляпы, ці што?"
+svm_5_whatdidyouinthere:
+  belarusian: "Нечага табе там рабіць!"
+svm_5_whatdoyouwant:
+  belarusian: "Чым табе дапамагчы?"
+svm_5_whatsthissupposedtobe:
+  belarusian: "Чаго ты тут крадзесься?"
+svm_5_whyyouareinhere:
+  belarusian: "Прэч адсюль, а то паклічу варту!"
+svm_5_wisemove:
+  belarusian: "Хутка вучысься!"
+svm_5_yeahwelldone:
+  belarusian: "Даўно пара было!"
+svm_5_yesyes:
+  belarusian: "Спакойна! Ты перамог."
+svm_5_youaskedforit:
+  belarusian: "Добра, сам напрасіўся!"
+svm_5_youattackedmycharge:
+  belarusian: "Хто чапае маіх хлопцаў, той потым горка шкадуе!"
+svm_5_youcankeepthecrap:
+  belarusian: "Хм, ды гэта ня страшна! У мяне яшчэ ёсьць!"
+svm_5_youdeaforwhat:
+  belarusian: "Ты глухі ці нарываесься?"
+svm_5_youdefeatedmewell:
+  belarusian: "Ты мяне добра адлупцаваў, чалавеча. Сумленны быў бой. Але цяпер усё скончана!"
+svm_5_youdefeatedmycomrade:
+  belarusian: "Ты зваліў майго братку, за што?"
+svm_5_youdefeatednov_guard:
+  belarusian: "Кранеш паслушніка яшчэ раз — пашкадуеш!"
+svm_5_youdefeatedvlk_guard:
+  belarusian: "Ты занадта сьмелы: чапаць майго падапечнага можа быць для цябе вельмі небясьпечна."
+svm_5_youdisturbedmyslumber:
+  belarusian: "Гэй, гэта навошта? Чаго ты мяне разбудзіў?"
+svm_5_youkilledebr:
+  belarusian: "Ты забіў руднага барона! Чалавеча, ты што, зусім звар’яцеў?!"
+svm_5_youkilledgur:
+  belarusian: "Ты забіў гуру! Божа, ня веру!"
+svm_5_youkilledmage:
+  belarusian: "Ты забіў мага! І як ты зьбіраесься гэта апраўдаць?"
+svm_5_youkilledmyfriend:
+  belarusian: "На тваім сумленьні адзін з нашых. Яшчэ адна маленькая памылка — і будзе твая чарга!"
+svm_5_youkilledncfolk:
+  belarusian: "Новы лягер панёс трагічную страту, і, здаецца, ты да гэтага датычны!"
+svm_5_youkilledocfolk:
+  belarusian: "Адзін са Старога лягера мёртвы, і ў сувязі зь ягонай сьмерцю называлі тваё імя…"
+svm_5_youkilledoneofus:
+  belarusian: "Ты забіў аднаго з маіх людзей. Цяпер я заб’ю ЦЯБЕ!"
+svm_5_youkilledpsifolk:
+  belarusian: "У Брацтве на аднаго верніка менш, і ён на тваім сумленьні!"
+svm_5_youllbesorryforthis:
+  belarusian: "Ты пра гэта пашкадуеш!"
+svm_5_youstillnothaveenough:
+  belarusian: "Табе ўсё яшчэ мала?"
+svm_5_youstolefromebr:
+  belarusian: "Чалавеча! Ты абакраў рудных баронаў! Яны ж лютаваць будуць!"
+svm_5_youstolefromgur:
+  belarusian: "Ты абакраў гуру! Мог бы хоць не трапляцца!"
+svm_5_youstolefromme:
+  belarusian: "Ты яшчэ насьмельваесься тут зьяўляцца, брудны злодзей?"
+svm_5_youstolefromus:
+  belarusian: "У цябе нашы рэчы. Лепш вярні."
+svm_5_youviolatedforbiddenterritory:
+  belarusian: "Гэй! Адкуль ты ўзяўся?"
+svm_5_youwannafoolme:
+  belarusian: "Добры жарт!"
+svm_6_aargh_1:
+  belarusian: "Аргх"
+svm_6_aargh_2:
+  belarusian: "Аргх"
+svm_6_aargh_3:
+  belarusian: "Аргх"
+svm_6_alarm:
+  belarusian: "Варта! Сюды!"
+svm_6_algreetings:
+  belarusian: "За Гомэза!"
+svm_6_awake:
+  belarusian: "(пазяхае)"
+svm_6_berzerk:
+  belarusian: "У-У-А-А-А-Р-Р-Г-Г-Г-Х-Х!!!"
+svm_6_cheerfight:
+  belarusian: "Ты б’есься, як баба!"
+svm_6_cheerfriend:
+  belarusian: "Дабі яго!!"
+svm_6_dead:
+  belarusian: "А-аргл"
+svm_6_diemonster:
+  belarusian: "Я зь цябе фарш зраблю, сьвіньня!"
+svm_6_diemortalenemy:
+  belarusian: "Цяпер табе канец!"
+svm_6_dirtythief:
+  belarusian: "Злодзей! Я цябе прыкончу!"
+svm_6_friendlygreetings:
+  belarusian: "Прывітаньне."
+svm_6_getoutofhere:
+  belarusian: "Прэч адсюль!"
+svm_6_getthingsright:
+  belarusian: "Гэта будзе нялёгка выправіць!"
+svm_6_giveittome:
+  belarusian: "Давай сюды, чалавеча!"
+svm_6_handsoff:
+  belarusian: "Рукі прэч!"
+svm_6_hedefeatedhim:
+  belarusian: "Зь яго хопіць!"
+svm_6_hedeservedit:
+  belarusian: "Так яму і трэба!"
+svm_6_hekilledhim:
+  belarusian: "Ты ўжо, лічы, мярцьвяк! Будзеш ведаць, як забіваць людзей."
+svm_6_help:
+  belarusian: "Халера!"
+svm_6_heyheyhey:
+  belarusian: "Мацней!"
+svm_6_intruderalert:
+  belarusian: "ТРЫВОГА!!! ЧУЖЫНЕЦ!!!"
+svm_6_isaidstopmagic:
+  belarusian: "Спыні магію! Неадкладна!!"
+svm_6_isaidweapondown:
+  belarusian: "Хочаш, каб я цябе адмудохаў? Прыбяры гэтую штуку!!!"
+svm_6_isaidwhatdoyouwant:
+  belarusian: "Табе нешта трэба было?"
+svm_6_itakeyourweapon:
+  belarusian: "Гэтая зброя, здаецца, зручная!"
+svm_6_itookyourore:
+  belarusian: "Дзякуй за руду, вып’ю за тваё здароўе!"
+svm_6_itwasagoodfight:
+  belarusian: "Ха-ха-ха! Ну ты яму і паказаў!"
+svm_6_iwillteachyourespectforforeignproperty:
+  belarusian: "Я цябе папярэджваў. Кранеш мае рэчы — будзе табе бяда!"
+svm_6_letsforgetourlittlefight:
+  belarusian: "Гэй, чалавеча! Давай забудзем пра гэтую невялікую сварку, добра?"
+svm_6_lookaway:
+  belarusian: "Я нічога ня бачыў! Праўда, ня бачыў!"
+svm_6_lookingfortroubleagain:
+  belarusian: "Зноў нарываесься?"
+svm_6_magegreetings:
+  belarusian: "За гонар магіі!"
+svm_6_makeway:
+  belarusian: "Прапусьці!"
+svm_6_nevertrythatagain:
+  belarusian: "Паспрабуй яшчэ раз — пашкадуеш."
+svm_6_nolearnnopoints:
+  belarusian: "Я нічога не магу цябе навучыць. Табе не хапае досьведу."
+svm_6_nolearnovermax:
+  belarusian: "Ты дасягнуў мяжы сваіх магчымасьцяў. Лепш навучыся чаму-небудзь іншаму."
+svm_6_nolearnyoualreadyknow:
+  belarusian: "Каб стаць майстрам, спачатку трэба стаць дасьведчаным!"
+svm_6_nolearnyourebetter:
+  belarusian: "Цяпер у цябе ўжо лепей выходзіць!"
+svm_6_notnow:
+  belarusian: "Не цяпер."
+svm_6_nowwait:
+  belarusian: "Цяпер атрымаеш у пысу…"
+svm_6_nowwaitintruder:
+  belarusian: "Цяпер я зь цябе фарш зраблю!"
+svm_6_okaykeepit:
+  belarusian: "Добра, добра, пакінь сабе гэты хлам!"
+svm_6_om:
+  belarusian: "Омм"
+svm_6_ooh:
+  belarusian: "Не цярпі! Дай яму ў пысу!"
+svm_6_outofmyway:
+  belarusian: "Ну ж, адыдзі!"
+svm_6_runcoward:
+  belarusian: "Баязьлівец, вярніся!"
+svm_6_sectgreetings:
+  belarusian: "Прачніся!"
+svm_6_shitnoore:
+  belarusian: "Халера, у яго нават руды няма…"
+svm_6_shitwhatamonster:
+  belarusian: "Халера, ну і пачвара! Уцякай з усіх ног!"
+svm_6_smalltalk01:
+  belarusian: "…калі ты так лічыш…"
+svm_6_smalltalk03:
+  belarusian: "…гэта было ня вельмі разумна…"
+svm_6_smalltalk04:
+  belarusian: "…лепш мне ў гэта ня лезьці…"
+svm_6_smalltalk06:
+  belarusian: "…было ясна, што будзе ліха…"
+svm_6_smalltalk07:
+  belarusian: "…але нікому пра гэта ні слова, людзям ня трэба ведаць."
+svm_6_smalltalk08:
+  belarusian: "…такога больш не паўторыцца…"
+svm_6_smalltalk09:
+  belarusian: "…нешта ў гэтай гісторыі ўсё ж ёсьць…"
+svm_6_smalltalk10:
+  belarusian: "…трэба думаць, што кажаш людзям…"
+svm_6_smalltalk11:
+  belarusian: "…абы мяне гэта ня тычылася…"
+svm_6_smalltalk12:
+  belarusian: "…ня вер усяму, што чуеш…"
+svm_6_smalltalk13:
+  belarusian: "…але на ягоным месцы быць не хацелася б…"
+svm_6_smalltalk14:
+  belarusian: "…кожны раз адно і тое ж…"
+svm_6_smalltalk16:
+  belarusian: "…калісьці ўсё пайшло б зусім інакш…"
+svm_6_smalltalk17:
+  belarusian: "…людзі заўсёды балбочуць…"
+svm_6_smalltalk18:
+  belarusian: "…ня слухай усю гэтую балбатню…"
+svm_6_smalltalk19:
+  belarusian: "…спадзявайся на кагосьці — і трапіш у бяду, так ужо ёсьць…"
+svm_6_smalltalk20:
+  belarusian: "…сумняваюся, што гэта калі-небудзь зьменіцца…"
+svm_6_smalltalk21:
+  belarusian: "…ты, мусіць, маеш рацыю…"
+svm_6_smalltalk22:
+  belarusian: "…пачакай. Лепш нікуды ня кідацца стрымгалоў…"
+svm_6_smalltalk23:
+  belarusian: "…я думаў, гэта даўно высьветлілі…"
+svm_6_smalltalk24:
+  belarusian: "…давай лепш пагаворым пра нешта іншае…"
+svm_6_stolefrommage:
+  belarusian: "Ты абакраў магаў! Паршывая ідэя!"
+svm_6_stopmagic:
+  belarusian: "Спыні гэтае чарадзейства!"
+svm_6_strange:
+  belarusian: "Выходзь! Пакажыся!"
+svm_6_suckerdefeatedebr:
+  belarusian: "Ты зваліў руднага барона! Ён на цябе страшна злуецца!"
+svm_6_suckerdefeatedgur:
+  belarusian: "Ты зваліў гуру. Бяду ты, здаецца, прыцягваеш, як магніт!"
+svm_6_suckerdefeatedmage:
+  belarusian: "Перамагчы мага — паганая ідэя, чалавеча!"
+svm_6_suckerdefeatednov_guard:
+  belarusian: "Тут нельга бегаць і лупцаваць паслушнікаў!"
+svm_6_suckerdefeatedvlk_guard:
+  belarusian: "Дай маім хлопцам спакой!"
+svm_6_suckergotsome:
+  belarusian: "Добра цябе адлупцавалі? Так табе і трэба!"
+svm_6_thatsmyweapon:
+  belarusian: "Вярні мне маю зброю, жартаўнік!"
+svm_6_thereheis:
+  belarusian: "Ён там."
+svm_6_theresafight:
+  belarusian: "О, бойка!"
+svm_6_theykilledmyfriend:
+  belarusian: "Яны забілі аднаго з нашых. Калі я дабяруся да той сьвіньні…"
+svm_6_watchyouraim:
+  belarusian: "Апусьці гэтую штуку, а то нешта здарыцца!"
+svm_6_watchyouraimangry:
+  belarusian: "Ну-ну, цэлься ў мяне далей, калі хочаш, каб табе пысу адпаліравалі!"
+svm_6_weapondown:
+  belarusian: "Прыбяры клятую зброю!"
+svm_6_wewillmeetagain:
+  belarusian: "Ты мяне яшчэ ўспомніш!!"
+svm_6_whatareyoudoing:
+  belarusian: "Гэй! Глядзі мне!"
+svm_6_whatdidyouinthere:
+  belarusian: "Што ты там рабіў?"
+svm_6_whatsthissupposedtobe:
+  belarusian: "Гэй! Чаго ты тут крадзесься?"
+svm_6_whyyouareinhere:
+  belarusian: "Выйдзі, а то паклічу варту!"
+svm_6_wisemove:
+  belarusian: "Пашанцавала!"
+svm_6_yeahwelldone:
+  belarusian: "А цяпер дай яму. Так, ён яшчэ варушыцца!"
+svm_6_yesyes:
+  belarusian: "Ага, ага! Спакойна! Ты перамог."
+svm_6_youaskedforit:
+  belarusian: "Ты сам гэтага хацеў!"
+svm_6_youattackedmycharge:
+  belarusian: "Маіх хлопцаў ніхто не чапае!"
+svm_6_youcankeepthecrap:
+  belarusian: "Няважна! Мне яно ўсё роўна больш не спатрэбіцца!"
+svm_6_youdeaforwhat:
+  belarusian: "Згінь! Ці мне ўбіць табе гэта ў мазгі?"
+svm_6_youdefeatedmewell:
+  belarusian: "Ты мне добра наваляў, чалавеча. Сумленны быў бой. Але цяпер усё скончана!"
+svm_6_youdefeatedmycomrade:
+  belarusian: "Ты зваліў майго сябра…"
+svm_6_youdefeatednov_guard:
+  belarusian: "Цярпець, як ты тут бузіш, ніхто ня будзе!"
+svm_6_youdefeatedvlk_guard:
+  belarusian: "Паб’еш каго-небудзь пад маёй абаронай — пашкадуеш!"
+svm_6_youdisturbedmyslumber:
+  belarusian: "Халера, навошта ты мяне разбудзіў?"
+svm_6_youkilledebr:
+  belarusian: "Ты забіў руднага барона! Чалавеча, ты што, зусім звар’яцеў?!"
+svm_6_youkilledgur:
+  belarusian: "Ты забіў гуру! Божа, ня веру!"
+svm_6_youkilledmage:
+  belarusian: "Ты забіў мага! І як ты зьбіраесься гэта апраўдаць?"
+svm_6_youkilledmyfriend:
+  belarusian: "Адзін з нашых загінуў, і ты маеш да гэтага дачыненьне! Найменшая памылка — і табе канец!"
+svm_6_youkilledncfolk:
+  belarusian: "Новы лягер панёс трагічную страту, і, здаецца, ты да гэтага датычны!"
+svm_6_youkilledocfolk:
+  belarusian: "Адзін са Старога лягера мёртвы, і ў сувязі зь ягонай сьмерцю называюць тваё імя…"
+svm_6_youkilledoneofus:
+  belarusian: "Ты забіў аднаго з маіх людзей. Цяпер я заб’ю ЦЯБЕ!"
+svm_6_youkilledpsifolk:
+  belarusian: "У Брацтве на аднаго верніка менш, і ён на тваім сумленьні!"
+svm_6_youllbesorryforthis:
+  belarusian: "Ты пра гэта пашкадуеш!"
+svm_6_youstillnothaveenough:
+  belarusian: "Здаецца, ты хочаш яшчэ ў пысу!"
+svm_6_youstolefromebr:
+  belarusian: "Ты абакраў рудных баронаў! Якога чорта?"
+svm_6_youstolefromgur:
+  belarusian: "Ты абакраў гуру? Шкада, што яны цябе выкрылі."
+svm_6_youstolefromme:
+  belarusian: "Сволач, ты мяне абакраў! Нават не спрабуй яшчэ раз!"
+svm_6_youstolefromus:
+  belarusian: "Мы хочам вярнуць нашы рэчы! Давай іх сюды!"
+svm_6_youviolatedforbiddenterritory:
+  belarusian: "Гэй! Адкуль ты ўзяўся?"
+svm_6_youwannafoolme:
+  belarusian: "Ага, думаеш, я дурань?"
+svm_7_aargh_1:
+  belarusian: "Аргх"
+svm_7_aargh_2:
+  belarusian: "Аргх"
+svm_7_aargh_3:
+  belarusian: "Аргх"
+svm_7_alarm:
+  belarusian: "Варта, сюды!"
+svm_7_algreetings:
+  belarusian: "За Гомэза!"
+svm_7_awake:
+  belarusian: "Зноў пара ўставаць!"
+svm_7_berzerk:
+  belarusian: "У-У-А-А-А-Р-Р-Г-Г-Г-Х-Х!!!"
+svm_7_cheerfight:
+  belarusian: "Хачу бачыць кроў!"
+svm_7_cheerfriend:
+  belarusian: "Перакульвай яго!!"
+svm_7_dead:
+  belarusian: "А-аргл"
+svm_7_diemonster:
+  belarusian: "Пасяку цябе, пачвара!"
+svm_7_diemortalenemy:
+  belarusian: "Я цябе на кавалкі разьбяру! Цяпер твая чарга! Ніякай літасьці!"
+svm_7_dirtythief:
+  belarusian: "Брудны злодзей! Хачу бачыць, як ты пакутуеш!"
+svm_7_friendlygreetings:
+  belarusian: "Вітаю."
+svm_7_getoutofhere:
+  belarusian: "Шчэзьні! Прэч адсюль!"
+svm_7_getthingsright:
+  belarusian: "Гэта будзе нялёгка выправіць!"
+svm_7_giveittome:
+  belarusian: "Дай сюды!"
+svm_7_handsoff:
+  belarusian: "Рукі прэч!"
+svm_7_hedefeatedhim:
+  belarusian: "Зь яго хопіць!"
+svm_7_hedeservedit:
+  belarusian: "Сам вінаваты!"
+svm_7_hekilledhim:
+  belarusian: "Забіць кагосьці пры сьведках — гэта самагубства."
+svm_7_help:
+  belarusian: "Халера!"
+svm_7_heyheyhey:
+  belarusian: "Мацней!"
+svm_7_intruderalert:
+  belarusian: "ТРЫВОГА!!"
+svm_7_isaidstopmagic:
+  belarusian: "Прыбяры магію, прыбяры!!"
+svm_7_isaidweapondown:
+  belarusian: "Я не жартую! Прыбяры гэта!"
+svm_7_isaidwhatdoyouwant:
+  belarusian: "Чым табе дапамагчы?!"
+svm_7_itakeyourweapon:
+  belarusian: "Гэтую зброю я пакіну сабе!"
+svm_7_itookyourore:
+  belarusian: "Я б лепей цябе забіў, але і руда нядрэнная!"
+svm_7_itwasagoodfight:
+  belarusian: "Добрая бойка!"
+svm_7_iwillteachyourespectforforeignproperty:
+  belarusian: "Пальцы б табе адсячы!"
+svm_7_letsforgetourlittlefight:
+  belarusian: "Ты забудзеш пра тую сварку, добра?"
+svm_7_lookaway:
+  belarusian: "Я НІЧОГА ня бачыў!"
+svm_7_lookingfortroubleagain:
+  belarusian: "Зноў на мяне нарываесься?"
+svm_7_magegreetings:
+  belarusian: "За гонар магіі!"
+svm_7_makeway:
+  belarusian: "Прапусьці."
+svm_7_nevertrythatagain:
+  belarusian: "Ніколі больш так не рабі!"
+svm_7_nolearnnopoints:
+  belarusian: "Я нічога не магу цябе навучыць. Табе не хапае досьведу."
+svm_7_nolearnovermax:
+  belarusian: "Ты дасягнуў мяжы сваіх магчымасьцяў. Лепш навучыся чаму-небудзь іншаму."
+svm_7_nolearnyoualreadyknow:
+  belarusian: "Каб стаць майстрам, спачатку трэба стаць дасьведчаным!"
+svm_7_nolearnyourebetter:
+  belarusian: "Цяпер у цябе ўжо лепей выходзіць!"
+svm_7_notnow:
+  belarusian: "Не цяпер!"
+svm_7_nowwait:
+  belarusian: "Нарэшце ты даў мне падставу!"
+svm_7_nowwaitintruder:
+  belarusian: "Я цябе на палоскі пасяку!"
+svm_7_okaykeepit:
+  belarusian: "Добра, добра! Пакінь сабе!"
+svm_7_om:
+  belarusian: "Омм"
+svm_7_ooh:
+  belarusian: "Дай здачы, ідыёт!"
+svm_7_outofmyway:
+  belarusian: "Прэч з дарогі!"
+svm_7_runcoward:
+  belarusian: "Бяжы да мамкі!!"
+svm_7_sectgreetings:
+  belarusian: "Прачніся!"
+svm_7_shitnoore:
+  belarusian: "Няма руды? Ах ты, нікчэмны бадзяга!"
+svm_7_shitwhatamonster:
+  belarusian: "У мяне няма патрэбнай зброі. Яшчэ сустрэнемся…"
+svm_7_smalltalk01:
+  belarusian: "…калі ты так лічыш…"
+svm_7_smalltalk03:
+  belarusian: "…гэта было ня вельмі разумна…"
+svm_7_smalltalk04:
+  belarusian: "…лепш мне ў гэта ня лезьці…"
+svm_7_smalltalk05:
+  belarusian: "…гэта, увогуле, ня мой клопат…"
+svm_7_smalltalk06:
+  belarusian: "…ясна было, што наперадзе ліха…"
+svm_7_smalltalk07:
+  belarusian: "…але нікому пра гэта ні слова, людзям ня трэба ведаць."
+svm_7_smalltalk08:
+  belarusian: "…такога больш не паўторыцца…"
+svm_7_smalltalk09:
+  belarusian: "…нешта ў гэтай гісторыі ўсё ж ёсьць…"
+svm_7_smalltalk10:
+  belarusian: "…трэба думаць, што кажаш людзям…"
+svm_7_smalltalk11:
+  belarusian: "…абы мяне гэта ня тычылася…"
+svm_7_smalltalk12:
+  belarusian: "…ня вер усяму, што чуеш…"
+svm_7_smalltalk13:
+  belarusian: "…але на ягоным месцы быць не хацелася б…"
+svm_7_smalltalk14:
+  belarusian: "…кожны раз адно і тое ж…"
+svm_7_smalltalk16:
+  belarusian: "…калісьці ўсё пайшло б зусім інакш…"
+svm_7_smalltalk17:
+  belarusian: "…людзі заўсёды балбочуць…"
+svm_7_smalltalk18:
+  belarusian: "…больш я ўсю гэтую балбатню слухаць ня буду…"
+svm_7_smalltalk19:
+  belarusian: "…спадзявайся на кагосьці — і трапіш у бяду, так ужо ёсьць…"
+svm_7_smalltalk20:
+  belarusian: "…сумняваюся, што гэта калі-небудзь зьменіцца…"
+svm_7_smalltalk22:
+  belarusian: "…ну, пачакай. Лепш ні ў што ня кідацца з разгону…"
+svm_7_smalltalk23:
+  belarusian: "…я думаў, гэта даўно высьветлілі…"
+svm_7_smalltalk24:
+  belarusian: "…давай лепш пагаворым пра нешта іншае…"
+svm_7_stolefrommage:
+  belarusian: "Ты абакраў магаў! Паскудная ідэя!"
+svm_7_stopmagic:
+  belarusian: "Прыбяры! Прыбяры!!"
+svm_7_strange:
+  belarusian: "Куды ён падзеўся? Ня можа быць! Гэта немагчыма!!"
+svm_7_suckerdefeatedebr:
+  belarusian: "Ты зваліў руднага барона! Ён на цябе страшна злуецца!"
+svm_7_suckerdefeatedgur:
+  belarusian: "Ты зваліў гуру. Бяду ты, здаецца, прыцягваеш, як магніт!"
+svm_7_suckerdefeatedmage:
+  belarusian: "Перамагчы мага — паганая ідэя!"
+svm_7_suckerdefeatednov_guard:
+  belarusian: "Дык гэта ты б’еш паслушнікаў!"
+svm_7_suckerdefeatedvlk_guard:
+  belarusian: "Дай маім хлопцам спакой!"
+svm_7_suckergotsome:
+  belarusian: "Так табе і трэба, што цябе адлупцавалі!"
+svm_7_thatsmyweapon:
+  belarusian: "Аддай маю зброю!"
+svm_7_thereheis:
+  belarusian: "Ты сьляпы? Вунь там!"
+svm_7_theresafight:
+  belarusian: "Бойка!"
+svm_7_theykilledmyfriend:
+  belarusian: "Адзін з нас загінуў! За гэта трэба адпомсьціць!"
+svm_7_watchyouraim:
+  belarusian: "Ты цэлісься ў мяне? Глядзі мне!"
+svm_7_watchyouraimangry:
+  belarusian: "Думаеш, можаш мяне запалохаць? І не спадзявайся!"
+svm_7_weapondown:
+  belarusian: "Прыбяры зброю, прыбяры!"
+svm_7_whatareyoudoing:
+  belarusian: "Я гэта запомню! Сьцеражыся!"
+svm_7_whatdidyouinthere:
+  belarusian: "Нечага табе там рабіць!"
+svm_7_whatsthissupposedtobe:
+  belarusian: "Гэй, ты! Чаго ты тут крадзесься?"
+svm_7_whyyouareinhere:
+  belarusian: "Згінь, а то паклічу стражнікаў!"
+svm_7_wisemove:
+  belarusian: "Пашанцавала табе! А я б з задавальненьнем адпаліраваў табе пысу!"
+svm_7_yeahwelldone:
+  belarusian: "Та-а-ак!!!"
+svm_7_yesyes:
+  belarusian: "Добра, добра!"
+svm_7_youaskedforit:
+  belarusian: "Кроў! Твая кроў!!"
+svm_7_youattackedmycharge:
+  belarusian: "Тут нікога ніхто ня б’е, апроч мяне!"
+svm_7_youcankeepthecrap:
+  belarusian: "Добра! Пакінь сабе! Знайду іншае выйсьце!"
+svm_7_youdeaforwhat:
+  belarusian: "Нарываесься? Валі адсюль!"
+svm_7_youdefeatedmewell:
+  belarusian: "Ты мне добра наваляў, чалавеча. Сумленны быў бой. Але цяпер усё скончана!"
+svm_7_youdefeatedmycomrade:
+  belarusian: "Ты вырубіў не таго! Мы тут трымаемся разам!"
+svm_7_youdefeatednov_guard:
+  belarusian: "Цярпець, як ты тут бузіш, ніхто ня будзе!"
+svm_7_youdefeatedvlk_guard:
+  belarusian: "Паб’еш каго-небудзь пад маёй абаронай — пашкадуеш!"
+svm_7_youdisturbedmyslumber:
+  belarusian: "Навошта ты мяне разбудзіў?"
+svm_7_youkilledebr:
+  belarusian: "Ты забіў руднага барона! Чалавеча, ты зусім з глузду зьехаў!"
+svm_7_youkilledgur:
+  belarusian: "Ты забіў гуру! Божа, ня веру!"
+svm_7_youkilledmage:
+  belarusian: "Ты забіў мага! Як ты наогул зьбіраесься гэта апраўдаць?"
+svm_7_youkilledmyfriend:
+  belarusian: "Адзін з нашых загінуў, і ты маеш да гэтага дачыненьне! Найменшая памылка — і табе канец!"
+svm_7_youkilledncfolk:
+  belarusian: "Новы лягер панёс трагічную страту, і, здаецца, ты да гэтага датычны!"
+svm_7_youkilledocfolk:
+  belarusian: "Адзін са Старога лягера мёртвы, і ў сувязі зь ягонай сьмерцю называлі тваё імя…"
+svm_7_youkilledoneofus:
+  belarusian: "Ты забіў аднаго з нас!"
+svm_7_youkilledpsifolk:
+  belarusian: "У Брацтве на аднаго верніка менш, і ён на тваім сумленьні!"
+svm_7_youllbesorryforthis:
+  belarusian: "Доўга шкадаваць табе не давядзецца!"
+svm_7_youstillnothaveenough:
+  belarusian: "Ты ж не захочаш паспрабаваць яшчэ раз, праўда?"
+svm_7_youstolefromebr:
+  belarusian: "Ты абакраў рудных баронаў! Якога чорта?"
+svm_7_youstolefromgur:
+  belarusian: "Ты абакраў гуру? Шкада, што яны цябе выкрылі."
+svm_7_youstolefromme:
+  belarusian: "Мудак, ты мяне абакраў! Нават не спрабуй яшчэ раз!"
+svm_7_youstolefromus:
+  belarusian: "Мы хочам вярнуць свае рэчы! Аддавай!"
+svm_7_youwannafoolme:
+  belarusian: "Табе, бачу, падабаецца мяне ашукваць, га?"
+svm_8_aargh_1:
+  belarusian: "Аргх"
+svm_8_aargh_2:
+  belarusian: "Аргх"
+svm_8_aargh_3:
+  belarusian: "Аргх"
+svm_8_alarm:
+  belarusian: "Варта! Сюды!"
+svm_8_algreetings:
+  belarusian: "За Гомэза!"
+svm_8_awake:
+  belarusian: "(пазяхае)"
+svm_8_berzerk:
+  belarusian: "У-У-А-А-А-Р-Р-Г-Г-Г-Х-Х!!!"
+svm_8_cheerfight:
+  belarusian: "Так! Давай, давай!"
+svm_8_cheerfriend:
+  belarusian: "Добра! Не адпускай!"
+svm_8_dead:
+  belarusian: "А-аргл"
+svm_8_diemonster:
+  belarusian: "Клятыя пачвары!"
+svm_8_diemortalenemy:
+  belarusian: "Цяпер ты памрэш. Нічога асабістага!"
+svm_8_dirtythief:
+  belarusian: "Ня трэба было гэта красьці!"
+svm_8_friendlygreetings:
+  belarusian: "Прывітаньне."
+svm_8_getoutofhere:
+  belarusian: "Прэч адсюль!"
+svm_8_getthingsright:
+  belarusian: "Гэта будзе нялёгка выправіць!"
+svm_8_giveittome:
+  belarusian: "Давай сюды! Зараз жа!"
+svm_8_handsoff:
+  belarusian: "Рукі прэч!"
+svm_8_hedefeatedhim:
+  belarusian: "Нудная бойка!"
+svm_8_hedeservedit:
+  belarusian: "Так яму і трэба!"
+svm_8_hekilledhim:
+  belarusian: "Гэта было лішняе. Давядзецца за гэта адказваць."
+svm_8_help:
+  belarusian: "Хутчэй, адсюль!"
+svm_8_heyheyhey:
+  belarusian: "Мацней!"
+svm_8_intruderalert:
+  belarusian: "ТРЫВОГА!!! ЧУЖЫНЕЦ!!!"
+svm_8_isaidstopmagic:
+  belarusian: "Перастань, кажу! Неадкладна!"
+svm_8_isaidweapondown:
+  belarusian: "Прыбяры гэтую штуку, а то табе канец!"
+svm_8_isaidwhatdoyouwant:
+  belarusian: "Чым табе дапамагчы?"
+svm_8_itakeyourweapon:
+  belarusian: "Мне падабаецца гэтая зброя!"
+svm_8_itookyourore:
+  belarusian: "Здаецца, ты яшчэ не заплаціў мне рудны падатак!"
+svm_8_itwasagoodfight:
+  belarusian: "Добрая была бойка!"
+svm_8_iwillteachyourespectforforeignproperty:
+  belarusian: "Здаецца, давядзецца даць табе па пальцах!"
+svm_8_letsforgetourlittlefight:
+  belarusian: "Добра, забудзем нашу невялікую сварку."
+svm_8_lookaway:
+  belarusian: "Кхм… Які цудоўны краявід!"
+svm_8_lookingfortroubleagain:
+  belarusian: "Зноў на мяне нарываесься?"
+svm_8_magegreetings:
+  belarusian: "За гонар магіі!"
+svm_8_makeway:
+  belarusian: "Можна мне тут прайсьці?"
+svm_8_nevertrythatagain:
+  belarusian: "Паспрабуеш яшчэ раз — ты труп!"
+svm_8_nolearnnopoints:
+  belarusian: "Я нічога не магу цябе навучыць. Табе не хапае досьведу."
+svm_8_nolearnovermax:
+  belarusian: "Ты дасягнуў мяжы сваіх магчымасьцяў. Лепш навучыся чаму-небудзь іншаму."
+svm_8_nolearnyoualreadyknow:
+  belarusian: "Каб стаць майстрам, спачатку трэба стаць дасьведчаным!"
+svm_8_nolearnyourebetter:
+  belarusian: "Цяпер у цябе ўжо лепей выходзіць!"
+svm_8_notnow:
+  belarusian: "Не цяпер."
+svm_8_nowwait:
+  belarusian: "Ты, чарвяк, нападаеш на МЯНЕ! Ну, пачакай…"
+svm_8_nowwaitintruder:
+  belarusian: "Ты сьмееш швэндацца ТУТ? Ну, пачакай!"
+svm_8_okaykeepit:
+  belarusian: "Добра! Яно тваё."
+svm_8_om:
+  belarusian: "Омм"
+svm_8_ooh:
+  belarusian: "Не цярпі! Дай яму ў пысу!"
+svm_8_outofmyway:
+  belarusian: "Адыдзі ўбок!"
+svm_8_runcoward:
+  belarusian: "І каб тут болей і носу не паказваў!"
+svm_8_sectgreetings:
+  belarusian: "Прачніся!"
+svm_8_shitnoore:
+  belarusian: "Ну вядома, у такога няўдачніка, як ты, руды няма!"
+svm_8_shitwhatamonster:
+  belarusian: "Я б лепш паглядзеў на гэтую пачвару здалёк!"
+svm_8_smalltalk01:
+  belarusian: "…калі ты так лічыш…"
+svm_8_smalltalk03:
+  belarusian: "…гэта было ня вельмі разумна…"
+svm_8_smalltalk04:
+  belarusian: "…лепш мне ў гэта ня лезьці…"
+svm_8_smalltalk06:
+  belarusian: "…было ж ясна, што будуць непрыемнасьці…"
+svm_8_smalltalk07:
+  belarusian: "…нікому пра гэта ні слова, людзям ня трэба ведаць."
+svm_8_smalltalk08:
+  belarusian: "…такога больш не паўторыцца…"
+svm_8_smalltalk09:
+  belarusian: "…нешта ў гэтай гісторыі ўсё ж ёсьць…"
+svm_8_smalltalk10:
+  belarusian: "…трэба думаць, што кажаш людзям…"
+svm_8_smalltalk11:
+  belarusian: "…абы мяне гэта ня тычылася…"
+svm_8_smalltalk12:
+  belarusian: "…ня вер усяму, што чуеш…"
+svm_8_smalltalk13:
+  belarusian: "…але на ягоным месцы быць не хацелася б…"
+svm_8_smalltalk14:
+  belarusian: "…кожны раз адно і тое ж…"
+svm_8_smalltalk16:
+  belarusian: "…калісьці ўсё пайшло б зусім інакш…"
+svm_8_smalltalk17:
+  belarusian: "…людзі заўсёды балбочуць…"
+svm_8_smalltalk18:
+  belarusian: "…больш ня буду слухаць усю гэтую балбатню…"
+svm_8_smalltalk19:
+  belarusian: "…спадзявайся на кагосьці — і трапіш у бяду, так ужо ёсьць…"
+svm_8_smalltalk20:
+  belarusian: "…сумняваюся, што гэта калі-небудзь зьменіцца…"
+svm_8_smalltalk21:
+  belarusian: "…ты, мусіць, маеш рацыю…"
+svm_8_smalltalk22:
+  belarusian: "…пачакай. Лепш нікуды не сьпяшацца…"
+svm_8_smalltalk23:
+  belarusian: "…А, я думаў, гэта ўжо даўно высьветлілі…"
+svm_8_smalltalk24:
+  belarusian: "…давай лепш пагаворым пра нешта іншае…"
+svm_8_stolefrommage:
+  belarusian: "Ты, гляджу, пазычыў у магаў пару рэчаў, га?"
+svm_8_stopmagic:
+  belarusian: "Каля мяне — ніякага чарадзейства!"
+svm_8_strange:
+  belarusian: "Выходзь! Я ведаю, што ты мяне чуеш!"
+svm_8_suckerdefeatedebr:
+  belarusian: "Ты зваліў руднага барона. Ён уражаны!"
+svm_8_suckerdefeatedgur:
+  belarusian: "Ты перамог аднаго з гуру. Я ўражаны. Але нават ня думай паўтараць."
+svm_8_suckerdefeatedmage:
+  belarusian: "Перамагчы мага… ну ты і сьмяльчак!"
+svm_8_suckerdefeatednov_guard:
+  belarusian: "Ты ж ведаеш, што паслушнікі пад маёй абаронай. І ўсё роўна іх чапаеш?"
+svm_8_suckerdefeatedvlk_guard:
+  belarusian: "Хто чапае капачоў, той лезе ў мой заробак!"
+svm_8_suckergotsome:
+  belarusian: "Га? Пысу табе адпаліравалі? Так табе і трэба!"
+svm_8_thatsmyweapon:
+  belarusian: "Гэта ў цябе мая зброя…?"
+svm_8_thereheis:
+  belarusian: "Ён там."
+svm_8_theresafight:
+  belarusian: "Пагляджу, хто там б’ецца!"
+svm_8_theykilledmyfriend:
+  belarusian: "Яны забілі аднаго з нашых. Калі я дабяруся да той сьвіньні…"
+svm_8_watchyouraim:
+  belarusian: "Апусьці зброю, ідыёт!"
+svm_8_watchyouraimangry:
+  belarusian: "Ты, чарвяк, сьмееш у мяне цэліцца?"
+svm_8_weapondown:
+  belarusian: "Апусьці зброю!"
+svm_8_wewillmeetagain:
+  belarusian: "Мы яшчэ сустрэнемся!"
+svm_8_whatareyoudoing:
+  belarusian: "Асьцярожна!"
+svm_8_whatdidyouinthere:
+  belarusian: "Што ты там рабіў?"
+svm_8_whatsthat:
+  belarusian: "Га? Што гэта было?"
+svm_8_whatsthissupposedtobe:
+  belarusian: "Гэй, ты! Чаго ты тут крадзесься?"
+svm_8_whyyouareinhere:
+  belarusian: "Згінь, а то паклічу стражнікаў!"
+svm_8_wisemove:
+  belarusian: "Пашанцавала табе."
+svm_8_yeahwelldone:
+  belarusian: "Так, дай яму. Ён яшчэ варушыцца!"
+svm_8_yesyes:
+  belarusian: "Спакойна. Усё ў парадку!"
+svm_8_youaskedforit:
+  belarusian: "Хто ня слухае — той адчуе!"
+svm_8_youattackedmycharge:
+  belarusian: "Хто чапае маіх хлопцаў, той потым горка шкадуе!"
+svm_8_youcankeepthecrap:
+  belarusian: "Пакінь сабе, мне яно ўсё роўна не патрэбнае."
+svm_8_youdeaforwhat:
+  belarusian: "Табе што, у мазгі гэта ўбіць? Валі адсюль!"
+svm_8_youdefeatedmewell:
+  belarusian: "Ты мяне добра адлупцаваў, чалавеча. Сумленны быў бой. Але цяпер усё скончана!"
+svm_8_youdefeatedmycomrade:
+  belarusian: "Ня варта табе сварыцца з маімі сябрамі."
+svm_8_youdefeatednov_guard:
+  belarusian: "Кранеш паслушніка яшчэ раз — пашкадуеш!"
+svm_8_youdefeatedvlk_guard:
+  belarusian: "Нападзеш на майго падапечнага — можаш галавой заплаціць."
+svm_8_youdisturbedmyslumber:
+  belarusian: "Што такое?"
+svm_8_youkilledebr:
+  belarusian: "Ты забіў руднага барона! Чалавеча, ты што, зусім звар’яцеў?!"
+svm_8_youkilledgur:
+  belarusian: "Ты забіў гуру! Божа, ня веру!"
+svm_8_youkilledmage:
+  belarusian: "Ты забіў мага! І як ты зьбіраесься гэта апраўдаць?"
+svm_8_youkilledmyfriend:
+  belarusian: "На тваім сумленьні адзін з нашых. Яшчэ адна маленькая памылка — і будзе твая чарга!"
+svm_8_youkilledncfolk:
+  belarusian: "Новы лягер панёс трагічную страту, і, здаецца, ты да гэтага датычны!"
+svm_8_youkilledocfolk:
+  belarusian: "Адзін са Старога лягера мёртвы, і ў сувязі зь ягонай сьмерцю называлі тваё імя…"
+svm_8_youkilledoneofus:
+  belarusian: "Забойства аднаго з нас было тваёй апошняй памылкай!"
+svm_8_youkilledpsifolk:
+  belarusian: "У Брацтве на аднаго верніка менш, і ён на тваім сумленьні!"
+svm_8_youllbesorryforthis:
+  belarusian: "Ты горка пра гэта пашкадуеш!"
+svm_8_youstillnothaveenough:
+  belarusian: "Я ж ужо аднойчы ўтаптаў цябе ў пыл? Ну, зноў пачынаецца…"
+svm_8_youstolefromebr:
+  belarusian: "Чалавеча! Ты абакраў рудных баронаў! Ох, яны ж будуць лютаваць!"
+svm_8_youstolefromgur:
+  belarusian: "Ты, гляджу, пазычыў у гуру пару рэчаў, так?"
+svm_8_youstolefromme:
+  belarusian: "Ты яшчэ насьмельваесься тут зьяўляцца, брудны злодзей?"
+svm_8_youstolefromus:
+  belarusian: "У цябе нашы рэчы. Лепш вярні."
+svm_8_youviolatedforbiddenterritory:
+  belarusian: "Гэй, а ТЫ як сюды трапіў?"
+svm_8_youwannafoolme:
+  belarusian: "Ты што, самы разумны, га?"
+svm_9_aargh_1:
+  belarusian: "Уаргх, аргх, уоргх"
+svm_9_aargh_2:
+  belarusian: "Аргх, уоргх"
+svm_9_aargh_3:
+  belarusian: "Уоргх, аргх"
+svm_9_alarm:
+  belarusian: "Варта! Сюды!"
+svm_9_algreetings:
+  belarusian: "За Гомэза!"
+svm_9_awake:
+  belarusian: "(пазяхае)"
+svm_9_berzerk:
+  belarusian: "А-А-А-Р-Р-Г-Г-Х-Х!!!"
+svm_9_cheerfight:
+  belarusian: "Так! Давай, давай!"
+svm_9_cheerfriend:
+  belarusian: "Добра!"
+svm_9_dead:
+  belarusian: "Аргх, аргх"
+svm_9_diemonster:
+  belarusian: "Гэтыя пачвары і праўда тупыя, як бот!"
+svm_9_diemortalenemy:
+  belarusian: "Цяпер табе канец!"
+svm_9_dirtythief:
+  belarusian: "Злодзей! Я цябе прыкончу!"
+svm_9_friendlygreetings:
+  belarusian: "Прывітаньне."
+svm_9_getoutofhere:
+  belarusian: "Прэч адсюль!"
+svm_9_getthingsright:
+  belarusian: "Гэта будзе нялёгка выправіць!"
+svm_9_giveittome:
+  belarusian: "Давай сюды! Зараз жа!"
+svm_9_handsoff:
+  belarusian: "Рукі прэч, сябра!"
+svm_9_hedefeatedhim:
+  belarusian: "Бой вырашаны."
+svm_9_hedeservedit:
+  belarusian: "Сам вінаваты!"
+svm_9_hekilledhim:
+  belarusian: "Гэта было лішняе. Давядзецца за гэта адказваць."
+svm_9_help:
+  belarusian: "Хутчэй, адсюль!"
+svm_9_heyheyhey:
+  belarusian: "Так трымаць!"
+svm_9_intruderalert:
+  belarusian: "ТРЫВОГА!!! ЧУЖЫНЕЦ!!!"
+svm_9_isaidstopmagic:
+  belarusian: "Перастань, кажу! Неадкладна!"
+svm_9_isaidweapondown:
+  belarusian: "Табе пысу адпаліраваць, ці ты ўсё ж прыбярэш гэтую штуку?"
+svm_9_isaidwhatdoyouwant:
+  belarusian: "Чым табе дапамагчы?"
+svm_9_itakeyourweapon:
+  belarusian: "Гэтая зброя цяпер мая!"
+svm_9_itookyourore:
+  belarusian: "Руда! Што ж, лепш, чым нічога!"
+svm_9_itwasagoodfight:
+  belarusian: "Добрая была бойка!"
+svm_9_iwillteachyourespectforforeignproperty:
+  belarusian: "Я цябе папярэджваў. Чапаеш маё — чакай бяды!"
+svm_9_letsforgetourlittlefight:
+  belarusian: "Давай забудзем старое…"
+svm_9_lookaway:
+  belarusian: "О, так! Сёньня цудоўнае надвор’е!"
+svm_9_lookingfortroubleagain:
+  belarusian: "Зноў нарываесься? І чаму ты заўсёды чапляесься да мяне?"
+svm_9_magegreetings:
+  belarusian: "За гонар магіі!"
+svm_9_makeway:
+  belarusian: "Прапусьці!"
+svm_9_nevertrythatagain:
+  belarusian: "У наступны раз я цябе заб’ю!"
+svm_9_nolearnnopoints:
+  belarusian: "Я нічога не магу цябе навучыць. Табе не хапае досьведу."
+svm_9_nolearnovermax:
+  belarusian: "Ты дасягнуў мяжы сваіх магчымасьцяў. Лепш навучыся чаму-небудзь іншаму."
+svm_9_nolearnyoualreadyknow:
+  belarusian: "Каб стаць майстрам, спачатку трэба стаць дасьведчаным!"
+svm_9_nolearnyourebetter:
+  belarusian: "Цяпер у цябе ўжо лепей выходзіць!"
+svm_9_notnow:
+  belarusian: "Не цяпер."
+svm_9_nowwait:
+  belarusian: "Цяпер ты мяне пазнаеш!"
+svm_9_nowwaitintruder:
+  belarusian: "Цяпер ты мой, чужынец!"
+svm_9_okaykeepit:
+  belarusian: "Добра! Яно тваё."
+svm_9_om:
+  belarusian: "Омм"
+svm_9_ooh:
+  belarusian: "О, вось гэта трапіў куды трэба!"
+svm_9_outofmyway:
+  belarusian: "Адыдзі ўбок!"
+svm_9_runcoward:
+  belarusian: "І каб тут болей і носу не паказваў!"
+svm_9_sectgreetings:
+  belarusian: "Прачніся!"
+svm_9_shitnoore:
+  belarusian: "У яго нават руды няма!"
+svm_9_shitwhatamonster:
+  belarusian: "Халера, ну і пачвара!"
+svm_9_smalltalk01:
+  belarusian: "…так, калі ты так лічыш…"
+svm_9_smalltalk03:
+  belarusian: "…гэта было ня вельмі разумна…"
+svm_9_smalltalk04:
+  belarusian: "…лепш мне ў гэта ня лезьці…"
+svm_9_smalltalk06:
+  belarusian: "…было ясна, што будзе ліха…"
+svm_9_smalltalk07:
+  belarusian: "…але нікому пра гэта ні слова, людзям ня трэба ведаць."
+svm_9_smalltalk08:
+  belarusian: "…такога больш не паўторыцца…"
+svm_9_smalltalk09:
+  belarusian: "…нешта ў гэтай гісторыі ўсё ж ёсьць…"
+svm_9_smalltalk10:
+  belarusian: "…трэба думаць, што кажаш людзям…"
+svm_9_smalltalk11:
+  belarusian: "…абы мяне гэта ня тычылася…"
+svm_9_smalltalk12:
+  belarusian: "…ня вер усяму, што чуеш…"
+svm_9_smalltalk13:
+  belarusian: "…але на ягоным месцы быць не хацелася б…"
+svm_9_smalltalk14:
+  belarusian: "…кожны раз адно і тое ж…"
+svm_9_smalltalk16:
+  belarusian: "…калісьці ўсё пайшло б зусім інакш…"
+svm_9_smalltalk17:
+  belarusian: "…людзі заўсёды балбочуць…"
+svm_9_smalltalk18:
+  belarusian: "…я больш ня буду слухаць усю гэтую балбатню…"
+svm_9_smalltalk19:
+  belarusian: "…спадзявайся на кагосьці — і трапіш у бяду, так ужо ёсьць…"
+svm_9_smalltalk20:
+  belarusian: "…сумняваюся, што гэта калі-небудзь зьменіцца…"
+svm_9_smalltalk22:
+  belarusian: "…пачакай. Лепш нікуды не сьпяшацца…"
+svm_9_smalltalk23:
+  belarusian: "…я думаў, гэта даўно высьветлілі…"
+svm_9_smalltalk24:
+  belarusian: "…давай лепш пагаворым пра нешта іншае…"
+svm_9_stolefrommage:
+  belarusian: "Ты, гляджу, пазычыў у магаў пару рэчаў, га?"
+svm_9_stopmagic:
+  belarusian: "Ня трэба мне побач ніякай магіі!"
+svm_9_strange:
+  belarusian: "Пакажыся. Я ведаю, што ты мяне чуеш!"
+svm_9_suckerdefeatedebr:
+  belarusian: "Ты зваліў руднага барона. Ён уражаны!"
+svm_9_suckerdefeatedgur:
+  belarusian: "Ты адолеў аднаго з гуру. Я ўражаны. Але нават ня думай спрабаваць зноў."
+svm_9_suckerdefeatedmage:
+  belarusian: "Перамагчы мага… ну ты і сьмяльчак!"
+svm_9_suckerdefeatednov_guard:
+  belarusian: "Гэта ж трэба з глузду зьехаць, каб паваліць паслушніка."
+svm_9_suckerdefeatedvlk_guard:
+  belarusian: "І што ты сабе думаў, калі біў капача?"
+svm_9_suckergotsome:
+  belarusian: "Га? Пысу табе адпаліравалі? Так табе і трэба!"
+svm_9_thatsmyweapon:
+  belarusian: "Лічу да трох, а потым мая зброя зноў у мяне."
+svm_9_theresafight:
+  belarusian: "Паглядзім, на што яны здатныя…"
+svm_9_theykilledmyfriend:
+  belarusian: "Яны забілі аднаго з нашых. Калі я дабяруся да той сьвіньні…"
+svm_9_watchyouraim:
+  belarusian: "Глядзі, куды цэлісься!"
+svm_9_watchyouraimangry:
+  belarusian: "Прыбяры гэтую штуку!"
+svm_9_weapondown:
+  belarusian: "Ты што, зьбіраесься на мяне напасьці?"
+svm_9_wewillmeetagain:
+  belarusian: "Сьвет цесны — яшчэ сустрэнемся."
+svm_9_whatareyoudoing:
+  belarusian: "Гэй! Глядзі мне!"
+svm_9_whatdidyouinthere:
+  belarusian: "Што ты там рабіў?"
+svm_9_whatsthissupposedtobe:
+  belarusian: "Гэй, ты! Чаго ты тут крадзесься?"
+svm_9_whyyouareinhere:
+  belarusian: "Выйдзі, а то паклічу варту!"
+svm_9_wisemove:
+  belarusian: "Разумнік знайшоўся!"
+svm_9_yeahwelldone:
+  belarusian: "Цудоўна валодаеш сабой, хлопча!"
+svm_9_yesyes:
+  belarusian: "Спакойна. Усё ў парадку!"
+svm_9_youaskedforit:
+  belarusian: "Хто ня слухае — той адчуе!"
+svm_9_youattackedmycharge:
+  belarusian: "Маіх хлопцаў ніхто не чапае!"
+svm_9_youcankeepthecrap:
+  belarusian: "Пакінь сабе, мне яно ўсё роўна не патрэбнае."
+svm_9_youdeaforwhat:
+  belarusian: "Ну, прэч з дарогі!"
+svm_9_youdefeatedmewell:
+  belarusian: "Добры бой. Твае трэніроўкі не прапалі дарма."
+svm_9_youdefeatedmycomrade:
+  belarusian: "Ты зваліў майго сябрука, за што?"
+svm_9_youdefeatednov_guard:
+  belarusian: "Кранеш паслушніка яшчэ раз — пашкадуеш!"
+svm_9_youdefeatedvlk_guard:
+  belarusian: "Ты занадта сьмелы: чапаць майго падапечнага можа быць для цябе вельмі небясьпечна."
+svm_9_youdisturbedmyslumber:
+  belarusian: "Што такое?"
+svm_9_youkilledebr:
+  belarusian: "Ты забіў руднага барона! Чалавеча, ты што, зусім звар’яцеў?!"
+svm_9_youkilledgur:
+  belarusian: "Ты забіў гуру! Божа, ня веру!"
+svm_9_youkilledmage:
+  belarusian: "Ты забіў мага! Як ты наогул зьбіраесься гэта апраўдаць?"
+svm_9_youkilledmyfriend:
+  belarusian: "На тваім сумленьні адзін з нашых. Яшчэ адна маленькая памылка — і будзе твая чарга!"
+svm_9_youkilledncfolk:
+  belarusian: "Новы лягер панёс трагічную страту, і, здаецца, ты да гэтага датычны!"
+svm_9_youkilledocfolk:
+  belarusian: "Адзін са Старога лягера мёртвы, і ў сувязі зь ягонай сьмерцю называлі тваё імя…"
+svm_9_youkilledoneofus:
+  belarusian: "Ты забіў аднаго з маіх людзей. Цяпер я заб’ю ЦЯБЕ!"
+svm_9_youkilledpsifolk:
+  belarusian: "У Брацтве на аднаго верніка менш, і ён на тваім сумленьні!"
+svm_9_youllbesorryforthis:
+  belarusian: "Ты ўжо мёртвы, проста яшчэ пра гэта ня ведаеш."
+svm_9_youstillnothaveenough:
+  belarusian: "А ты чортава ўпарты!"
+svm_9_youstolefromebr:
+  belarusian: "Чалавеча! Ты абакраў рудных баронаў! Яны ж лютаваць будуць!"
+svm_9_youstolefromgur:
+  belarusian: "Ты, гляджу, пазычыў у гуру пару рэчаў, так?"
+svm_9_youstolefromme:
+  belarusian: "І ты насьмеліўся тут зьявіцца, брудны злодзей?"
+svm_9_youstolefromus:
+  belarusian: "Красьці ў сваіх — горш няма нічога! Ты пашкадуеш пра гэта!"
+svm_9_youwannafoolme:
+  belarusian: "Ты што, чалавеча, хочаш зрабіць зь мяне дурня?"

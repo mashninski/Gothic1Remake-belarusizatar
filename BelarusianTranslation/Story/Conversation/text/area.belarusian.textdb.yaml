@@ -1,0 +1,33 @@
+# Беларускі пераклад (тарашкевіца) · area · v1.0 · аўтар перакладу: mashninski
+area_abandonedmine_notification:
+  belarusian: "Закінутая шахта"
+area_banditscamp_plateau_notification:
+  belarusian: "Разбойніцкі лягер"
+area_castleruins_keep_notification:
+  belarusian: "Старая цытадэль"
+area_exchangezone_elevator_notification:
+  belarusian: "Зона абмену"
+area_freemine_interior_notification:
+  belarusian: "Вольная шахта"
+area_monasteryruins_cloister_notification:
+  belarusian: "Руіны кляштара"
+area_mountainfortress_keep_notification:
+  belarusian: "Горная крэпасьць"
+area_oldmine_interior_notification:
+  belarusian: "Старая шахта"
+area_orcenclave_notification:
+  belarusian: "Аркскі анкляў"
+area_orcterritory_notification:
+  belarusian: "Аркскія землі"
+area_sleepertemple_notification:
+  belarusian: "Храм Сьпячага"
+area_stonehenge_mainarea_notification:
+  belarusian: "Стоўнхэндж"
+area_trollcanyon_notification:
+  belarusian: "Кан’ён тролей"
+area_xardassunkentower_notification:
+  belarusian: "Затопленая вежа Ксардаса"
+area_xardastower_notification:
+  belarusian: "Вежа Ксардаса"
+ui_map_orccamp:
+  belarusian: "Аркскі анкляў"

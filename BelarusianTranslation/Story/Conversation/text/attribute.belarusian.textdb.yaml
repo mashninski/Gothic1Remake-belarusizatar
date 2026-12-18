@@ -1,0 +1,49 @@
+# Беларускі пераклад (тарашкевіца) · attribute · v1.0 · аўтар перакладу: mashninski
+attributeset_armor_resistance_blunt:
+  belarusian: "Дробячы"
+attributeset_armor_resistance_blunt_description:
+  belarusian: "Абараняе ад дробячых удараў булаваў."
+attributeset_armor_resistance_edge:
+  belarusian: "Сечны"
+attributeset_armor_resistance_edge_description:
+  belarusian: "Абараняе ад вострых лёзаў мячоў і сякер."
+attributeset_armor_resistance_energy:
+  belarusian: "Энэргія"
+attributeset_armor_resistance_energy_description:
+  belarusian: "Зьмяншае пашкоджаньні ад нападаў магічнай энэргіяй, такіх як маланкі."
+attributeset_armor_resistance_falling:
+  belarusian: "Падзеньне"
+attributeset_armor_resistance_falling_description:
+  belarusian: "Зьмяншае пашкоджаньні ад падзеньня."
+attributeset_armor_resistance_ice:
+  belarusian: "Лёд"
+attributeset_armor_resistance_ice_description:
+  belarusian: "Абараняе ад ледзяных нападаў і магіі лёду."
+attributeset_armor_resistance_point:
+  belarusian: "Колючы"
+attributeset_armor_resistance_wind:
+  belarusian: "Вецер"
+attributeset_armor_resistance_wind_description:
+  belarusian: "Абараняе ад нішчыўнай сілы магіі ветру."
+attributeset_health_maxhealth:
+  belarusian: "Макс. здароўе"
+attributeset_hunger_hunger:
+  belarusian: "Голад"
+attributeset_levelprogression_encumbrancelevel:
+  belarusian: "Нагрузка"
+attributeset_levelprogression_experience_description:
+  belarusian: "Пункты досьведу паказваюць, як ты сталееш у баях і заданьнях. Набяры іх дастаткова — і падымеш узровень ды атрымаеш новыя пункты навучаньня."
+attributeset_levelprogression_skillpoints_description:
+  belarusian: "Пункты навучаньня даюцца за кожны ўзровень. Траць іх у настаўнікаў, каб палепшыць свае атрыбуты і ўменьні ў баі, рамястве і магіі."
+attributeset_mana_maxmana:
+  belarusian: "Макс. мана"
+attributeset_thirst_thirst:
+  belarusian: "Смага"
+ge_param_maxheal:
+  belarusian: "Макс. здароўе"
+ge_param_maxmana:
+  belarusian: "Макс. мана"
+ge_param_reducehunger:
+  belarusian: "Голад"
+ge_param_reducethirst:
+  belarusian: "Смага"

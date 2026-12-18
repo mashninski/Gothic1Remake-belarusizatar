@@ -1,0 +1,727 @@
+# Беларускі пераклад (тарашкевіца) · text · v1.0 · аўтар перакладу: mashninski
+area_newcamp_notification:
+  belarusian: "Новы лягер"
+area_oldcamp_notification:
+  belarusian: "Стары лягер"
+area_swampcamp_notification:
+  belarusian: "Балотны лягер"
+dia_gomez_hello_kontakte_15_00:
+  belarusian: "Я тут пакруціўся — ведаю людзей ва ўсіх лягерах."
+dia_kyle_problem_15_00:
+  belarusian: "У чым бяда?"
+dia_sld_753_baloro_exit_info_15_01:
+  belarusian: "Не, дзякуй. Мне нецікава."
+dia_sld_753_baloro_exit_info_15_03:
+  belarusian: "Прабач, у мяне на гэта няма часу."
+document-goettergabe-heading_1:
+  belarusian: "Магія"
+document-itwr_book_circle_03-heading_4:
+  belarusian: "Зачараваньне"
+document-itwr_book_godsgift-heading_1:
+  belarusian: "Магія"
+gur_1208_baalcadar_sellstuff_info_15_01:
+  belarusian: "Я шукаю скруткі і зельлі."
+gvl_g1r_voice19_orcm_reactioncrimewisemoveweapondown_0:
+  belarusian: "Шкада…"
+gvl_g1r_voice21_humanf_reactioncombatdamagecontrolledfriendly_0:
+  belarusian: "Ды што з табой такое?"
+info_diego_brief_11_01:
+  belarusian: "Ды ну?"
+info_orcshaman_tongue_15_01:
+  belarusian: "Адкуль ты ведаеш нашу мову?"
+itar_rune_charm:
+  belarusian: "Зачараваньне"
+itar_scroll_charm:
+  belarusian: "Зачараваньне"
+item_food:
+  belarusian: "Ежа"
+item_food_bowl:
+  belarusian: "Ежа"
+text_andre_20220118_145939:
+  belarusian: "Працягнуць"
+text_attack5:
+  belarusian: "Атака 5"
+text_block:
+  belarusian: "Блёк/парыраваньне"
+text_cancel:
+  belarusian: "Скасаваць"
+text_cancelthrow:
+  belarusian: "Скасаваць кідок"
+text_choice_baalkagan_success_takescrolls_charme:
+  belarusian: "Зачараваньне"
+text_choice_gomez_hello_kontakte:
+  belarusian: "Я тут пакруціўся — ведаю людзей ва ўсіх лягерах."
+text_choice_gorn_hut:
+  belarusian: "Ці можна мне дзе-небудзь тут спыніцца?"
+text_choice_gorn_takeback:
+  belarusian: "Вы зьбіраецеся адбіць яе ўсяго ўчатырох?"
+text_choice_gornaran_exit:
+  belarusian: "Скончыць."
+text_choice_gravo_helpangrynow_diego:
+  belarusian: "У мяне нелады з Дыегам."
+text_choice_gravo_helpangrynow_gomez:
+  belarusian: "У мяне нелады з Гомэзам."
+text_choice_gravo_helpangrynow_thorus:
+  belarusian: "У мяне нелады з Торусам."
+text_choice_grd_200_thorus_teach_dex_1:
+  belarusian: "Хачу стаць мацнейшым"
+text_choice_grd_200_thorus_teach_dex_1_1:
+  belarusian: "Хачу стаць спрытнейшым"
+text_choice_grd_200_thorus_teach_dex_5_1:
+  belarusian: "Хачу стаць спрытнейшым"
+text_choice_grd_200_thorus_teach_str_1_1:
+  belarusian: "Хачу стаць мацнейшым"
+text_choice_grd_213_abblitzen:
+  belarusian: "Дадай у жыцьцё крыху вастрыні! Напрыклад, упусьці каго-небудзь…"
+text_choice_grd_260_drake_crawler_okay:
+  belarusian: "(Даць піва)"
+text_choice_grd_262_aaron_bluff:
+  belarusian: "(Адвабіць Аарона)"
+text_choice_gur_1201_corkalom_recipe:
+  belarusian: "Адзін з гандляроў Старога лягера хацеў бы атрымаць рэцэпт."
+text_choice_gur_1208_baalcadar_sellstuff:
+  belarusian: "Я шукаю скруткі і зельлі."
+text_choice_gur_1208_baalcadar_teach_man_5:
+  belarusian: "Я хачу павялічыць моц сваёй магіі"
+text_choice_kdf_405_torrez_mana_man_1:
+  belarusian: "Крыху павялічыць ману"
+text_choice_kdf_405_torrez_mana_man_5:
+  belarusian: "Моцна павялічыць ману"
+text_choice_kdw_600_saturas_timesup_ja2:
+  belarusian: "(Схлусіць) Я яго не знайшоў."
+text_choice_kdw_600_saturas_timesup_ja3:
+  belarusian: "(Растлумачыць плян Ксардаса)"
+text_choice_kdw_604_cronos_mana_man_1:
+  belarusian: "Моцна павялічыць ману"
+text_choice_kdw_604_cronos_mana_man_1_1:
+  belarusian: "Крыху павялічыць ману"
+text_choice_nov_1371_baalnetbek_exit:
+  belarusian: "Скончыць."
+text_choice_orcshaman_tongue:
+  belarusian: "Адкуль ты ведаеш нашу мову?"
+text_choice_org_819_drax_creatures_fell:
+  belarusian: "Зьдзіраць шкуру"
+text_choice_org_819_drax_creatures_haut:
+  belarusian: "Зьдзіраць шкуру з рэптылій"
+text_choice_org_819_drax_creatures_kralle:
+  belarusian: "Выцягваць кіпцюры"
+text_choice_org_819_drax_creatures_prettymuch:
+  belarusian: "Шмат ты просіш за свае парады."
+text_choice_org_819_drax_creatures_zahn:
+  belarusian: "Выцягваць зубы"
+text_choice_org_859_aidan_creatures_fell:
+  belarusian: "Зьдзіраць шкуру"
+text_choice_org_859_aidan_creatures_haut:
+  belarusian: "Зьдзіраць шкуру з рэптылій"
+text_choice_org_859_aidan_creatures_kralle:
+  belarusian: "Выцягваць кіпцюры"
+text_choice_org_859_aidan_creatures_zahn:
+  belarusian: "Выцягваць зубы"
+text_choice_pc_psionic_guidefirst_maingate:
+  belarusian: "Назад да галоўнай брамы."
+text_choice_sld_753_baloro_exit_info:
+  belarusian: "Не, дзякуй. Мне нецікава."
+text_choice_sld_753_baloro_exit_info_1:
+  belarusian: "Прабач, у мяне на гэта няма часу."
+text_choice_thorus_letterformages:
+  belarusian: "Мне трэба ў замак! У мяне ліст для вышэйшага мага."
+text_choice_thorus_mordragko_analyze:
+  belarusian: "Наконт Мордрага…"
+text_choice_tpl_1402_gornatoth_teach_man_5:
+  belarusian: "Я хачу павялічыць моц сваёй магіі"
+text_choice_vlk_584_snipes_deal_2:
+  belarusian: "Давай сюды ключ. (Купіць ключ)"
+text_choice_vlk_585_aleph_schuppen_15:
+  belarusian: "(Даць 15 самародкаў)"
+text_choice_vlk_585_aleph_schuppen_30:
+  belarusian: "(Даць 30 самародкаў)"
+text_choice_vlk_585_aleph_schuppen_50:
+  belarusian: "(Даць 50 самародкаў)"
+text_close:
+  belarusian: "Зачыніць"
+text_combat:
+  belarusian: "Бой"
+text_compare:
+  belarusian: "Параўнаць"
+text_confirm:
+  belarusian: "Пацьвердзіць"
+text_consume:
+  belarusian: "Ужыць"
+text_continue:
+  belarusian: "Працягнуць"
+text_crouch:
+  belarusian: "Прысесьці"
+text_cyclehint:
+  belarusian: "Наступная падказка"
+text_david_20231006_130347_2083:
+  belarusian: "Ха… Добра, што табе так карціць вучыцца, але спачатку трэба лепш навучыцца валодаць рукамі, тады і я цябе навучу."
+text_david_20231117_162411_41:
+  belarusian: "Значыць так: калі б’еш, тэхніка важыць ня менш за сілу. Я калісьці быў кавалём — гэта нам удзёўбвалі ў галаву першым."
+text_david_20231117_163524:
+  belarusian: "У рух трэба ўкладваць УСЁ цела, ад сьцёгнаў да самага пляча."
+text_david_20231117_163532:
+  belarusian: "Так рабі — і будзеш біць удвая мацней."
+text_days:
+  belarusian: "дз."
+text_ddiaz_20221122_171752_41:
+  belarusian: "Але для Ценю ты яшчэ крыху зялёны."
+text_ddiaz_20221124_120218:
+  belarusian: "У мяне, можа, ёсьць нешта, што вам спатрэбіцца. Са Старога лягера."
+text_ddiaz_20221124_120218_2238:
+  belarusian: "Ды ну?"
+text_ddiaz_20221124_121148:
+  belarusian: "Так. Сьпіс паставак са Старой шахты. Дыега паслаў мяне па яго."
+text_ddiaz_20221124_121327:
+  belarusian: "А цяпер ты стаіш тут і расказваеш мне пра гэта. Ты мне падабаесься. Ён ужо ў цябе?"
+text_ddiaz_20221124_123040:
+  belarusian: "Тады вяртайся, як будзе."
+text_ddiaz_20231017_111900_41:
+  belarusian: "Хе… Я б і рады, але ты яшчэ не гатовы."
+text_ddiaz_20231019_103333:
+  belarusian: "Ха! Ты махаеш клінком, як п’янтос, што б’е мух. Вяртайся, калі навучысься трымаць сталь як сьлед!"
+text_ddiaz_20231019_112908:
+  belarusian: "Лепш прыходзь іншым разам — калі будзе больш практыкі."
+text_ddiaz_20231127_135058:
+  belarusian: "Ты яшчэ не гатовы вучыцца далей. Набярыся досьведу, тады пагаворым."
+text_ddiaz_20231211_105608:
+  belarusian: "Ты яшчэ не гатовы, братка. Ідзі практыкуйся і вяртайся пазьней."
+text_ddiaz_20231212_161019_2386:
+  belarusian: "Добры пачатак, але засталося яшчэ тры."
+text_ddiaz_20231212_161035:
+  belarusian: "Вяртайся, калі іх знойдзеш."
+text_ddiaz_20231219_132411:
+  belarusian: "Бывай."
+text_ddiaz_20240205_114026_2083:
+  belarusian: "А то што? Маленькі навічок мяне адлупцуе?"
+text_ddiaz_20240205_114026_41:
+  belarusian: "Кінь гэта, а?"
+text_ddiaz_20240205_120242_2386:
+  belarusian: "Ну? Дзе тое піва?"
+text_ddiaz_20240205_121345:
+  belarusian: "Ну як? Мацнейшае за звычайныя памыі."
+text_ddiaz_20240205_121345_2801:
+  belarusian: "Хм… Мідлэндскае цёмнае, так? Добрае."
+text_ddiaz_20240205_121419:
+  belarusian: "У мяне ёсьць віно."
+text_ddiaz_20240205_121419_443:
+  belarusian: "Ха! Шыкуем, значыць?"
+text_ddiaz_20240205_121729:
+  belarusian: "Калі падумаць, у мяне нічога няма. Проста перастань дакучаць, добра?"
+text_ddiaz_20240205_121750:
+  belarusian: "Ты… Табе гэта жарт, га? Ну я табе, курва, пакажу!"
+text_ddiaz_20240205_122333_491:
+  belarusian: "Не вінавачу. Я не заўсёды быў такі, разумееш? Пакуль Гакан мяне, курва, не наебаў."
+text_ddiaz_20240205_122502:
+  belarusian: "Ага. Гад ён — прыкідваецца тваім сябрам, а ўсё гэта толькі для выгляду. Я быў ягоным найлепшым сябрам, тады, калі яшчэ не было ні рысавых палёў, ні дамбаў."
+text_ddiaz_20240205_122548:
+  belarusian: "Мы былі роўныя! Разам ставілі той хлеў, наймалі сялян… Курва, я нават сам араў тыя чортавы палі."
+text_ddiaz_20240205_122625:
+  belarusian: "А потым, аднойчы, якраз калі справа пайшла, да мяне ў хаціну прыпёрся адзін з галаварэзаў Ларэса. Цяпер, кажа, будзеш працаваць у шахце. Гэтым палям патрэбны толькі адзін Рысавы Лорд — Гакан."
+text_ddiaz_20240205_122718_2995:
+  belarusian: "Добра, добра! Твая ўзяла… Спадзяюся, цяпер табе палягчэла, гад ты ёбаны."
+text_ddiaz_20240205_133702_3719:
+  belarusian: "У чым бяда?"
+text_ddiaz_20240205_133702_731:
+  belarusian: "Менавіта. Гэты «маленькі навічок» надае табе па дупе так, што паляціш аж у Нордмар."
+text_ddiaz_20240205_142233:
+  belarusian: "Хачу быць карысным. Можа, табе трэба ў чым-небудзь дапамагчы?"
+text_ddiaz_20240205_142233_3902:
+  belarusian: "Ад навічка? Хм… А ведаеш, раз ужо ты пра гэта, дык ЁСЬЦЬ адна справа."
+text_ddiaz_20240205_143032:
+  belarusian: "Сайлас, карчмар з карчмы на возеры, казаў нядаўна, што яму не перашкодзілі б лішнія рукі."
+text_ddiaz_20240205_144555:
+  belarusian: "Я дапамог Сайласу ў карчме."
+text_ddiaz_20240205_144555_41:
+  belarusian: "Добра. Абышлося спакойна?"
+text_ddiaz_20240205_160425:
+  belarusian: "Мяне паслаў Рысавы Лорд. Кажа, табе патрэбная дапамога?"
+text_ddiaz_20240205_160425_41:
+  belarusian: "Ха. У самае яблычка."
+text_ddiaz_20240205_160740:
+  belarusian: "Бачыш вунь таго тыпа? Таго, што, здаецца, ня мыўся месяцамі? Яго завуць Райк, і апошнім часам ён мне ўжо ўсю дупу праеў — крычыць, лезе ў бойкі, і ўсё такое."
+text_ddiaz_20240205_160952:
+  belarusian: "Райк больш цябе ня будзе турбаваць."
+text_ddiaz_20240205_161716:
+  belarusian: "Няма за што. Цяпер перастанеш чапляцца да гасьцей?"
+text_ddiaz_20240205_161716_2785:
+  belarusian: "Слухай, я… я не хацеў быць мудаком, разумееш? Проста… а, курва. Ты, мусіць, думаеш, што я поўны ўшлёпак."
+text_ddiaz_20240206_111400:
+  belarusian: "Райк больш цябе ня будзе турбаваць."
+text_ddiaz_20240206_111400_41:
+  belarusian: "Сапраўды? Я бачыў толькі, як вы ўдвух выйшлі вонкі, нібы парачка галубкоў."
+text_ddiaz_20240206_112600:
+  belarusian: "Што ты яму сказаў?"
+text_ddiaz_20240206_113555:
+  belarusian: "Магу яшчэ нешта для цябе зрабіць?"
+text_ddiaz_20240206_113555_2785:
+  belarusian: "Не, усё добра. Але дзякуй за выпіўку."
+text_ddiaz_20240206_120639_2238:
+  belarusian: "Трэба сказаць, ты, здаецца, не такі бескарысны, як большасьць тутэйшых. Возьмесься яшчэ за адну работу для мяне?"
+text_ddiaz_20240206_121946:
+  belarusian: "Калі вазьмуся — замовіш за мяне слова перад Ларэсам? Я хачу далучыцца да ягонай банды."
+text_ddiaz_20240206_121946_1924:
+  belarusian: "Высока мэціш, га? Добра, замоўлю."
+text_ddiaz_20240206_122338:
+  belarusian: "Добра. Распавядай далей."
+text_ddiaz_20240206_122447:
+  belarusian: "Вось гэта па-нашаму."
+text_ddiaz_20240206_122544:
+  belarusian: "Мой наглядчык, Бран, зьнік колькі дзён таму. Хачу, каб ты яго знайшоў."
+text_ddiaz_20240206_122616_686:
+  belarusian: "Што скажаш пра Брана?"
+text_ddiaz_20240206_133348:
+  belarusian: "Нічога, па шчырасьці."
+text_ddiaz_20240206_144937:
+  belarusian: "Ты бачыў Брана?"
+text_ddiaz_20240206_144937_2238:
+  belarusian: "Га? Не. І калі ты працуеш на Рысавага Лорда, то, калі ласка, проста дай мне спакой."
+text_ddiaz_20240206_145703:
+  belarusian: "Ты бачыў Брана?"
+text_ddiaz_20240206_145703_2785:
+  belarusian: "Так і не паказаўся, га? Не, ні сном ні духам."
+text_dialog_end:
+  belarusian: "Скончыць."
+text_dive:
+  belarusian: "Нырнуць/апусьціцца"
+text_documentminimize:
+  belarusian: "Згарнуць"
+text_draw:
+  belarusian: "Дастаць/схаваць зброю блізкага бою\n[Трымаць] Дастаць/схаваць зброю далёкага бою\n"
+text_drawmelee:
+  belarusian: "Дастаць/схаваць зброю блізкага бою"
+text_drawranged:
+  belarusian: "Дастаць/схаваць зброю далёкага бою"
+text_drop:
+  belarusian: "[Трымаць] Выкінуць"
+text_droptorch:
+  belarusian: "Кінуць паходню"
+text_equipped:
+  belarusian: "Экіпіравана"
+text_exit:
+  belarusian: "Выйсьці"
+text_exploration:
+  belarusian: "Дасьледаваньне"
+text_filterall:
+  belarusian: "Усе"
+text_filterangry:
+  belarusian: "Злыя"
+text_filterarmorers:
+  belarusian: "Збраяры"
+text_filterartefacts:
+  belarusian: "Артэфакты"
+text_filtercombatmagic:
+  belarusian: "Бой"
+text_filtercompleted:
+  belarusian: "Выкананыя"
+text_filtercreatures:
+  belarusian: "Істоты"
+text_filterdead:
+  belarusian: "Мёртвыя"
+text_filterdocuments:
+  belarusian: "Дакумэнты"
+text_filterenemies:
+  belarusian: "Ворагі"
+text_filterfood:
+  belarusian: "Ежа"
+text_filterfriends:
+  belarusian: "Сябры"
+text_filtergeneral:
+  belarusian: "Агульнае"
+text_filterhiddencamp:
+  belarusian: "Схаваны лягер"
+text_filterhostile:
+  belarusian: "Варожыя"
+text_filteritems:
+  belarusian: "Рэчы"
+text_filteritemseconomy:
+  belarusian: "Рэчы"
+text_filterlocations:
+  belarusian: "Мясьціны"
+text_filtermagic:
+  belarusian: "Магія"
+text_filtermaterials:
+  belarusian: "Матэрыялы"
+text_filtermelee:
+  belarusian: "Блізкі бой"
+text_filtermiscellaneous:
+  belarusian: "Рознае"
+text_filternewcamp:
+  belarusian: "Новы лягер"
+text_filteroldcamp:
+  belarusian: "Стары лягер"
+text_filteroutsiders:
+  belarusian: "Староньнія"
+text_filterpotions:
+  belarusian: "Зельлі"
+text_filterranged:
+  belarusian: "Далёкі бой"
+text_filterstealthcrime:
+  belarusian: "Злачынствы"
+text_filterswampcamp:
+  belarusian: "Балотны лягер"
+text_filtertraders:
+  belarusian: "Гандляры"
+text_filtertutorials:
+  belarusian: "Навучаньне"
+text_filterwearables:
+  belarusian: "Адзеньне"
+text_filterworld:
+  belarusian: "Калёнія"
+text_filterworldexploration:
+  belarusian: "Дасьледаваньне"
+text_from:
+  belarusian: "Ад:"
+text_gromeu_20231123_085318_2801:
+  belarusian: "Ды ну? Я нічога ня чуў. Мусіць, ты, братка, робіш з мухі слана."
+text_gromeu_20231123_092006_443:
+  belarusian: "Так… пагладзіў яго супраць шэрсьці, га?"
+text_gromeu_20231123_092036:
+  belarusian: "Я ведаю чалавека, які можа гэта ўладзіць. Толькі гэта будзе каштаваць сто самародкаў."
+text_gromeu_20231123_092108_1769:
+  belarusian: "Нелады — гэта яшчэ мякка сказана. Што ты, Бэліяр цябе бяры, нарабіў, хлопча?"
+text_gromeu_20231123_092159:
+  belarusian: "Карацей, давядзецца табе раскашэліцца. Пяцьсот, халодных і сініх. Без таргаваньня."
+text_gromeu_20231123_112822_2238:
+  belarusian: "Ану, паглядзім… ага, павінна хапіць. Добра, я гэтым займуся."
+text_gromeu_20231123_112844:
+  belarusian: "Проста паводзь сябе як звычайна, добра? Быццам нічога й не было."
+text_gromeu_20231123_112922_1924:
+  belarusian: "Тады нічым не магу дапамагчы. Прабач, хлопча."
+text_gromeu_20231123_113029:
+  belarusian: "У мяне няма столькі руды."
+text_gromeu_20231123_145306:
+  belarusian: "Нават калі ён яшчэ ня ўбачыў сьвятла Сьпячага, тут у мільён разоў лепш, чым магло б быць у Старым лягеры."
+text_gromeu_20231123_164014:
+  belarusian: "Але спачатку мне трэба сказаць гуру. Я вярнуся па цябе."
+text_gromeu_20231127_114525_41:
+  belarusian: "Паглядзім, ці ёсьць у цябе столькі… ну, каб мяне чэрці ўзялі, ёсьць. Добра. Я гэтым займуся."
+text_gromeu_20231127_114552:
+  belarusian: "Толькі памятай: нікому ні слова, што я пусьціў у ход свае знаёмствы, — інакш трапіш у такую бяду, якая табе і ня сьнілася."
+text_gromeu_20231221_123856:
+  belarusian: "Добра. Асновы я табе ўжо даў: дыхай, цэль, страляй."
+text_gromeu_20231221_123906:
+  belarusian: "Чаго я табе не расказаў — дык гэта пра вецер. Заўсёды ўлічвай яго пры стрэле."
+text_gromeu_20231221_123914:
+  belarusian: "Спачатку здаецца немагчымым, але сапраўдны майстар умее абярнуць вецер сабе на карысьць."
+text_gromeu_20231221_123924:
+  belarusian: "І яшчэ адно, таксама важнае: беражы болты. Некаторыя тут абыходзяцца зь імі, як са сваёй пячонкай, але гэта дурасьць."
+text_gromeu_20231221_123929:
+  belarusian: "Трэснуты болт або задубелы ад холаду можа сапсаваць ідэальны стрэл. Не рабі такой памылкі."
+text_gromeu_20240116_115723:
+  belarusian: "Здаецца, ты яшчэ не гатовы. Але хутка будзеш, я ўпэўнены."
+text_gromeu_20240116_121639:
+  belarusian: "Ты яшчэ не зусім гатовы. Раю прыйсьці іншым разам."
+text_gromeu_20240116_122533:
+  belarusian: "Пакуль яшчэ не. Але працягвай зьбіраць веды — і хутка будзеш гатовы."
+text_gromeu_20240117_145026:
+  belarusian: "Я хачу павялічыць моц сваёй магіі"
+text_gromeu_20240117_145913:
+  belarusian: "Ты яшчэ не гатовы да гэтага сьвятога пасьвісту… пасьвячэ- Лепш прыходзь іншым разам, браце!"
+text_gromeu_20240122_142431:
+  belarusian: "Прабач, у мяне на гэта няма часу."
+text_hold:
+  belarusian: "Утрымліваць"
+text_holdaccept:
+  belarusian: "[Трымаць] Прыняць"
+text_hours:
+  belarusian: "г"
+text_interact1:
+  belarusian: "Асноўнае дзеяньне"
+text_interact2:
+  belarusian: "Дадатковае дзеяньне"
+text_jumpclimb:
+  belarusian: "Скок/лазаньне"
+text_kick:
+  belarusian: "Ударыць нагой"
+text_launchspell:
+  belarusian: "Ужыць чары"
+text_learn:
+  belarusian: "Вывучыць"
+text_lock:
+  belarusian: "Захапіць цэль"
+text_lockpickmovehorizontal:
+  belarusian: "Рух управа/улева"
+text_lockpickmovevertical:
+  belarusian: "Рух уверх/уніз"
+text_lockpickskillrequired:
+  belarusian: "Патрэбнае ўменьне ўзлому замкоў."
+text_lockpicktoolrequired:
+  belarusian: "Патрэбная адмычка."
+text_look:
+  belarusian: "Агляд"
+text_lootall:
+  belarusian: "Узяць усё"
+text_lootstore:
+  belarusian: "Пакласьці рэчы"
+text_lootswitchsection:
+  belarusian: "Іншы сьпіс"
+text_loottake:
+  belarusian: "Узяць"
+text_maphold:
+  belarusian: "[Трымаць] Мапа"
+text_mattes_20231220_173131:
+  belarusian: "Я шукаю Нэка, стражніка. Ня ведаеш, куды ён падзеўся?"
+text_mattes_20231220_173244:
+  belarusian: "Ужо другі раз мяне пра гэта пытаюцца. Не, ня ведаю. Можа, перакурыў і далучыўся да вар’ятаў."
+text_mattes_20231220_173328:
+  belarusian: "А можа, уцёк у Новы лягер ці не пашанцавала яму на паляваньні на сьцярвятнікаў."
+text_mattes_20231220_173454:
+  belarusian: "Хіба Снаф скажа табе больш. Ён апошні, з кім я бачыў Нэка."
+text_mattes_20231220_175013:
+  belarusian: "Але гэта толькі мае здагадкі. Ведаю толькі, што ён выйшаў праз паўднёвую браму і так і не вярнуўся."
+text_mattes_20231227_165615:
+  belarusian: "Называюць яго сонным сокам. Варуць з іхору шахтавых паўзуноў, і вар’яты п’юць яго, каб «адкрыць розум Сьпячаму»."
+text_mattes_20231227_165811:
+  belarusian: "Дыега хоча, каб гэты рэцэпт здабыў Я."
+text_mattes_20231228_170548:
+  belarusian: "Я выклікаў Гор Ханіса."
+text_mattes_20231228_171000_2238:
+  belarusian: "І ён табою ўсю арэну падмёў. Не бяры да галавы."
+text_mattes_20231228_171009_1924:
+  belarusian: "І ты надаваў яму як сьлед. Нядрэнна."
+text_mattes_20231228_171208:
+  belarusian: "Ці то ад балотніку, ці то ад трэніровак, але гэтыя храмоўнікі — моцныя гады."
+text_mattes_20231228_171403:
+  belarusian: "Я б на цябе руду ня ставіў, але, здаецца, памыліўся. Малайчына."
+text_mattes_20231228_173855_2785:
+  belarusian: "Ну што ж, дазволь паказаць табе моц, якой адарыў мяне Сьпячы!"
+text_mattes_20231228_173858_3436:
+  belarusian: "Ты ня годны. Трэніруйся — і цела, і розум."
+text_mattes_20231228_174119:
+  belarusian: "А цяпер ідзі."
+text_mattes_20231228_174420_3286:
+  belarusian: "Я… як?"
+text_mattes_20231228_174811:
+  belarusian: "Але… ты ж нявернік. Няўжо Сьпячы пакінуў мяне?"
+text_mattes_20231228_175327_2386:
+  belarusian: "Сьпячы дзейнічае праз мой клінок."
+text_mattes_20231228_175503_1609:
+  belarusian: "Дурное было рашэньне — выклікаць мяне, але тваю адвагу я ўхваляю. Ня траць часу на гэтых нявернікаў."
+text_max_uppercase:
+  belarusian: "МАКС."
+text_minutes:
+  belarusian: "хв"
+text_mount:
+  belarusian: "Сесьці/зьлезьці"
+text_mouse:
+  belarusian: "Мыш"
+text_move:
+  belarusian: "Рух"
+text_nisea_20231218_135127:
+  belarusian: "У пячоры каля лягера. Яго зжэрлі кротапацукі."
+text_nisea_20231218_135150:
+  belarusian: "Кротапацукі? Тфу. Не пашанцавала. Дык ты знайшоў што-небудзь пры ім? Ну, нейкі доказ?"
+text_nisea_20231218_144019:
+  belarusian: "Слай хоча, каб я яго знайшоў."
+text_nisea_20231218_144025:
+  belarusian: "А-а… хочаш выслужыцца, ага? Але я ня бачыў яго ўжо тыдзень, дык мала што магу табе сказаць."
+text_nisea_20231218_144146:
+  belarusian: "Паспрабуй спытаць у Гая, капача. Ён усіх ведае."
+text_nisea_20231218_150110:
+  belarusian: "Ладна, ладна…"
+text_nisea_20231218_152749:
+  belarusian: "Не пытай, чаму…"
+text_nisea_20231218_152906:
+  belarusian: "Мм, толькі што трапіў."
+text_nisea_20231218_152925:
+  belarusian: "Ага, відаць па табе. На, паеш рысавай поліўкі."
+text_nisea_20231218_153023:
+  belarusian: "А яшчэ ёсьць у мяне адна справа, калі цікава."
+text_nisea_20231218_154142:
+  belarusian: "Трымай. Павер, на смак яна лепшая, чым на выгляд."
+text_nisea_20231227_140857:
+  belarusian: "Стражнікі, здаецца, добра ўзброеныя."
+text_nisea_20231227_142546:
+  belarusian: "Ну. Так."
+text_nisea_20231227_142630:
+  belarusian: "Нічога дрэннага ў гэтым няма. Я мог бы замовіць за цябе слова перад Дыегам, але і ты мусіш зрабіць мне паслугу."
+text_nisea_20231228_144518:
+  belarusian: "Лічы, што я гэтага ня чуў, — але толькі на гэты раз."
+text_nisea_20231228_152531:
+  belarusian: "М-м… разумею. Э-э, цікаўнасьць — гэта добра, кажа Ю’Бэрыён… яна вядзе нас-"
+text_nisea_20231228_152604:
+  belarusian: "Пачакай, ты ж не пра гэта пытаўся. Ягоны куфар. Там ён іх і трымае."
+text_nisea_20231229_191446:
+  belarusian: "Гучныя словы…"
+text_nisea_20231229_191446_41:
+  belarusian: "Твае кпіны мяне не чапаюць."
+text_nisea_20240103_191629:
+  belarusian: "Можа, наступным разам."
+text_nisea_20240104_192026:
+  belarusian: "Хай ён прачнецца. Ну, давай!"
+text_nisea_20240109_183844_41:
+  belarusian: "Тады пачатак добры."
+text_nisea_20240109_183852_2083:
+  belarusian: "Шкада…"
+text_nisea_20240109_183937_2238:
+  belarusian: "Ведаеш Скаці, таго тыпа з мордай, якая сама просіць кулака, што загадвае арэнай?"
+text_nisea_20240109_184020:
+  belarusian: "У яго ў халупе вялікая скрыня, а ў скрыні — пярсьцёнак. Прынясі мне яго, і мой голас твой."
+text_nisea_20240109_184336_3984:
+  belarusian: "Пачакай. Ты крадзеш у сваіх жа?"
+text_nisea_20240109_184336_686:
+  belarusian: "Можаш навучыць мяне, як гэта рабіць?"
+text_nisea_20240109_184410:
+  belarusian: "Чаму б і не. Што ты хочаш ведаць?"
+text_nisea_20240109_184514:
+  belarusian: "Я? Не. Ты."
+text_nisea_20240109_184731:
+  belarusian: "Пакажы… Каб мяне чэрці ўзялі, а хлопец умее."
+text_nisea_20240109_184742:
+  belarusian: "Ага, такі, як ты, нам спатрэбіцца. Калі Дыега спытае, я цябе да неба ўзьнясу."
+text_nisea_20240115_173738:
+  belarusian: "Ты разумнейшы, чым выглядаеш."
+text_nisea_20240119_191706_41:
+  belarusian: "Навошта магам нейкі дурманны сок?"
+text_nisea_20240119_191728:
+  belarusian: "А халера іх ведае. Магі ніколі нічога не тлумачаць, тым больш нам, шарагоўцам."
+text_nisea_20240122_192910:
+  belarusian: "Дык мне спачатку трэба пераканаць іншых гуру?"
+text_nisea_20240206_182719:
+  belarusian: "Ну… валасы, вопратка…"
+text_nisea_20240206_182744:
+  belarusian: "Ага. Ну, усё роўна гэта ненадоўга. Баал Тондрал кажа, што ён «уражаны маёй адданасьцю» і што скажа Кор Калому, што я варты стаць паслушнікам."
+text_nisea_20240206_182905:
+  belarusian: "Буду."
+text_nisea_20240206_183154_2238:
+  belarusian: "Ты, мусіць, раней быў капачом?"
+text_nisea_20240206_183154_41:
+  belarusian: "Ты сапраўды ва ўсё гэта верыш?"
+text_nisea_20240206_183213:
+  belarusian: "Вядома, веру. Я ЧУЎ Сьпячага — ён шаптаў мне ў снах."
+text_nisea_20240206_183248:
+  belarusian: "Ён ТУТ, і ён прачнецца."
+text_nisea_20240206_183347:
+  belarusian: "Ха. Хутчэй рабом. Я зьбіваў рукі ў кроў на Гомэза і ягоных дружкоў, і ўсё дзеля чаго?"
+text_nisea_20240206_183417:
+  belarusian: "Дзеля міскі той курвінай поліўкі і прагорклага піва. Яны такія заблукалыя, усе да аднаго… але расплата іх дагоніць. Хутка."
+text_nisea_20240206_183518_1924:
+  belarusian: "Баал Тондрал загадаў мне знайсьці новага чалавека і сказаў, што пачаць варта са Старога лягера. Нікога не прыгадаеш?"
+text_nisea_20240206_183610:
+  belarusian: "Га? Так, прыгадаю — Дасьці. Ён насамрэч зьбіраўся пайсьці са мной, але потым спалохаўся."
+text_nisea_20240206_183632:
+  belarusian: "Я падумаў, што так і лепш, бо Сьпячы не гаварыў зь ім так, як са мной, але хто ведае — можа, усё зьмянілася?"
+text_nisea_20240206_183707:
+  belarusian: "Я кажу — паспрабуй. Кожная ўратаваная душа — гэта перамога."
+text_nisea_20240206_185859:
+  belarusian: "Толькі я, здаецца, не магу сысьці."
+text_no:
+  belarusian: "Не"
+text_norestingbonus:
+  belarusian: "Бяз бонусу адпачынку"
+text_openchest:
+  belarusian: "Адчыніць скрыню"
+text_opendoor:
+  belarusian: "Адчыніць дзьверы"
+text_openglossary:
+  belarusian: "Адкрыць даведнік"
+text_openmenu:
+  belarusian: "Адкрыць мэню"
+text_pausemenu:
+  belarusian: "Мэню паўзы"
+text_quickaccess:
+  belarusian: "Рэчы хуткага доступу"
+text_read:
+  belarusian: "Чытаць"
+text_restart:
+  belarusian: "Пачаць нанова"
+text_resume:
+  belarusian: "Працягнуць"
+text_roll:
+  belarusian: "Кульбіт"
+text_savechanges:
+  belarusian: "Захаваць зьмены"
+text_seconds:
+  belarusian: "с"
+text_select:
+  belarusian: "Выбраць"
+text_selectthrow:
+  belarusian: "Выбраць рэч для кідка"
+text_skipdialogue:
+  belarusian: "Прапусьціць дыялёг"
+text_sleep_notification:
+  belarusian: "Аднаўляльны сон недаступны. Пабудзь даўжэй бяз сну, каб зноў ім скарыстацца."
+text_sleepfor:
+  belarusian: "Спаць:"
+text_sneak:
+  belarusian: "Пачаць/спыніць красьціся"
+text_speedup:
+  belarusian: "Паскорыць"
+text_sprint:
+  belarusian: "Бег (пераключыць)"
+text_sprint_press:
+  belarusian: "[Націснуць] Бег (пераключыць)"
+text_sprint_press_ps:
+  belarusian: "[Націснуць] Бег (пераключыць)"
+text_start:
+  belarusian: "ПАЧАЦЬ"
+text_surface:
+  belarusian: "Усплыць/уверх"
+text_throw:
+  belarusian: "Кінуць рэч"
+text_to:
+  belarusian: "Да:"
+text_togglequick:
+  belarusian: "Хуткі доступ"
+text_tradecancel:
+  belarusian: "Скасаваць"
+text_tradeoverpaymessage:
+  belarusian: "Ты страціш:"
+text_tradeoverpaytitle:
+  belarusian: "Ты ўпэўнены?"
+text_usequick:
+  belarusian: "Ужыць рэч хуткага доступу"
+text_usuario_20231030_170022_41:
+  belarusian: "Ну і бліскучая ж у цябе макаўка."
+text_usuario_20231129_115507_41:
+  belarusian: "Рады за цябе — але, пакуль ты не гатовы, навучыць цябе я не змагу."
+text_usuario_20231129_121254:
+  belarusian: "Навучы мяне акрабатыцы."
+text_usuario_20231213_104421_41:
+  belarusian: "Значыць, засталося знайсьці яшчэ два фокусы. Ты ведаеш, дзе мяне шукаць."
+text_usuario_20231213_104509_2083:
+  belarusian: "З гэтым у нас ужо чатыры фокусы. Якая моц — літаральна пад рукой."
+text_usuario_20231213_104529:
+  belarusian: "Застаўся ўсяго адзін."
+text_usuario_20231213_104604_2238:
+  belarusian: "На гэтым нашыя пошукі скончаныя. Не магу выказаць, як мы табе ўдзячныя. Усе гэтыя гады мы хапаліся за саломінку, а цяпер…"
+text_usuario_20231213_104614:
+  belarusian: "Ах, ну. Нешта я загаварыўся. Знайдзі Кронаса і Рыярдыяна, яны ўзнагародзяць цябе за стараньні."
+text_usuario_20231213_104628:
+  belarusian: "Як будзеш гатовы — пагаворым. Баюся, перш чым пачаць рытуал, нам яшчэ сёе-тое ад цябе спатрэбіцца."
+text_usuario_20240202_133552_2238:
+  belarusian: "Ну добра. Пачастуем гэтых гадаў іхнімі ж лекамі."
+text_waitfor:
+  belarusian: "Чакаць:"
+text_walk:
+  belarusian: "Хада (пераключыць)"
+text_wip_rqhnqn_20260123_173541_1924:
+  belarusian: "Скончыць."
+text_wip_uaoyhke_20250204_191404:
+  belarusian: "Скончыць."
+text_yes:
+  belarusian: "Так"
+ui_difficulty_combatlabel:
+  belarusian: "Бой"
+ui_inventory_food:
+  belarusian: "Ежа"
+ui_map_newcamp:
+  belarusian: "Новы лягер"
+ui_map_oldcamp:
+  belarusian: "Стары лягер"
+ui_map_swampcamp:
+  belarusian: "Балотны лягер"
+ui_photomode_facialexpressions_angry:
+  belarusian: "Злыя"
+ui_protection_magic:
+  belarusian: "Магія"
+ui_settings_mappings_combat:
+  belarusian: "Бой"
+ui_settings_mappings_exploration:
+  belarusian: "Дасьледаваньне"
+ui_settings_mappings_magic:
+  belarusian: "Магія"
+ui_settings_mappings_melee:
+  belarusian: "Блізкі бой"
+ui_settings_mappings_ranged:
+  belarusian: "Далёкі бой"

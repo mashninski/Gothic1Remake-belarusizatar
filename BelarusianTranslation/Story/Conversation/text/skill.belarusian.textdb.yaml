@@ -1,0 +1,429 @@
+# Беларускі пераклад (тарашкевіца) · skill · v1.0 · аўтар перакладу: mashninski
+ge_skill_orcish:
+  belarusian: "Аркская мова"
+skill_acrobatics_trained_description:
+  belarusian: "Адкрывае ўхіл з кульбітам. Пашкоджаньні ад падзеньня зьмяншаюцца ўдвая."
+skill_acrobatics_trained_learningdescription0:
+  belarusian: "Ты ўмееш ухіляцца кульбітам."
+skill_acrobatics_trained_learningdescription1:
+  belarusian: "Пашкоджаньні ад падзеньня меншыя на 50%."
+skill_buyattribute_dexterity_1:
+  belarusian: "+1 да Спрыту"
+skill_buyattribute_dexterity_1_learningdescription0:
+  belarusian: "Ты прычыняеш больш пашкоджаньняў на адлегласьці і можаш браць мацнейшую зброю далёкага бою."
+skill_buyattribute_dexterity_5:
+  belarusian: "+5 да Спрыту"
+skill_buyattribute_dexterity_5_learningdescription0:
+  belarusian: "Ты прычыняеш больш пашкоджаньняў на адлегласьці і можаш браць мацнейшую зброю далёкага бою."
+skill_buyattribute_maxmana_1:
+  belarusian: "+1 да макс. маны"
+skill_buyattribute_maxmana_1_learningdescription0:
+  belarusian: "Ты крыху павялічваеш запас маны. Зможаш даўжэй утрымліваць чары і ўжываць магутныя закляцьці, якім трэба больш маны."
+skill_buyattribute_maxmana_5:
+  belarusian: "+5 да макс. маны"
+skill_buyattribute_maxmana_5_learningdescription0:
+  belarusian: "Ты значна павялічваеш запас маны. Зможаш даўжэй утрымліваць чары і ўжываць магутныя закляцьці, якім трэба больш маны."
+skill_buyattribute_strength_1:
+  belarusian: "+1 да Сілы"
+skill_buyattribute_strength_1_learningdescription0:
+  belarusian: "Ты прычыняеш больш пашкоджаньняў у блізкім баі і можаш браць мацнейшую зброю блізкага бою."
+skill_buyattribute_strength_5:
+  belarusian: "+5 да Сілы"
+skill_buyattribute_strength_5_learningdescription0:
+  belarusian: "Ты прычыняеш больш пашкоджаньняў у блізкім баі і можаш браць мацнейшую зброю блізкага бою."
+skill_crafting_alchemy:
+  belarusian: "Альхімія"
+skill_crafting_alchemy_description:
+  belarusian: "Дазваляе варыць зельлі з інгрэдыентаў, якія знаходзіш у сьвеце."
+skill_crafting_alchemy_learningdescription0:
+  belarusian: "Ты можаш варыць зельлі."
+skill_crafting_alchemy_learningdescription1:
+  belarusian: "Ты вывучыш некалькі простых рэцэптаў."
+skill_crafting_blacksmith:
+  belarusian: "Кавальства"
+skill_crafting_blacksmith_description:
+  belarusian: "Уменьне каваць зброю з сыравіны. Далейшае навучаньне адкрывае больш складаныя віды зброі."
+skill_crafting_blacksmith_master:
+  belarusian: "Двухручнае кавальства"
+skill_crafting_blacksmith_master_description:
+  belarusian: "Майстэрства каля горна дазваляе табе каваць двухручную зброю."
+skill_crafting_blacksmith_master_learningdescription0:
+  belarusian: "Ты можаш каваць двухручную зброю."
+skill_crafting_blacksmith_master_learningdescription1:
+  belarusian: "Ты вывучыш некалькі простых чарцяжоў двухручнай зброі."
+skill_crafting_blacksmith_trained:
+  belarusian: "Аднаручнае кавальства"
+skill_crafting_blacksmith_trained_description:
+  belarusian: "Ты засвоіў асновы кавальства і можаш каваць розную аднаручную зброю."
+skill_crafting_blacksmith_trained_learningdescription0:
+  belarusian: "Ты можаш каваць аднаручную зброю."
+skill_crafting_blacksmith_trained_learningdescription1:
+  belarusian: "Ты вывучыш некалькі простых чарцяжоў аднаручнай зброі."
+skill_crafting_blacksmith_untrained:
+  belarusian: "Кавальства: нявучаны"
+skill_crafting_blacksmith_untrained_description:
+  belarusian: "Ты ня ўмееш каваць зброю."
+skill_crafting_inscription_description:
+  belarusian: "Дазваляе пісаць магічныя скруткі, каб ужываць чары без магічнай падрыхтоўкі."
+skill_crafting_inscription_learningdescription0:
+  belarusian: "Ты можаш пісаць магічныя скруткі."
+skill_crafting_inscription_learningdescription1:
+  belarusian: "Ты вывучыш некалькі простых надпісаў."
+skill_diving_trained_description:
+  belarusian: "Ты можаш даўжэй трымаць дыханьне пад вадой."
+skill_diving_trained_learningdescription0:
+  belarusian: "Паляпшае дыханьне пад вадой."
+skill_hunting_claw:
+  belarusian: "Здабыць кіпцюры"
+skill_hunting_claw_description:
+  belarusian: "Дазваляе як сьлед здымаць кіпцюры з істотаў."
+skill_hunting_claw_learningdescription0:
+  belarusian: "Ты ўмееш здабываць кіпцюры."
+skill_hunting_fins:
+  belarusian: "Здабыць плаўнікі"
+skill_hunting_fins_description:
+  belarusian: "Дазваляе як сьлед зразаць плаўнікі з вогненных яшчарак."
+skill_hunting_fins_learningdescription0:
+  belarusian: "Ты ўмееш здабываць плаўнікі."
+skill_hunting_fur:
+  belarusian: "Здабыць футра"
+skill_hunting_fur_description:
+  belarusian: "Дазваляе як сьлед здымаць футра і шкуры з істотаў."
+skill_hunting_fur_learningdescription0:
+  belarusian: "Ты ўмееш здабываць футра."
+skill_hunting_mcmandibles:
+  belarusian: "Здабыць жвалы"
+skill_hunting_mcmandibles_description:
+  belarusian: "Дазваляе як сьлед здымаць жвалы з шахтавых паўзуноў."
+skill_hunting_mcplate:
+  belarusian: "Здабыць пласьціны"
+skill_hunting_mcplate_description:
+  belarusian: "Дазваляе як сьлед здымаць пласьціны з шахтавых паўзуноў."
+skill_hunting_organ:
+  belarusian: "Здабыць органы"
+skill_hunting_organ_description:
+  belarusian: "Дазваляе як сьлед вымаць каштоўныя органы з істотаў."
+skill_hunting_organ_learningdescription0:
+  belarusian: "Ты ўмееш здабываць органы."
+skill_hunting_scutes:
+  belarusian: "Здабыць шчыткі"
+skill_hunting_scutes_description:
+  belarusian: "Дазваляе як сьлед здымаць шчыткі яшчарак і пласьціны брытвазубаў."
+skill_hunting_scutes_learningdescription0:
+  belarusian: "Ты ўмееш здабываць шчыткі."
+skill_hunting_secretion:
+  belarusian: "Здабыць сакрэт"
+skill_hunting_secretion_description:
+  belarusian: "Дазваляе як сьлед здымаць жвалы з шахтавых паўзуноў."
+skill_hunting_secretion_learningdescription0:
+  belarusian: "Ты ўмееш здабываць сакрэт."
+skill_hunting_shadowbeasthorn:
+  belarusian: "Здабыць рог"
+skill_hunting_shadowbeasthorn_description:
+  belarusian: "Дазваляе як сьлед здымаць рогі са змрочнікаў."
+skill_hunting_skin:
+  belarusian: "Здабыць скуру"
+skill_hunting_skin_description:
+  belarusian: "Дазваляе як сьлед здымаць скуру з рэптыліяў."
+skill_hunting_skin_learningdescription0:
+  belarusian: "Ты ўмееш здабываць скуру."
+skill_hunting_skinswampshark:
+  belarusian: "Здабыць скуру акулы"
+skill_hunting_skinswampshark_description:
+  belarusian: "Дазваляе як сьлед здымаць скуру з балотных акул."
+skill_hunting_skullarmor:
+  belarusian: "Здабыць чарапны панцыр"
+skill_hunting_skullarmor_description:
+  belarusian: "Дазваляе як сьлед здымаць чарапны панцыр са сьцярвятнікаў."
+skill_hunting_spines:
+  belarusian: "Здабыць хрыбет"
+skill_hunting_spines_description:
+  belarusian: "Дазваляе як сьлед вымаць хрыбты са змрочнікаў."
+skill_hunting_stings:
+  belarusian: "Здабыць джалы"
+skill_hunting_stings_description:
+  belarusian: "Дазваляе як сьлед вымаць джалы з крывамух."
+skill_hunting_swampsharkteeth:
+  belarusian: "Здабыць зубы акулы"
+skill_hunting_swampsharkteeth_description:
+  belarusian: "Дазваляе як сьлед вымаць зубы з балотных акул."
+skill_hunting_teeth:
+  belarusian: "Здабыць зубы"
+skill_hunting_teeth_description:
+  belarusian: "Дазваляе як сьлед вымаць зубы і іклы з істотаў."
+skill_hunting_teeth_learningdescription0:
+  belarusian: "Ты ўмееш здабываць зубы."
+skill_hunting_tongueoffire:
+  belarusian: "Здабыць вогненны язык"
+skill_hunting_tongueoffire_description:
+  belarusian: "Дазваляе як сьлед вымаць языкі з вогненных яшчарак."
+skill_hunting_trollhorn:
+  belarusian: "Здабыць рог"
+skill_hunting_trollhorn_description:
+  belarusian: "Дазваляе як сьлед здымаць рогі з тролей."
+skill_hunting_ulumulu:
+  belarusian: "Здабыць Улу-Мулу"
+skill_hunting_ulumulu_description:
+  belarusian: "Дазваляе здабываць трафэі, патрэбныя, каб зрабіць Улу-Мулу."
+skill_lockpicking:
+  belarusian: "Узлом замкоў"
+skill_lockpicking_description:
+  belarusian: "Дазваляе адчыняць замкнёныя скрыні і дзьверы. Чым вышэйшы ўзровень уменьня, тым больш памылак можна зрабіць, перш чым адмычка зламаецца, і тым прасьцейшыя замкі."
+skill_lockpicking_master_description:
+  belarusian: "Твой досьвед дазваляе зрабіць да шасьці памылак, перш чым адмычка зламаецца. Акрамя таго, у кожным замку прыбіраюцца дзьве ключавыя сувязі, і адчыніць яго значна прасьцей."
+skill_lockpicking_master_learningdescription0:
+  belarusian: "Ты можаш зрабіць да шасьці памылак, перш чым зламаеш адмычку."
+skill_lockpicking_master_learningdescription1:
+  belarusian: "Спрашчае замкі: прыбірае сувязь паміж дзьвюма дэталямі."
+skill_lockpicking_trained_description:
+  belarusian: "Ты можаш зрабіць да чатырох памылак, перш чым адмычка зламаецца. Зламаная адмычка больш не скідае прагрэс узлому. Акрамя таго, у кожным замку прыбіраецца адна ключавая сувязь, і адчыніць яго значна прасьцей."
+skill_lockpicking_trained_learningdescription0:
+  belarusian: "Зламаная адмычка не скідае прагрэс узлому."
+skill_lockpicking_trained_learningdescription1:
+  belarusian: "Ты можаш зрабіць да чатырох памылак, перш чым зламаеш адмычку."
+skill_lockpicking_trained_learningdescription2:
+  belarusian: "Спрашчае замкі: прыбірае сувязь паміж дзьвюма дэталямі."
+skill_lockpicking_untrained_description:
+  belarusian: "Ты можаш паспрабаваць узламаць замок, але гэта будзе вельмі цяжка. Калі адмычка зламаецца, давядзецца пачынаць спачатку."
+skill_mage_circle_amateur:
+  belarusian: "Маг-пачатковец"
+skill_mage_circle_amateur_learningdescription0:
+  belarusian: "Ты робіш першыя крокі ў тайным мастацтве."
+skill_mage_circle_amateur_learningdescription1:
+  belarusian: "Табе даступныя простыя руны."
+skill_mage_circle_fifth:
+  belarusian: "Пятае Кола магіі"
+skill_mage_circle_fifth_learningdescription0:
+  belarusian: "Ты апанаваў шляхі магіі."
+skill_mage_circle_fifth_learningdescription1:
+  belarusian: "Табе даступныя руны Пятага Кола."
+skill_mage_circle_first_learningdescription0:
+  belarusian: "Ты ступаеш на шлях мага."
+skill_mage_circle_first_learningdescription1:
+  belarusian: "Табе даступныя руны Першага Кола."
+skill_mage_circle_fourth:
+  belarusian: "Чацьвёртае Кола магіі"
+skill_mage_circle_fourth_learningdescription0:
+  belarusian: "Ты кіруеш магутнымі магічнымі сіламі."
+skill_mage_circle_fourth_learningdescription1:
+  belarusian: "Табе даступныя руны Чацьвёртага Кола."
+skill_mage_circle_second:
+  belarusian: "Другое Кола магіі"
+skill_mage_circle_second_learningdescription0:
+  belarusian: "Ты глыбей пранікаеш у таямніцы магіі."
+skill_mage_circle_second_learningdescription1:
+  belarusian: "Табе даступныя руны Другога Кола."
+skill_mage_circle_sixth:
+  belarusian: "Шостае Кола магіі"
+skill_mage_circle_sixth_learningdescription0:
+  belarusian: "Ты здабываеш уладу над тайнымі сіламі."
+skill_mage_circle_sixth_learningdescription1:
+  belarusian: "Табе даступныя руны Шостага Кола."
+skill_mage_circle_third:
+  belarusian: "Трэцяе Кола магіі"
+skill_mage_circle_third_learningdescription0:
+  belarusian: "Ты ўмела валодаеш мастацтвам чараваньня."
+skill_mage_circle_third_learningdescription1:
+  belarusian: "Табе даступныя руны Трэцяга Кола."
+skill_melee_fists_description:
+  belarusian: "Вызначае, наколькі добра ты б’есься бяз зброі. З ростам уменьня адкрываюцца складаныя прыёмы: камбо, парыраваньне і крытычныя ўдары."
+skill_melee_fists_master_description:
+  belarusian: "Шанец крытычнага ўдару вышэйшы, а твае аперкоты могуць адкідваць ворагаў. Ты можаш завяршаць камбо нішчыўнымі аперкотамі, а парыраваньне дазваляе мацнейшыя контратакі."
+skill_melee_fists_master_learningdescription0:
+  belarusian: "Павялічвае пашкоджаньні ад тваіх кулакоў."
+skill_melee_fists_master_learningdescription1:
+  belarusian: "Павялічвае шанец крытычнага ўдару кулакамі."
+skill_melee_fists_master_learningdescription2:
+  belarusian: "Можна завяршаць камбо аперкотам."
+skill_melee_fists_master_learningdescription3:
+  belarusian: "Можна адказаць рыпостам пасьля парыраваньня."
+skill_melee_fists_master_learningdescription4:
+  belarusian: "Аперкот можа адкінуць ворага."
+skill_melee_fists_trained_description:
+  belarusian: "Ты можаш выконваць камбо, парыраваць дробячыя ўдары і наносіць крытычныя ўдары. Таксама можаш ухілам перарываць атаку і выхад зь яе."
+skill_melee_fists_trained_learningdescription0:
+  belarusian: "Павялічвае пашкоджаньні ад тваіх кулакоў."
+skill_melee_fists_trained_learningdescription1:
+  belarusian: "Можна наносіць крытычныя ўдары кулакамі."
+skill_melee_fists_trained_learningdescription2:
+  belarusian: "Можна выконваць камбо кулакамі."
+skill_melee_fists_trained_learningdescription3:
+  belarusian: "Можна парыраваць дробячыя ўдары кулакамі."
+skill_melee_fists_trained_learningdescription4:
+  belarusian: "Можна ўхілам перарываць атаку і выхад зь яе."
+skill_melee_fists_untrained_description:
+  belarusian: "Ты можаш наносіць простыя ўдары кулакамі. Складаныя прыёмы, такія як камбо і парыраваньне, недаступныя."
+skill_melee_onehanded:
+  belarusian: "Аднаручная зброя"
+skill_melee_onehanded_description:
+  belarusian: "Вызначае, наколькі добра ты валодаеш аднаручнай зброяй. З ростам уменьня адкрываюцца складаныя прыёмы: камбо, парыраваньне і крытычныя ўдары."
+skill_melee_onehanded_master_description:
+  belarusian: "Шанец крытычнага ўдару вышэйшы, а твае ўдары могуць адкідваць ворагаў. Ты можаш завяршаць камбо магутным дабіваньнем, а парыраваньне дазваляе мацнейшыя контратакі."
+skill_melee_onehanded_master_learningdescription0:
+  belarusian: "Павышае майстэрства валоданьня аднаручнай зброяй."
+skill_melee_onehanded_master_learningdescription1:
+  belarusian: "Павялічвае шанец крытычнага ўдару аднаручнай зброяй."
+skill_melee_onehanded_master_learningdescription2:
+  belarusian: "Можна завяршаць камбо аднаручнай зброяй дабіваньнем."
+skill_melee_onehanded_master_learningdescription3:
+  belarusian: "Можна ўжываць рыпост пасьля парыраваньня."
+skill_melee_onehanded_master_learningdescription4:
+  belarusian: "Можна адкідваць ворага аднаручнай зброяй."
+skill_melee_onehanded_trained_description:
+  belarusian: "Ты можаш выконваць камбо, парыраваць удары і наносіць крытычныя ўдары. Таксама можаш ухілам перарываць атаку і выхад зь яе."
+skill_melee_onehanded_trained_learningdescription0:
+  belarusian: "Дазваляе ўмялей карыстацца аднаручнай зброяй."
+skill_melee_onehanded_trained_learningdescription1:
+  belarusian: "Можна наносіць крытычныя ўдары аднаручнай зброяй."
+skill_melee_onehanded_trained_learningdescription2:
+  belarusian: "Можна выконваць камбо аднаручнай зброяй."
+skill_melee_onehanded_trained_learningdescription3:
+  belarusian: "Можна парыраваць аднаручнай зброяй."
+skill_melee_onehanded_trained_learningdescription4:
+  belarusian: "Можна ўхілам перарываць атаку і выхад зь яе."
+skill_melee_onehanded_untrained_description:
+  belarusian: "Ты можаш наносіць простыя ўдары аднаручнай зброяй. Складаныя прыёмы, такія як камбо і парыраваньне, недаступныя."
+skill_melee_orc:
+  belarusian: "Аркская зброя"
+skill_melee_orc_description:
+  belarusian: "Вызначае, наколькі добра ты валодаеш аркскай зброяй. З ростам уменьня адкрываюцца жорсткія прыёмы: камбо, парыраваньне і крытычныя ўдары."
+skill_melee_orc_master_description:
+  belarusian: "Шанец крытычнага ўдару вышэйшы, а твае ўдары могуць адкідваць ворагаў. Ты можаш завяршаць камбо магутным дабіваньнем, а парыраваньне дазваляе мацнейшыя контратакі."
+skill_melee_orc_master_learningdescription0:
+  belarusian: "Павышае майстэрства валоданьня аркскай зброяй."
+skill_melee_orc_master_learningdescription1:
+  belarusian: "Павялічвае шанец крытычнага ўдару аркскай зброяй."
+skill_melee_orc_master_learningdescription2:
+  belarusian: "Можна завяршаць камбо аркскай зброяй дабіваньнем."
+skill_melee_orc_master_learningdescription3:
+  belarusian: "Можна адказаць рыпостам пасьля парыраваньня."
+skill_melee_orc_master_learningdescription4:
+  belarusian: "Можна адкідваць ворага аркскай зброяй."
+skill_melee_orc_trained_description:
+  belarusian: "Ты можаш выконваць камбо, парыраваць удары і наносіць крытычныя ўдары аркскай зброяй. Таксама можаш ухілам перарываць атаку і выхад зь яе."
+skill_melee_orc_trained_learningdescription0:
+  belarusian: "Дазваляе ўмялей карыстацца аркскай зброяй."
+skill_melee_orc_trained_learningdescription1:
+  belarusian: "Можна наносіць крытычныя ўдары аркскай зброяй."
+skill_melee_orc_trained_learningdescription2:
+  belarusian: "Можна выконваць камбо аркскай зброяй."
+skill_melee_orc_trained_learningdescription3:
+  belarusian: "Можна парыраваць аркскай зброяй."
+skill_melee_orc_trained_learningdescription4:
+  belarusian: "Можна ўхілам перарываць атаку і выхад зь яе."
+skill_melee_orc_untrained_description:
+  belarusian: "Ты можаш наносіць простыя ўдары аркскай зброяй. Складаныя прыёмы, такія як камбо і парыраваньне, недаступныя."
+skill_melee_twohanded:
+  belarusian: "Двухручная зброя"
+skill_melee_twohanded_description:
+  belarusian: "Вызначае, наколькі добра ты валодаеш двухручнай зброяй. З ростам уменьня адкрываюцца магутныя прыёмы: камбо, парыраваньне і крытычныя ўдары."
+skill_melee_twohanded_master_description:
+  belarusian: "Шанец крытычнага ўдару вышэйшы, а твае магутныя ўдары могуць адкідваць ворагаў. Ты можаш завяршаць камбо магутным дабіваньнем, а парыраваньне дазваляе мацнейшыя контратакі."
+skill_melee_twohanded_master_learningdescription0:
+  belarusian: "Павышае майстэрства валоданьня двухручнай зброяй."
+skill_melee_twohanded_master_learningdescription1:
+  belarusian: "Павялічвае шанец крытычнага ўдару двухручнай зброяй."
+skill_melee_twohanded_master_learningdescription2:
+  belarusian: "Можна завяршаць камбо двухручнай зброяй дабіваньнем."
+skill_melee_twohanded_master_learningdescription3:
+  belarusian: "Можна адказаць рыпостам пасьля парыраваньня."
+skill_melee_twohanded_master_learningdescription4:
+  belarusian: "Можна адкідваць ворага двухручнай зброяй."
+skill_melee_twohanded_trained_description:
+  belarusian: "Ты можаш выконваць камбо, парыраваць удары і наносіць крытычныя ўдары двухручнай зброяй. Таксама можаш ухілам перарываць атаку і выхад зь яе."
+skill_melee_twohanded_trained_learningdescription0:
+  belarusian: "Дазваляе ўмялей карыстацца двухручнай зброяй."
+skill_melee_twohanded_trained_learningdescription1:
+  belarusian: "Можна наносіць крытычныя ўдары двухручнай зброяй."
+skill_melee_twohanded_trained_learningdescription2:
+  belarusian: "Можна выконваць камбо двухручнай зброяй."
+skill_melee_twohanded_trained_learningdescription3:
+  belarusian: "Можна парыраваць двухручнай зброяй."
+skill_melee_twohanded_trained_learningdescription4:
+  belarusian: "Можна ўхілам перарываць атаку і выхад зь яе."
+skill_melee_twohanded_untrained_description:
+  belarusian: "Ты можаш наносіць простыя ўдары двухручнай зброяй. Складаныя прыёмы, такія як камбо і парыраваньне, недаступныя."
+skill_mining:
+  belarusian: "Здабыча руды"
+skill_orcish:
+  belarusian: "Аркская мова"
+skill_orcish_description:
+  belarusian: "Вывучэньне аркскай мовы. Дазваляе разумець оркаў і размаўляць зь імі."
+skill_orcish_master_description:
+  belarusian: "Ты вольна валодаеш аркскай мовай і можаш свабодна размаўляць з оркамі."
+skill_orcish_master_learningdescription0:
+  belarusian: "Ты вольна гаворыш па-аркску."
+skill_orcish_skilled_learningdescription0:
+  belarusian: "Ты крыху разумееш аркскую мову."
+skill_orcish_trained_description:
+  belarusian: "Ты ведаеш асновы аркскай мовы і разумееш частку іхняй гаворкі."
+skill_orcish_untrained_description:
+  belarusian: "Ты не разумееш аркскай мовы."
+skill_pickpocketing_description:
+  belarusian: "Мастацтва палягчаць чужыя кішэні. Посьпех залежыць ад твайго ўменьня і спрыту ў параўнаньні з уменьнем і спрытам ахвяры."
+skill_pickpocketing_master_description:
+  belarusian: "Ты майстар-злодзей. Шанец удалага кішэннага крадзяжу значна вышэйшы."
+skill_pickpocketing_master_learningdescription0:
+  belarusian: "Яшчэ больш павышае шанец удалага кішэннага крадзяжу."
+skill_pickpocketing_master_learningdescription1:
+  belarusian: "Шанец удалага кішэннага крадзяжу залежыць ад твайго ўменьня і спрыту ў параўнаньні з ахвярай."
+skill_pickpocketing_trained_description:
+  belarusian: "Шанец удалага кішэннага крадзяжу вышэйшы."
+skill_pickpocketing_trained_learningdescription0:
+  belarusian: "Павышае шанец удалага кішэннага крадзяжу."
+skill_pickpocketing_trained_learningdescription1:
+  belarusian: "Шанец удалага кішэннага крадзяжу залежыць ад твайго ўменьня і спрыту ў параўнаньні з ахвярай."
+skill_pickpocketing_untrained_description:
+  belarusian: "Ты можаш паспрабаваць абчысьціць чужую кішэню, але шанцы на посьпех вельмі малыя."
+skill_ranged_bow_description:
+  belarusian: "Вызначае, наколькі ўмела ты страляеш з луку: хуткасьць прыцэльваньня, дакладнасьць і здольнасьць прычыняць крытычныя пашкоджаньні."
+skill_ranged_bow_master_description:
+  belarusian: "Майстэрства дазваляе нашмат хутчэй нацягваць цеціву і цэліцца. Дакладнасьць вышэйшая, а крытычныя ўдары прычыняюць значна больш пашкоджаньняў."
+skill_ranged_bow_master_learningdescription0:
+  belarusian: "Ты хутчэй нацягваеш цеціву і цэлісься з луку."
+skill_ranged_bow_master_learningdescription1:
+  belarusian: "Ты страляеш з луку дакладней."
+skill_ranged_bow_master_learningdescription2:
+  belarusian: "Ты прычыняеш больш крытычных пашкоджаньняў з луку."
+skill_ranged_bow_trained_description:
+  belarusian: "Ты хутчэй нацягваеш лук і цэлісься. Дакладнасьць вышэйшая, і ты можаш наносіць крытычныя ўдары."
+skill_ranged_bow_trained_learningdescription0:
+  belarusian: "Ты хутчэй нацягваеш цеціву і цэлісься з луку."
+skill_ranged_bow_trained_learningdescription1:
+  belarusian: "Ты страляеш з луку дакладней."
+skill_ranged_bow_trained_learningdescription2:
+  belarusian: "Можна наносіць крытычныя ўдары з луку."
+skill_ranged_bow_untraineddescriptions:
+  belarusian: "Ты можаш страляць з луку, але цеціву нацягваеш і цэлісься павольна, а дакладнасьць нізкая."
+skill_ranged_crossbow_description:
+  belarusian: "Вызначае, наколькі ўмела ты страляеш з арбалета: хуткасьць перазараджаньня, дакладнасьць і здольнасьць прычыняць крытычныя пашкоджаньні."
+skill_ranged_crossbow_master_description:
+  belarusian: "Майстэрства дазваляе нашмат хутчэй перазараджаць і цэліцца. Дакладнасьць вышэйшая, а крытычныя ўдары прычыняюць значна больш пашкоджаньняў."
+skill_ranged_crossbow_master_learningdescription0:
+  belarusian: "Ты хутчэй перазараджаеш арбалет і цэлісься зь яго."
+skill_ranged_crossbow_master_learningdescription1:
+  belarusian: "Ты страляеш з арбалета дакладней."
+skill_ranged_crossbow_master_learningdescription2:
+  belarusian: "Ты прычыняеш больш крытычных пашкоджаньняў з арбалета."
+skill_ranged_crossbow_trained_description:
+  belarusian: "Ты хутчэй перазараджаеш арбалет і цэлісься. Дакладнасьць вышэйшая, і ты можаш наносіць крытычныя ўдары."
+skill_ranged_crossbow_trained_learningdescription0:
+  belarusian: "Ты хутчэй перазараджаеш арбалет і цэлісься зь яго."
+skill_ranged_crossbow_trained_learningdescription1:
+  belarusian: "Ты страляеш з арбалета дакладней."
+skill_ranged_crossbow_trained_learningdescription2:
+  belarusian: "Можна наносіць крытычныя ўдары з арбалета."
+skill_ranged_crossbow_untrained_description:
+  belarusian: "Ты можаш страляць з арбалета, але перазараджаеш і цэлісься павольна, а дакладнасьць нізкая."
+skill_riding_description:
+  belarusian: "Хто ж не хацеў пакатацца на сьцярвятніку?"
+skill_sneak:
+  belarusian: "Скрытнасьць"
+skill_sneak_learningdescription0:
+  belarusian: "Дазваляе цішэй рухацца прысеўшы."
+skill_sneaking_trained_description:
+  belarusian: "Ты рухаесься цішэй, і цябе цяжэй заўважыць, калі ты прысеў."
+skill_wallclimbing_trained_description:
+  belarusian: "Трэніроўкі дазваляюць табе караскацца па стромых сьценах і трапляць у новыя месцы."
+skill_wallclimbing_trained_learningdescription0:
+  belarusian: "Ты можаш лазіць па сьценах."

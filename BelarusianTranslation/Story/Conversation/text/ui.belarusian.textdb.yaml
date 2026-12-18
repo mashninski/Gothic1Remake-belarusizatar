@@ -1,0 +1,1719 @@
+# Беларускі пераклад (тарашкевіца) · ui · v1.0 · аўтар перакладу: mashninski
+action_door:
+  belarusian: "Адчыніць"
+action_open_door:
+  belarusian: "Адчыніць"
+action_startfire_finish:
+  belarusian: "Пагасіць"
+attributeset_armor_resistance_fire:
+  belarusian: "Агонь"
+attributeset_armor_resistance_fire_description:
+  belarusian: "Абараняе ад пякучага жару полымя: вогненныя атакі і небясьпекі шкодзяць табе менш."
+attributeset_armor_resistance_point_description:
+  belarusian: "Гэтая абарона зьмяншае колючыя пашкоджаньні ад стрэлаў і болтаў."
+attributeset_dexterity_dexterity_description:
+  belarusian: "Спрыт — гэта майстэрства, раўнавага і ўлада над уласным целам. Ад яго залежыць, якую зброю далёкага бою ты можаш ужываць, наколькі яна дзейсная і ці ўдасца табе кішэнны крадзеж."
+attributeset_health_health:
+  belarusian: "Здароўе"
+attributeset_health_health_description:
+  belarusian: "Здароўе — гэта фізічная трываласьць. Чым больш здароўя, тым больш пашкоджаньняў ты вытрымаеш, перш чым упадзеш. З досьведам здароўе расьце, і ты выстаіш супраць усё мацнейшых ворагаў."
+attributeset_health_maxhealth_description:
+  belarusian: "Здароўе — гэта фізічная трываласьць. Чым больш здароўя, тым больш пашкоджаньняў ты вытрымаеш, перш чым упадзеш. З досьведам здароўе расьце, і ты выстаіш супраць усё мацнейшых ворагаў."
+attributeset_levelprogression_experience:
+  belarusian: "Досьвед"
+attributeset_levelprogression_level:
+  belarusian: "Узровень"
+attributeset_levelprogression_skillpoints:
+  belarusian: "Пункты навучаньня"
+attributeset_levelprogression_toughness:
+  belarusian: "Выносьлівасьць"
+attributeset_levelprogression_toughness_description:
+  belarusian: "Выносьлівасьць паказвае, колькі ты можаш несьці. Чым ты выносьлівейшы, тым больш рэчаў можаш узяць. Перагруз запавольвае рух, таму распараджайся рэчамі з розумам."
+attributeset_mana_magicianlevel:
+  belarusian: "Кола магіі"
+attributeset_mana_magicianlevel_description:
+  belarusian: "Колы магіі паказваюць глыбіню мудрасьці і ведаў чарадзея ў тайных мастацтвах. Падымаючыся па Колах, ты атрымліваеш доступ да ўсё больш складаных і магутных чараў і ўзмацняеш сваю магічную моц."
+attributeset_mana_mana_description:
+  belarusian: "Мана жывіць твае магічныя здольнасьці. Яна траціцца, калі ты чаруеш, і сама не аднаўляецца, таму загадзя плянуй, калі адпачыць і якія рэчы спажыць."
+attributeset_mana_maxmana_description:
+  belarusian: "Мана жывіць твае магічныя здольнасьці. Яна траціцца, калі ты чаруеш, і сама не аднаўляецца, таму загадзя плянуй, калі адпачыць і якія рэчы спажыць."
+attributeset_strength_strength_description:
+  belarusian: "Сіла — гэта твая фізічная моц. Чым ты мацнейшы, тым цяжэйшую зброю можаш ужываць і тым больш пашкоджаньняў прычыняеш у блізкім баі."
+document-itwr_book_circle_01-heading_2:
+  belarusian: "Сьвятло"
+eweather_cloudy:
+  belarusian: "Хмарна"
+eweather_sunny:
+  belarusian: "Сонечна"
+ge_fatiguedebuff_threshold_2:
+  belarusian: "Стомлены"
+itar_rune_light:
+  belarusian: "Сьвятло"
+itar_scroll_light:
+  belarusian: "Сьвятло"
+item_weapon_bow:
+  belarusian: "Лук"
+sc_nov_novice01_1306:
+  belarusian: "Паслушнік"
+sc_nov_novice02_1307:
+  belarusian: "Паслушнік"
+sc_nov_novice03_1308:
+  belarusian: "Паслушнік"
+sc_nov_novice04_1309:
+  belarusian: "Паслушнік"
+sc_nov_novice05_1311:
+  belarusian: "Паслушнік"
+sc_nov_novice06_1313:
+  belarusian: "Паслушнік"
+sc_nov_novice07_1314:
+  belarusian: "Паслушнік"
+sc_nov_novice08_1315:
+  belarusian: "Паслушнік"
+sc_nov_novice09_1316:
+  belarusian: "Паслушнік"
+sc_nov_novice10_1317:
+  belarusian: "Паслушнік"
+sc_nov_novice11_1318:
+  belarusian: "Паслушнік"
+sc_nov_novice12_1319:
+  belarusian: "Паслушнік"
+sc_nov_novice13_1320:
+  belarusian: "Паслушнік"
+sc_nov_novice14_1321:
+  belarusian: "Паслушнік"
+sc_nov_novice15_1322:
+  belarusian: "Паслушнік"
+sc_nov_novice16_1323:
+  belarusian: "Паслушнік"
+sc_nov_novice17_1324:
+  belarusian: "Паслушнік"
+sc_nov_novice18_1325:
+  belarusian: "Паслушнік"
+sc_nov_novice19_1326:
+  belarusian: "Паслушнік"
+sc_nov_novice20_1327:
+  belarusian: "Паслушнік"
+sc_nov_novice21_1328:
+  belarusian: "Паслушнік"
+sc_nov_novice22_1329:
+  belarusian: "Паслушнік"
+sc_nov_novice23_1334:
+  belarusian: "Паслушнік"
+sc_nov_novice24_1335:
+  belarusian: "Паслушнік"
+sc_nov_novice25_1336:
+  belarusian: "Паслушнік"
+sc_nov_novice26_1337:
+  belarusian: "Паслушнік"
+sc_nov_novice27_1338:
+  belarusian: "Паслушнік"
+sc_nov_novice28_1339:
+  belarusian: "Паслушнік"
+sc_nov_novice29_1340:
+  belarusian: "Паслушнік"
+sc_nov_novice30_1341:
+  belarusian: "Паслушнік"
+sc_nov_novice31_1342:
+  belarusian: "Паслушнік"
+sc_nov_novice32_1343:
+  belarusian: "Паслушнік"
+sc_nov_novice33_1344:
+  belarusian: "Паслушнік"
+sc_nov_novice34_1345:
+  belarusian: "Паслушнік"
+sc_nov_novice35_1346:
+  belarusian: "Паслушнік"
+sc_nov_novice36_1347:
+  belarusian: "Паслушнік"
+sc_nov_novice37_1348:
+  belarusian: "Паслушнік"
+sc_nov_novice38_1349:
+  belarusian: "Паслушнік"
+sc_nov_novice39_1350:
+  belarusian: "Паслушнік"
+sc_nov_novice40_1351:
+  belarusian: "Паслушнік"
+sc_nov_novice41_1353:
+  belarusian: "Паслушнік"
+sc_nov_novice42_1354:
+  belarusian: "Паслушнік"
+sc_nov_novice43_1355:
+  belarusian: "Паслушнік"
+sc_nov_novice44_1356n:
+  belarusian: "Паслушнік"
+sc_nov_novice45_1357n:
+  belarusian: "Паслушнік"
+sc_nov_novice46_1358n:
+  belarusian: "Паслушнік"
+sc_nov_novice47_1359n:
+  belarusian: "Паслушнік"
+skill_acrobatics:
+  belarusian: "Акрабатыка"
+skill_mage_circle_amateur_compact:
+  belarusian: "Паслушнік"
+skill_pickpocketing:
+  belarusian: "Кішэнны крадзеж"
+skill_ranged_bow:
+  belarusian: "Лук"
+skill_sneaking:
+  belarusian: "Скрытнасьць"
+skill_wallclimbing:
+  belarusian: "Лазаньне"
+st_nov_novice01_1359:
+  belarusian: "Паслушнік"
+st_nov_novice02_1360:
+  belarusian: "Паслушнік"
+st_nov_novice03_1361:
+  belarusian: "Паслушнік"
+st_nov_novice04_1362:
+  belarusian: "Паслушнік"
+st_nov_novice05_1363:
+  belarusian: "Паслушнік"
+st_nov_novice06_1364:
+  belarusian: "Паслушнік"
+st_nov_novice07_1365:
+  belarusian: "Паслушнік"
+st_nov_novice08_1366:
+  belarusian: "Паслушнік"
+st_nov_novice09_1367:
+  belarusian: "Паслушнік"
+st_nov_novice10_1368:
+  belarusian: "Паслушнік"
+st_nov_novice11_1369:
+  belarusian: "Паслушнік"
+st_nov_novice12_1370:
+  belarusian: "Паслушнік"
+text_aim:
+  belarusian: "Цэліцца"
+text_attack1:
+  belarusian: "Атака 1"
+text_attack2:
+  belarusian: "Атака 2"
+text_attack3:
+  belarusian: "Атака 3"
+text_attack4:
+  belarusian: "Атака 4"
+text_cast:
+  belarusian: "Ужыць чары"
+text_changeobjective:
+  belarusian: "Зьмяніць цэль"
+text_equip:
+  belarusian: "Надзець"
+text_filtercharacterprogression:
+  belarusian: "Пэрсанаж"
+text_filterneutral:
+  belarusian: "Спакойны"
+text_filtersurvival:
+  belarusian: "Выжываньне"
+text_interact:
+  belarusian: "Дзеяньне"
+text_inventory:
+  belarusian: "Інвэнтар"
+text_jump:
+  belarusian: "Скокнуць"
+text_lootinventory:
+  belarusian: "Інвэнтар"
+text_moveback:
+  belarusian: "Назад"
+text_moveforward:
+  belarusian: "Наперад"
+text_moveleft:
+  belarusian: "Улева"
+text_moveright:
+  belarusian: "Управа"
+text_quickload:
+  belarusian: "Хуткая загрузка"
+text_quicksave:
+  belarusian: "Хуткае захаваньне"
+text_reset:
+  belarusian: "Скінуць"
+text_unequip:
+  belarusian: "Зьняць"
+ui_armourcustomization_armoralterations:
+  belarusian: "Перарабкі дасьпеха"
+ui_armourcustomization_equip:
+  belarusian: "Надзець"
+ui_armourcustomization_equipped:
+  belarusian: "Н"
+ui_armourcustomization_legs:
+  belarusian: "Ногі"
+ui_armourcustomization_purchase:
+  belarusian: "[Трымаць] Купіць"
+ui_armourcustomization_torso:
+  belarusian: "Тулава"
+ui_armourcustomization_unequip:
+  belarusian: "Зьняць"
+ui_armourcustomization_waist:
+  belarusian: "Пояс"
+ui_attribute_dexterity_tooltip:
+  belarusian: "Спрыт — гэта майстэрства, раўнавага і ўлада над уласным целам. Ад яго залежыць, якую зброю далёкага бою ты можаш ужываць, наколькі яна дзейсная і ці ўдасца табе кішэнны крадзеж."
+ui_attribute_health:
+  belarusian: "Здароўе"
+ui_attribute_health_tooltip:
+  belarusian: "Здароўе — гэта фізічная трываласьць. Чым больш здароўя, тым больш пашкоджаньняў ты вытрымаеш, перш чым упадзеш. З досьведам здароўе расьце, і ты выстаіш супраць усё мацнейшых ворагаў."
+ui_attribute_magiccircle:
+  belarusian: "Кола магіі"
+ui_attribute_magiccircle_tooltip:
+  belarusian: "Колы магіі паказваюць глыбіню мудрасьці і ведаў чарадзея ў тайных мастацтвах. Падымаючыся па Колах, ты атрымліваеш доступ да ўсё больш складаных і магутных чараў і ўзмацняеш сваю магічную моц."
+ui_attribute_mana_tooltip:
+  belarusian: "Мана жывіць твае магічныя здольнасьці. Яна траціцца, калі ты чаруеш, і сама не аднаўляецца, таму загадзя плянуй, калі адпачыць і якія рэчы спажыць."
+ui_attribute_strength_tooltip:
+  belarusian: "Сіла — гэта твая фізічная моц. Чым ты мацнейшы, тым цяжэйшую зброю можаш ужываць і тым больш пашкоджаньняў прычыняеш у блізкім баі."
+ui_attribute_toughness:
+  belarusian: "Выносьлівасьць"
+ui_attribute_toughness_tooltip:
+  belarusian: "Выносьлівасьць паказвае, колькі ты можаш несьці. Чым ты выносьлівейшы, тым больш рэчаў можаш узяць. Перагруз запавольвае рух, таму распараджайся рэчамі з розумам."
+ui_cantsave_notification:
+  belarusian: "Зараз нельга захаваць гульню."
+ui_class_demonsummoner:
+  belarusian: "Некрамант"
+ui_class_novice:
+  belarusian: "Паслушнік"
+ui_class_rogue:
+  belarusian: "Бандыт"
+ui_class_watermage:
+  belarusian: "Маг Вады"
+ui_continuousspell:
+  belarusian: "Працяглыя чары"
+ui_crafting_coolingdownitem:
+  belarusian: "Астуджэньне"
+ui_crafting_cost:
+  belarusian: "Кошт"
+ui_crafting_forgingitem:
+  belarusian: "Коўка"
+ui_crafting_gotoanvil:
+  belarusian: "Падыдзі да кавадла"
+ui_crafting_gotowaterbarrel:
+  belarusian: "Падыдзі да цэбра з вадой"
+ui_crafting_hasmaterials:
+  belarusian: "Ёсьць матэрыялы"
+ui_crafting_inprogress:
+  belarusian: "Прыгатаваньне…"
+ui_crafting_menutitle_alchemy:
+  belarusian: "Альхімічны стол"
+ui_crafting_menutitle_forge:
+  belarusian: "Горан"
+ui_crafting_menutitle_inscription:
+  belarusian: "Стол для скруткаў"
+ui_crafting_norecipe:
+  belarusian: "Няма даступных рэцэптаў"
+ui_crafting_pancook:
+  belarusian: "Смажыць"
+ui_crafting_quantity:
+  belarusian: "Колькасьць:"
+ui_crafting_scrap:
+  belarusian: "[Трымаць] Разабраць"
+ui_crafting_section:
+  belarusian: "Разьдзел"
+ui_crafting_shapingitem:
+  belarusian: "Наданьне формы"
+ui_crafting_start:
+  belarusian: "[Трымаць] Зрабіць"
+ui_death_gameover:
+  belarusian: "Гульня скончана"
+ui_death_mainmenu:
+  belarusian: "Галоўнае мэню"
+ui_death_revive:
+  belarusian: "Ажыць"
+ui_death_reviveleft:
+  belarusian: "Засталося ажываньняў"
+ui_demo_cheatcode:
+  belarusian: "Гэта ж дэма, ну, тут Marvin ня трэба. А вось у поўнай гульні…"
+ui_demo_gratitude:
+  belarusian: "Дзякуй, што гуляў у дэма!"
+ui_demo_gratitude_follow:
+  belarusian: "Сачы за намі:"
+ui_demo_gratitude_links:
+  belarusian: "https://gothic.thqnordic.com/"
+ui_demo_gratitude_qr:
+  belarusian: "Пакінь водгук тут:"
+ui_difficulty_combattooltip:
+  belarusian: "Уплывае на здароўе, супраціўляльнасьць і пашкоджаньні ворагаў."
+ui_difficulty_custom:
+  belarusian: "Свае налады"
+ui_difficulty_customdescription:
+  belarusian: "Наладзь асобныя аспэкты складанасьці пад сябе."
+ui_difficulty_easy:
+  belarusian: "Навічок"
+ui_difficulty_easydescription:
+  belarusian: "Ворагі слабейшыя, гандляры шчодрэйшыя, а досьвед прыходзіць хутчэй — гуляць лягчэй."
+ui_difficulty_hard:
+  belarusian: "Цяжкая"
+ui_difficulty_harddescription:
+  belarusian: "Ворагі мацнейшыя, гандляры скупейшыя, а досьвед прыходзіць павольней — сапраўднае выпрабаваньне."
+ui_difficulty_permadeathtooltip:
+  belarusian: "Калі ўключана, сьмерць героя канчатковая і незваротная. Пасьля сьмерці ўвесь прагрэс прападзе, і падарожжа давядзецца пачынаць нанова."
+ui_difficulty_progressionlabel:
+  belarusian: "Разьвіцьцё"
+ui_difficulty_progressiontooltip:
+  belarusian: "Уплывае на хуткасьць набору досьведу і росту ўзроўню."
+ui_difficulty_resourceslabel:
+  belarusian: "Рэсурсы"
+ui_difficulty_resourcestooltip:
+  belarusian: "Уплывае на кошт продажу і асартымэнт гандляроў."
+ui_difficulty_selectdifficulty:
+  belarusian: "Выбраць складанасьць"
+ui_difficulty_standard:
+  belarusian: "Gothic"
+ui_difficulty_standarddescription:
+  belarusian: "Збалянсаваная Gothic: памяркоўная складанасьць і справядлівы тэмп разьвіцьця."
+ui_difficulty_start:
+  belarusian: "[Трымаць] Пачаць гульню"
+ui_difficulty_survivaltooltip:
+  belarusian: "Дадае голад, смагу, стому, вагу і нагрузку як дадатковыя мэханікі выжываньня."
+ui_difficulty_warningmessage:
+  belarusian: "Канчатковую сьмерць і налады складанасьці потым зьмяніць нельга. Выбірай уважліва."
+ui_enternamehere:
+  belarusian: "Увядзі назву:"
+ui_fighting_bow:
+  belarusian: "Лук"
+ui_fighting_bow_master_tooltip:
+  belarusian: "Ты па-майстэрску валодаеш лукам. Твае крытычныя ўдары нішчаць ворагаў, а хуткасьць і дакладнасьць стрэлаў не пакідаюць ім шанцаў."
+ui_fighting_bow_tooltip:
+  belarusian: "Уменьне валодаць лукам вызначае тваю мэткасьць — ад простага прыцэльваньня да хуткіх і дакладных стрэлаў."
+ui_fighting_bow_trained_tooltip:
+  belarusian: "Трэніроўкі адтачылі тваё ўменьне. Цяпер ты значна спрытней накладаеш стрэлы і цэлісься, а дакладнасьць дазваляе наносіць крытычныя ўдары."
+ui_fighting_bow_untrained_tooltip:
+  belarusian: "Ты нявучаны. Лук утрымаеш, але цэліцца цяжка, а нацягваць цеціву і накладаць стрэлы нязручна."
+ui_fighting_crossbow_master_tooltip:
+  belarusian: "Ты дасягнуў майстэрства ў валоданьні арбалетам. Крытычныя ўдары даюцца лягчэй, кожны стрэл неверагодна дакладны, а спрытныя рукі хутка закладаюць новы болт."
+ui_fighting_crossbow_tooltip:
+  belarusian: "Уменьне валодаць арбалетам вызначае тваё майстэрства ў далёкім баі — ад простага абыходжаньня да хуткай і дакладнай стральбы."
+ui_fighting_crossbow_trained_tooltip:
+  belarusian: "З кожнай трэніроўкай ты ўсё лепей валодаеш арбалетам. Перазараджаеш хутчэй, цэлісься пэўней, а крытычныя ўдары становяцца сапраўднай пагрозай."
+ui_fighting_crossbow_untrained_tooltip:
+  belarusian: "Ты нявучаны. З арбалетам абыходзіцца ўмееш, але рукі дрыжаць і цэліцца цяжка, а перазараджаць доўга і нудна."
+ui_fighting_fighting:
+  belarusian: "Бой"
+ui_fighting_onehanded:
+  belarusian: "Аднаручная зброя"
+ui_fighting_onehanded_master_tooltip:
+  belarusian: "З майстрам аднаручнага бою трэба лічыцца. Шанец крытычнага ўдару вышэйшы, і ты можаш адкідваць ворагаў. Парыраваньне становіцца другой натурай і дазваляе моцныя контратакі."
+ui_fighting_onehanded_tooltip:
+  belarusian: "Уменьне валодаць аднаручнай зброяй вызначае, наколькі дзейсна ты б’есься, — ад простых удараў да плыўных майстэрскіх камбінацыяў."
+ui_fighting_onehanded_trained_tooltip:
+  belarusian: "Трэніроўкі робяць твае рухі плыўнымі: ты можаш спалучаць удары ў камбінацыі і ўмела парыраваць. Ты наносіш крытычныя ўдары і ўмееш перарываць атаку на паўдарозе."
+ui_fighting_onehanded_untrained_tooltip:
+  belarusian: "Ты нявучаны. Зброю ў руцэ ўтрымаеш, але на вытанчанасьць не спадзявайся: камбо і парыраваньне табе недаступныя."
+ui_fighting_twohanded:
+  belarusian: "Двухручная зброя"
+ui_fighting_twohanded_master_tooltip:
+  belarusian: "Як майстар двухручнага бою, ты грозны праціўнік. Крытычныя ўдары часьцейшыя, парыраваньне дазваляе контратакаваць, а магутныя ўдары могуць адкінуць ворагаў."
+ui_fighting_twohanded_tooltip:
+  belarusian: "Уменьне валодаць двухручнай зброяй вызначае твае магчымасьці ў баі — ад грубых удараў да вытанчаных і магутных камбінацыяў."
+ui_fighting_twohanded_trained_tooltip:
+  belarusian: "Трэніроўкі робяць двухручную зброю паслухмянай: ты спалучаеш удары ў магутныя камбінацыі і ўмела парыруеш. Становяцца магчымымі крытычныя ўдары, і ты можаш перарываць атакі."
+ui_fighting_twohanded_untrained_tooltip:
+  belarusian: "Ты нявучаны. Двухручную зброю ўтрымаеш, але ўся яе моц табе пакуль недаступная. Камбо і парыраваньне не для цябе, а ўдары простыя і грубыя."
+ui_gameover_modalmainmenu:
+  belarusian: "Сапраўды выйсьці ў галоўнае мэню?"
+ui_gamesaved_notification:
+  belarusian: "Гульня захаваная."
+ui_glossary_noentriesavailable:
+  belarusian: "Няма запісаў у даведніку"
+ui_hud_exp:
+  belarusian: "Досьв."
+ui_hud_experience:
+  belarusian: "Досьвед"
+ui_hud_newglossaryentry:
+  belarusian: "Новы запіс у даведніку"
+ui_hud_newjournalentry:
+  belarusian: "Новы запіс у дзёньніку"
+ui_hud_switchwheel:
+  belarusian: "Зьмяніць кола"
+ui_hunting_lessons:
+  belarusian: "Паляўнічыя ўрокі"
+ui_ingametime:
+  belarusian: "Дзень"
+ui_inventory_bow:
+  belarusian: "Лук"
+ui_inventory_description:
+  belarusian: "Апісаньне"
+ui_inventory_equippedslot:
+  belarusian: "Надзета ў слоце"
+ui_inventory_onehanded:
+  belarusian: "Аднаручная зброя"
+ui_inventory_open:
+  belarusian: "Адкрыць інвэнтар"
+ui_inventory_requirements:
+  belarusian: "Патрабаваньні:"
+ui_inventory_thousandsabbreviation:
+  belarusian: "{num} тыс."
+ui_inventory_twohanded:
+  belarusian: "Двухручная зброя"
+ui_inventorybook_nextpage:
+  belarusian: "Далей"
+ui_inventorybook_previouspage:
+  belarusian: "Назад"
+ui_inventorygametime:
+  belarusian: "Дзень {dayNumber}, {hours}:{minutes}"
+ui_launchembargo_checking:
+  belarusian: "Праверка стану гульні…"
+ui_launchembargo_denied:
+  belarusian: "Гульня яшчэ афіцыйна ня выйшла.\nПаспрабуй, калі гульня выйдзе."
+ui_launchembargo_failed:
+  belarusian: "Не ўдалося праверыць стан гульні.\nПераканайся, што ёсьць злучэньне з інтэрнэтам, і паспрабуй зноў."
+ui_legalscreen:
+  belarusian: "© 2026 THQ Nordic AB, Sweden. Developed by Alkimia Interactive, Spain. Gothic, THQ and their respective logos are trademarks and/or registered trademarks of THQ Nordic AB. All rights reserved. \nUnreal® Engine, copyright 1998-2026 Epic Games, Inc. Unreal, Unreal Technology and the Powered by Unreal Technology logo are trademarks or registered trademarks of Epic Games, Inc. in the United States and elsewhere. \nAll other trademarks, logos and copyrights are property of their respective owners."
+ui_lessons:
+  belarusian: "Навучаньне"
+ui_lessons_acrobatics:
+  belarusian: "Акрабатыка"
+ui_lessons_sneaking:
+  belarusian: "Скрытнасьць"
+ui_loadingscreen_chapter0title:
+  belarusian: "Вітаем у Калёніі"
+ui_loadingscreen_chapter1title:
+  belarusian: "Вітаем у Калёніі"
+ui_loadingscreen_chapter2title:
+  belarusian: "Гняздо паўзуноў"
+ui_loadingscreen_chapter3title:
+  belarusian: "Артэфакты старажытнай моцы"
+ui_loadingscreen_chapter5title:
+  belarusian: "Ахоўнікі партала"
+ui_loadingscreen_chapter6title:
+  belarusian: "Залі Сьпячага"
+ui_loadingscreen_chapterformat:
+  belarusian: "Разьдзел {ChapterNumber}"
+ui_loadingscreen_chapterheadlineformat:
+  belarusian: "{Chapter} — {ChapterTitle}"
+ui_loadingscreen_devhint1:
+  belarusian: "Лыжкі няма"
+ui_loadingscreen_devhint2:
+  belarusian: "Si vis pacem, para bellum"
+ui_loadingscreen_devhint3:
+  belarusian: "Vox populi vox dei"
+ui_loadingscreen_devhint4:
+  belarusian: "Нарадзіўся, каб прайграць, жыву, каб перамагчы"
+ui_loadingscreen_devhint5:
+  belarusian: "Wenn du mit den Adlern kreisen willst, kannst du nicht mit den Hühnern rundherum pecken"
+ui_loadingscreen_devhint6:
+  belarusian: "Заўсёды памятай: Data Layer — гэта НЯ проста тэчка!"
+ui_loadingscreen_devhint7:
+  belarusian: "Alles wird gut!"
+ui_loadingscreen_hint1:
+  belarusian: "Gothic — гульня складаная. Захоўвайся часта — і ня думай, што пераможаш кожнага ворага."
+ui_loadingscreen_hint2:
+  belarusian: "Захоўвайся часта, каб ня страціць прагрэс."
+ui_loadingscreen_hint3:
+  belarusian: "Калі дасягнеш узроўню «навучаны», выкарыстоўвай у баі камбінацыі. Іх запускае правільная чарада ўдараў, а не адна і тая ж кнопка раз за разам."
+ui_loadingscreen_hint4:
+  belarusian: "Калі затрымаўся — зазірні ў дзёньнік заданьняў або пагавары з тымі, каго згадаў заданьнедаўца."
+ui_loadingscreen_hint5:
+  belarusian: "Пастарайся здабыць мапу ў самым пачатку — зь ёю лягчэй арыентавацца ў сьвеце."
+ui_loadingscreen_hint6:
+  belarusian: "У наладах можна ўключыць дадатковыя падказкі, напрыклад падсьветку аб’ектаў."
+ui_loadingscreen_hint7:
+  belarusian: "Ня сорамна зьнізіць складанасьць. Стандартны ўзровень Gothic — у меру складаны."
+ui_loadingscreen_hintsheadline:
+  belarusian: "Парады"
+ui_loadingscreen_introskip:
+  belarusian: "Утрымлівай, каб прапусьціць"
+ui_loadingscreen_loading:
+  belarusian: "Загрузка…"
+ui_loadingscreen_presskeytoctn:
+  belarusian: "Націсьні любую клявішу!"
+ui_loadingscreen_presskeytoctn_con:
+  belarusian: "Націсьні любую кнопку, каб працягнуць!"
+ui_loadsave_autosave:
+  belarusian: "Аўтазахаваньне"
+ui_loadsave_load:
+  belarusian: "Загрузіць"
+ui_loadsave_loadgame:
+  belarusian: "Загрузіць гульню"
+ui_loadsave_loadlastgame:
+  belarusian: "Апошняе захаваньне"
+ui_loadsave_manual:
+  belarusian: "Ручное"
+ui_loadsave_modaloverwrite:
+  belarusian: "Перазапісаць?"
+ui_loadsave_modaloverwrite_title:
+  belarusian: "Перазапісаць захаваньне?"
+ui_loadsave_newsave:
+  belarusian: "Новае захаваньне"
+ui_loadsave_overwrite:
+  belarusian: "Перазапісаць"
+ui_loadsave_quicksave:
+  belarusian: "Хуткае захаваньне"
+ui_loadsave_save:
+  belarusian: "Захаваць"
+ui_loadsave_savegame:
+  belarusian: "Захаваць гульню"
+ui_loadsave_savetimeago:
+  belarusian: "Апошняе захаваньне: {SaveTimeAgo} {SaveTimeUnit} таму"
+ui_loadsave_savetimeunit_day:
+  belarusian: "Дзень"
+ui_loadsave_savetimeunit_days:
+  belarusian: "дз."
+ui_loadsave_savetimeunit_hour:
+  belarusian: "г"
+ui_loadsave_savetimeunit_hours:
+  belarusian: "г"
+ui_loadsave_savetimeunit_minute:
+  belarusian: "хв"
+ui_loadsave_savetimeunit_minutes:
+  belarusian: "хв"
+ui_loadsave_savetimeunit_second:
+  belarusian: "с"
+ui_loadsave_savetimeunit_seconds:
+  belarusian: "с"
+ui_main_changelog:
+  belarusian: "Сьпіс зьменаў"
+ui_main_credits:
+  belarusian: "Тытры"
+ui_main_hostgame:
+  belarusian: "Стварыць гульню"
+ui_main_joingame:
+  belarusian: "Далучыцца"
+ui_main_load:
+  belarusian: "Загрузіць гульню"
+ui_main_multiplayer:
+  belarusian: "Сеткавая гульня"
+ui_main_newgame:
+  belarusian: "Новая гульня"
+ui_main_numberofplayers:
+  belarusian: "К-сьць"
+ui_main_play:
+  belarusian: "Гуляць"
+ui_main_quit:
+  belarusian: "Выйсьці"
+ui_main_quitgame:
+  belarusian: "Выйсьці з гульні"
+ui_main_quitmodal:
+  belarusian: "Сапраўды выйсьці з гульні?"
+ui_main_refresh:
+  belarusian: "Абнавіць"
+ui_main_serverid:
+  belarusian: "ID сэрвэра"
+ui_main_servername:
+  belarusian: "Назва сэрвэра"
+ui_main_settings:
+  belarusian: "Налады"
+ui_main_singleplayer:
+  belarusian: "Адзіночная гульня"
+ui_main_updatehistory:
+  belarusian: "Gothic 1 Remake — гісторыя абнаўленьняў"
+ui_map_filters:
+  belarusian: "Паказаць/схаваць фільтры"
+ui_map_marker:
+  belarusian: "Паставіць/прыбраць мэтку"
+ui_map_marker_deleteall:
+  belarusian: "Прыбраць усе мэткі"
+ui_map_marker_type:
+  belarusian: "[Трымаць] Выбраць тып мэткі"
+ui_map_notes:
+  belarusian: "Нататкі:"
+ui_map_sleepertemple:
+  belarusian: "Храм Сьпячага"
+ui_map_valleyofmines:
+  belarusian: "Даліна шахтаў"
+ui_needs_needs:
+  belarusian: "Патрэбы"
+ui_normalcontinuousspell:
+  belarusian: "Звычайныя працяглыя чары"
+ui_normalspell:
+  belarusian: "Звычайныя чары"
+ui_notification_areadiscovered:
+  belarusian: "Адкрыта новая мясьціна"
+ui_notification_experiencegainedformat:
+  belarusian: "+{Amount} досьведу"
+ui_notification_glossaryupdatedformat:
+  belarusian: "Даведнік абноўлены: {EntryName}"
+ui_notification_keyusedformat:
+  belarusian: "Ужыты ключ: {KeyName}"
+ui_notification_levelup:
+  belarusian: "Новы ўзровень"
+ui_notification_newchapterformat:
+  belarusian: "Разьдзел {ChapterNumber}"
+ui_notification_recipelearnedformat:
+  belarusian: "Вывучаны рэцэпт: {RecipeName}"
+ui_notification_showmore:
+  belarusian: "Падрабязьней"
+ui_notification_skillincreasedformat:
+  belarusian: "Уменьне палепшана: {SkillName}"
+ui_notification_skilllearnedformat:
+  belarusian: "Уменьне вывучана: {SkillName}"
+ui_photomode:
+  belarusian: "Фотарэжым"
+ui_photomode_advancedcolorgrading:
+  belarusian: "Пашыраная карэкцыя колеру"
+ui_photomode_alpha:
+  belarusian: "Празрыстасьць"
+ui_photomode_animationpose:
+  belarusian: "Поза"
+ui_photomode_bloodamount:
+  belarusian: "Колькасьць крыві"
+ui_photomode_bloomintensity:
+  belarusian: "Інтэнсіўнасьць зьзяньня"
+ui_photomode_blue:
+  belarusian: "Сіні"
+ui_photomode_brightness:
+  belarusian: "Яркасьць"
+ui_photomode_cameramode:
+  belarusian: "Рэжым камэры"
+ui_photomode_cameramode_free:
+  belarusian: "Вольная"
+ui_photomode_cameramode_orbit:
+  belarusian: "Арбітальная"
+ui_photomode_cameratilt:
+  belarusian: "Нахіл камэры"
+ui_photomode_chromaticaberration_intensity:
+  belarusian: "Інтэнсіўнасьць храматычнай абэрацыі (каляровая аблямоўка)"
+ui_photomode_chromaticaberration_start_offset:
+  belarusian: "Зрух храматычнай абэрацыі ад цэнтру"
+ui_photomode_close_far:
+  belarusian: "Бліжэй/далей"
+ui_photomode_colorgain:
+  belarusian: "Узмацненьне"
+ui_photomode_contrast:
+  belarusian: "Кантраст"
+ui_photomode_depthbluramount:
+  belarusian: "Сіла размыцьця фону"
+ui_photomode_depthblurradius:
+  belarusian: "Радыюс размыцьця фону"
+ui_photomode_enableautofocus:
+  belarusian: "Аўтафокус"
+ui_photomode_enablecameracollision:
+  belarusian: "Сутыкненьні камэры"
+ui_photomode_exposurebias:
+  belarusian: "Карэкцыя экспазыцыі"
+ui_photomode_facialexpressions:
+  belarusian: "Выраз твару"
+ui_photomode_facialexpressions_charismatic:
+  belarusian: "Абаяльны"
+ui_photomode_facialexpressions_happy:
+  belarusian: "Радасны"
+ui_photomode_facialexpressions_hurt:
+  belarusian: "Пакутлівы"
+ui_photomode_facialexpressions_neutral:
+  belarusian: "Спакойны"
+ui_photomode_facialexpressions_none:
+  belarusian: "Бяз выразу"
+ui_photomode_facialexpressions_sad:
+  belarusian: "Сумны"
+ui_photomode_facialexpressions_scared:
+  belarusian: "Спалоханы"
+ui_photomode_facialexpressions_surprised:
+  belarusian: "Зьдзіўлены"
+ui_photomode_facialexpressions_suspicious:
+  belarusian: "Падазроны"
+ui_photomode_facialexpressions_tired:
+  belarusian: "Стомлены"
+ui_photomode_facialexpressions_veryangry:
+  belarusian: "Разьюшаны"
+ui_photomode_green:
+  belarusian: "Зялёны"
+ui_photomode_hideui:
+  belarusian: "Схаваць інтэрфэйс"
+ui_photomode_left_right:
+  belarusian: "Улева/управа"
+ui_photomode_lensdistorsion_nightvision:
+  belarusian: "Скажэньне аб’ектыва: начное бачаньне"
+ui_photomode_light_castshadows:
+  belarusian: "Цені"
+ui_photomode_light_castvolumetricshadows:
+  belarusian: "Аб’ёмныя цені"
+ui_photomode_light_colorblue:
+  belarusian: "Сіні колер"
+ui_photomode_light_colorgreen:
+  belarusian: "Зялёны колер"
+ui_photomode_light_colorred:
+  belarusian: "Чырвоны колер"
+ui_photomode_light_enable:
+  belarusian: "Уключана"
+ui_photomode_light_indirectintensity:
+  belarusian: "Ускоснае сьвятло"
+ui_photomode_light_intensity:
+  belarusian: "Інтэнсіўнасьць"
+ui_photomode_light_lightnumber:
+  belarusian: "Нумар сьвятла"
+ui_photomode_light_temperatureoverride:
+  belarusian: "Ручная тэмпэратура"
+ui_photomode_light_temperaturevalue:
+  belarusian: "Колерная тэмпэратура (K)"
+ui_photomode_light_volumetricscatteringintensity:
+  belarusian: "Сіла расьсейваньня"
+ui_photomode_manualfocusdistance:
+  belarusian: "Ручная дыстанцыя фокусу"
+ui_photomode_overridebloom:
+  belarusian: "Ручное зьзяньне"
+ui_photomode_overridechromaticaberration:
+  belarusian: "Ручная храматычная абэрацыя"
+ui_photomode_overridecolorgrading:
+  belarusian: "Ручная карэкцыя колеру"
+ui_photomode_overrideexposure:
+  belarusian: "Ручная экспазыцыя"
+ui_photomode_overridesharpening:
+  belarusian: "Ручная рэзкасьць"
+ui_photomode_overridetimeofday:
+  belarusian: "Ручны час сутак"
+ui_photomode_overridevignette:
+  belarusian: "Ручная віньетка"
+ui_photomode_pose_armscrossed:
+  belarusian: "Рукі на грудзях"
+ui_photomode_pose_cheering01:
+  belarusian: "Радасьць 1"
+ui_photomode_pose_cheering02:
+  belarusian: "Радасьць 2"
+ui_photomode_pose_cheering03:
+  belarusian: "Радасьць 3"
+ui_photomode_pose_handsonhips:
+  belarusian: "Рукі ў бокі"
+ui_photomode_pose_listen:
+  belarusian: "Слухае"
+ui_photomode_pose_none:
+  belarusian: "Бяз позы"
+ui_photomode_pose_pointing:
+  belarusian: "Паказвае пальцам"
+ui_photomode_pose_taunt01:
+  belarusian: "Насьмешка 1"
+ui_photomode_pose_taunt02:
+  belarusian: "Насьмешка 2"
+ui_photomode_pose_taunt03:
+  belarusian: "Насьмешка 3"
+ui_photomode_pose_taunt04:
+  belarusian: "Насьмешка 4"
+ui_photomode_pose_warmhands:
+  belarusian: "Грэе рукі"
+ui_photomode_pose_wounded:
+  belarusian: "Паранены"
+ui_photomode_red:
+  belarusian: "Чырвоны"
+ui_photomode_rotation:
+  belarusian: "Паварот"
+ui_photomode_saturation:
+  belarusian: "Насычанасьць"
+ui_photomode_sensorwidth:
+  belarusian: "Шырыня матрыцы"
+ui_photomode_sharpeningintensity:
+  belarusian: "Рэзкасьць"
+ui_photomode_squeezefactor:
+  belarusian: "Анамарфоз"
+ui_photomode_stickers_shadows:
+  belarusian: "Цені"
+ui_photomode_stickers_shadowsoffsetx:
+  belarusian: "Зрух па X"
+ui_photomode_stickers_shadowsoffsety:
+  belarusian: "Зрух па Y"
+ui_photomode_stickers_shadowsthickness:
+  belarusian: "Таўшчыня"
+ui_photomode_tab_camera:
+  belarusian: "Камэра"
+ui_photomode_tab_character:
+  belarusian: "Пэрсанаж"
+ui_photomode_tab_color:
+  belarusian: "Колер"
+ui_photomode_tab_effects:
+  belarusian: "Эфэкты"
+ui_photomode_tab_frame:
+  belarusian: "Кадар"
+ui_photomode_tab_light:
+  belarusian: "Сьвятло"
+ui_photomode_tab_weather:
+  belarusian: "Надвор’е"
+ui_photomode_timeofday:
+  belarusian: "Час сутак"
+ui_photomode_up_down:
+  belarusian: "Уверх/уніз"
+ui_photomode_vignetteintensity:
+  belarusian: "Сіла віньеткі"
+ui_photomode_visualguidelines:
+  belarusian: "Дапаможныя лініі"
+ui_photomode_visualguidelinesscalex:
+  belarusian: "Маштаб па X"
+ui_photomode_visualguidelinesscaley:
+  belarusian: "Маштаб па Y"
+ui_photomode_visualguidelinestype:
+  belarusian: "Тып накіроўных"
+ui_photomode_weather:
+  belarusian: "Надвор’е"
+ui_photomode_weather_cloudy:
+  belarusian: "Хмарна"
+ui_photomode_weather_rain_level1:
+  belarusian: "Дождж, узровень 1"
+ui_photomode_weather_rain_level2:
+  belarusian: "Дождж, узровень 2"
+ui_photomode_weather_rain_level3:
+  belarusian: "Дождж, узровень 3"
+ui_photomode_weather_sunny:
+  belarusian: "Сонечна"
+ui_profile_chapter:
+  belarusian: "Разьдзел"
+ui_profile_defaultsavefilename:
+  belarusian: "{location}, дзень {day}, {hours}:{minutes}"
+ui_profile_delete:
+  belarusian: "Выдаліць"
+ui_profile_difficulty:
+  belarusian: "Складанасьць"
+ui_profile_lastsave:
+  belarusian: "Апошняе захаваньне"
+ui_profile_modaldeleteprofile:
+  belarusian: "Сапраўды выдаліць гэты профіль і ўсе зьвязаныя зь ім захаваньні?"
+ui_profile_modaldeleteprofiletitle:
+  belarusian: "Выдаліць профіль"
+ui_profile_modaldeletesavegame:
+  belarusian: "Сапраўды выдаліць гэтае захаваньне?"
+ui_profile_modaldeletesavetitle:
+  belarusian: "Выдаліць захаваньне"
+ui_profile_modalerror:
+  belarusian: "Здарылася памылка."
+ui_profile_modalnameempty:
+  belarusian: "Імя ня можа быць пустым."
+ui_profile_modalnameinuse:
+  belarusian: "Гэтае імя ўжо занятае."
+ui_profile_modalnomoreprofiles:
+  belarusian: "Вольных слотаў для профіляў больш няма. Выдалі існы слот, каб стварыць новы."
+ui_profile_newgameoverwrite:
+  belarusian: "Каб пачаць новую гульню, трэба выдаліць профіль."
+ui_profile_newprofile:
+  belarusian: "Новы профіль"
+ui_profile_permadeath:
+  belarusian: "Канчатковая сьмерць"
+ui_profile_profile0:
+  belarusian: "Профіль 1"
+ui_profile_profile1:
+  belarusian: "Профіль 2"
+ui_profile_profile2:
+  belarusian: "Профіль 3"
+ui_profile_profile3:
+  belarusian: "Профіль 4"
+ui_profile_savetime:
+  belarusian: "Час захаваньня"
+ui_profile_selectprofile:
+  belarusian: "Выбраць профіль"
+ui_profile_steppedprogression:
+  belarusian: "Парогі разьвіцьця"
+ui_profile_steppedprogressiontooltip:
+  belarusian: "Навучаньне Сіле і Спрыту прыкметна даражэе на 30, 60 і 90 пунктах. Да парогаў лічацца толькі пункты, атрыманыя ў настаўнікаў; бонусы ад зельляў і рыштунку ня ўлічваюцца."
+ui_profile_survival:
+  belarusian: "Выжываньне"
+ui_profile_timeplayed:
+  belarusian: "Час у гульні"
+ui_protection_arrows:
+  belarusian: "Стрэлы"
+ui_protection_arrows_tooltip:
+  belarusian: "Гэтая абарона зьмяншае колючыя пашкоджаньні ад стрэлаў і болтаў."
+ui_protection_fire:
+  belarusian: "Агонь"
+ui_protection_fire_tooltip:
+  belarusian: "Абараняе ад пякучага жару полымя: вогненныя атакі і небясьпекі шкодзяць табе менш."
+ui_protection_magic_tooltip:
+  belarusian: "Умацоўвае тваю абарону ад тайных сіл. Гэтая абарона аслабляе іх удар — ці то ледзяныя чары, ці то грымотны разрад."
+ui_protection_physical:
+  belarusian: "Фізічная"
+ui_protection_physical_tooltip:
+  belarusian: "Абараняе і ад вострых лёзаў мячоў і сякер, і ад дробячых удараў булаваў, зьмяншаючы шкоду ад прамых фізічных атак."
+ui_protection_protection:
+  belarusian: "Абарона"
+ui_quests_complete:
+  belarusian: "Заданьне выкананае"
+ui_quests_dateformat:
+  belarusian: "{days} дз. таму"
+ui_quests_datetimeformat:
+  belarusian: "{date}, {time}"
+ui_quests_datetoday:
+  belarusian: "Сёньня"
+ui_quests_dateyesterday:
+  belarusian: "Учора"
+ui_quests_log:
+  belarusian: "Дзёньнік"
+ui_quests_newquest:
+  belarusian: "Новае заданьне"
+ui_quests_noquestsavailable:
+  belarusian: "Няма даступных заданьняў"
+ui_quests_objectives:
+  belarusian: "Мэты"
+ui_quests_questfailed:
+  belarusian: "Заданьне праваленае"
+ui_quests_questupdatedformat:
+  belarusian: "Заданьне «{quest}» абноўленае"
+ui_quests_timeformat:
+  belarusian: "{hours}:{minutes}"
+ui_quests_update:
+  belarusian: "Заданьне абноўленае"
+ui_rechargablespell:
+  belarusian: "Чары з зарадам"
+ui_settings_aimscalar:
+  belarusian: "Адчувальнасьць на цэлі"
+ui_settings_aimscalar_description:
+  belarusian: "Хуткасьць руху камэры, калі прыцэл зброі далёкага бою наведзены на цэль."
+ui_settings_ambientocclusionintensity:
+  belarusian: "Сіла фонавага зацяненьня"
+ui_settings_ambientocclusionintensity_description:
+  belarusian: "Інтэнсіўнасьць эфэкту фонавага зацяненьня (ambient occlusion).\nЧым меншае значэньне, тым слабейшыя цені ў кутах і шчылінах."
+ui_settings_antialiasing:
+  belarusian: "Згладжваньне"
+ui_settings_antialiasingquality:
+  belarusian: "Якасьць згладжваньня"
+ui_settings_antialiasingquality_description:
+  belarusian: "Чым вышэйшае значэньне, тым гладчэйшыя краі аб’ектаў, але тым большая нагрузка на сыстэму.\n\n<em>Улічы, што набор налад Alkimia Overdose можа працаваць толькі на вельмі магутным жалезе.</>"
+ui_settings_audio:
+  belarusian: "Гук"
+ui_settings_audiolanguage:
+  belarusian: "Мова агучкі"
+ui_settings_audiolanguage_description:
+  belarusian: "Мова гуку ў гульні, у тым ліку ў дыялёгах і роліках."
+ui_settings_autoclosechests:
+  belarusian: "Аўтазачыненьне скрыняў"
+ui_settings_autoclosechests_description:
+  belarusian: "Калі налада ўключаная, скрыні зачыняюцца самі, калі ты выбіраеш «Узяць усё». Інакш скрыня застаецца адчыненай, пакуль ты яе не зачыніш."
+ui_settings_bloodintensity:
+  belarusian: "Колькасьць крыві"
+ui_settings_bloodintensity_description:
+  belarusian: "Колькі крыві паказваецца, калі ты атрымліваеш або прычыняеш пашкоджаньні.\nЧым вышэйшае значэньне, тым больш крыві; нуль цалкам адключае кроў."
+ui_settings_bloodintensity_high:
+  belarusian: "Gothic"
+ui_settings_bloodintensity_low:
+  belarusian: "Нізкая"
+ui_settings_bloodintensity_mid:
+  belarusian: "Сярэдняя"
+ui_settings_bloodintensity_off:
+  belarusian: "Выкл."
+ui_settings_bloomintensity:
+  belarusian: "Сіла зьзяньня"
+ui_settings_bloomintensity_description:
+  belarusian: "Інтэнсіўнасьць эфэкту зьзяньня (bloom).\nЧым меншае значэньне, тым слабейшы арэол вакол яркіх месцаў сцэны."
+ui_settings_brightness:
+  belarusian: "Яркасьць"
+ui_settings_buttongraphics:
+  belarusian: "Выгляд кнопак"
+ui_settings_buttongraphics_auto:
+  belarusian: "Аўтаматычна"
+ui_settings_buttongraphics_description:
+  belarusian: "Выбар выгляду кнопак кантролера розных плятформаў.\nНалада мяняе толькі значкі кнопак на экране, калі гуляеш з кантролерам, а не само кіраваньне."
+ui_settings_buttongraphics_none:
+  belarusian: "Няма"
+ui_settings_camerapreset:
+  belarusian: "Рэжым камэры"
+ui_settings_camerapreset_classic:
+  belarusian: "Клясычны"
+ui_settings_camerapreset_default:
+  belarusian: "Па змоўчаньні"
+ui_settings_camerapreset_description:
+  belarusian: "Выбар рэжыму камэры паводле твайго густу.\nРэжым па змоўчаньні — больш сучасны, а клясычны падобны да арыгінальнай Gothic."
+ui_settings_camerasensitivity:
+  belarusian: "Адчувальнасьць камэры"
+ui_settings_camerasentivity:
+  belarusian: "Адчувальнасьць камэры"
+ui_settings_camerashake:
+  belarusian: "Дрыжаньне камэры"
+ui_settings_characternotificationduration:
+  belarusian: "Паказ апавяшчэньняў пра героя"
+ui_settings_characternotificationduration_description:
+  belarusian: "Колькі сэкундаў на экране паказваюцца апавяшчэньні пра разьвіцьцё героя (напрыклад, зьмены атрыбутаў пры новым узроўні, набыты досьвед, вывучэньне і паляпшэньне ўменьняў).\nНуль сэкундаў фактычна адключае такія апавяшчэньні."
+ui_settings_colorbrightness:
+  belarusian: "Яркасьць"
+ui_settings_colorbrightness_description:
+  belarusian: "Павелічэньне або памяншэньне гэтага значэньня робіць усю сцэну сьвятлейшай або цямнейшай."
+ui_settings_colorcontrast:
+  belarusian: "Кантраст"
+ui_settings_colorcontrast_description:
+  belarusian: "Розьніца паміж сьветлымі і цёмнымі месцамі сцэны. Меншыя значэньні памяншаюць гэтую розьніцу, большыя — павялічваюць."
+ui_settings_colorsaturation:
+  belarusian: "Насычанасьць"
+ui_settings_colorsaturation_description:
+  belarusian: "Насычанасьць колераў усяго відарыса. Чым вышэйшае значэньне, тым яскравейшыя колеры."
+ui_settings_colorsection:
+  belarusian: "Карэкцыя колеру"
+ui_settings_contrast:
+  belarusian: "Кантраст"
+ui_settings_controls:
+  belarusian: "Кіраваньне"
+ui_settings_depthoffieldintensity:
+  belarusian: "Сіла глыбіні рэзкасьці"
+ui_settings_depthoffieldintensity_description:
+  belarusian: "Інтэнсіўнасьць эфэкту глыбіні рэзкасьці, які ўжываецца, напрыклад, у дыялёгах. Чым меншае значэньне, тым слабей размываюцца аб’екты па-за фокусам."
+ui_settings_dialogstyle:
+  belarusian: "Памер дыялёгаў"
+ui_settings_dialogstyle_description:
+  belarusian: "Выбяры памер варыянтаў адказу ў дыялёгах, каб было зручней чытаць."
+ui_settings_display:
+  belarusian: "Дысплэй"
+ui_settings_display_description:
+  belarusian: "Выбяры, на якім маніторы паказваць гульню, калі да кампутара падключана некалькі.\nГалоўны манітор пазначаны зорачкай (*)."
+ui_settings_displaymode:
+  belarusian: "Рэжым экрана"
+ui_settings_displaymode_borderless:
+  belarusian: "Акно бяз рамкі"
+ui_settings_displaymode_description:
+  belarusian: "Выбяры, як паказваецца акно гульні на маніторы.\nУ выглядзе акна або акна бяз рамкі на ўвесь экран."
+ui_settings_displaymode_fullscreen:
+  belarusian: "На ўвесь экран"
+ui_settings_displaymode_windowed:
+  belarusian: "У акне"
+ui_settings_dynamicresolution:
+  belarusian: "Дынамічнае разрозьненьне"
+ui_settings_effectsquality:
+  belarusian: "Якасьць эфэктаў"
+ui_settings_effectsquality_description:
+  belarusian: "Чым вышэйшае значэньне, тым больш дэталёвыя эфэкты, такія як часьціцы, празрыстасьць і праламленьне, але тым большая нагрузка на сыстэму.\n\n<em>Улічы, што набор налад Alkimia Overdose можа працаваць толькі на вельмі магутным жалезе.</>"
+ui_settings_enablefakesloppycombos:
+  belarusian: "Дапамога ў блізкім баі"
+ui_settings_enablefakesloppycombos_description:
+  belarusian: "Калі ўключана, не абавязкова наносіць правільны наступны ўдар: бой працягваецца пасьля любога ўдару. Але сапраўднае камбо пры гэтым не спрацоўвае. Не раім гэтую наладу тым, хто любіць хардкор."
+ui_settings_enablescreenshotonsavegame:
+  belarusian: "Здымак экрана пры захаваньні"
+ui_settings_extrainteriorexposure:
+  belarusian: "Сьвятло ў памяшканьнях"
+ui_settings_extrainteriorexposure_bright:
+  belarusian: "Яркае"
+ui_settings_extrainteriorexposure_default:
+  belarusian: "Па змоўчаньні"
+ui_settings_extrainteriorexposure_description:
+  belarusian: "Павялічвае асьвятленьне ў памяшканьнях, каб лепей было відаць. На адкрытыя месцы не ўплывае."
+ui_settings_extrainteriorexposure_verybright:
+  belarusian: "Вельмі яркае"
+ui_settings_foliagequality:
+  belarusian: "Якасьць расьліннасьці"
+ui_settings_foliagequality_description:
+  belarusian: "Чым вышэйшае значэньне, тым больш дэталёвая расьліннасьць — трава, кусты і дрэвы, — але тым большая нагрузка на сыстэму.\n\n<em>Улічы, што набор налад Alkimia Overdose можа працаваць толькі на вельмі магутным жалезе.</>"
+ui_settings_fov:
+  belarusian: "Поле зроку"
+ui_settings_fov_description:
+  belarusian: "Поле зроку (FOV) — гэта вугал агляду камэры па гарызанталі.\nКаб пэрспэктыва не скажалася па краях экрана, значэньне трэба выбіраць паводле памеру экрана і адлегласьці да яго. Большы экран і меншая адлегласьць патрабуюць большага FOV, а меншы экран і большая адлегласьць — меншага."
+ui_settings_framegenerationdlss:
+  belarusian: "Рэжым генэрацыі кадраў"
+ui_settings_framegenerationdlss_description:
+  belarusian: "Генэрацыя кадраў стварае дадатковыя кадры паміж адмаляванымі, павялічваючы частату кадраў, каб гульня ішла плыўней.\nГэта асабліва карысна для дысплэяў з высокай частатой абнаўленьня: плыўнасьць расьце без дадатковай нагрузкі на відэакарту.\n\nГенэрацыі кадраў DLSS патрэбны ўключаны Nvidia Reflex, таму яна ўключыць Nvidia Reflex, а той, у сваю чаргу, адключыць VSync."
+ui_settings_framegenerationdlssmode_auto:
+  belarusian: "Аўтаматычна"
+ui_settings_framegenerationdlssmode_off:
+  belarusian: "Выкл."
+ui_settings_framegenerationdlssmode_on:
+  belarusian: "Заўсёды ўкл."
+ui_settings_framegenerationdlssmode_on2x:
+  belarusian: "2X"
+ui_settings_framegenerationdlssmode_on3x:
+  belarusian: "3X"
+ui_settings_framegenerationdlssmode_on4x:
+  belarusian: "4X"
+ui_settings_framegenerationdlssmode_on5x:
+  belarusian: "5X"
+ui_settings_framegenerationdlssmode_on6x:
+  belarusian: "6X"
+ui_settings_framegenerationfsr:
+  belarusian: "Генэрацыя кадраў"
+ui_settings_framegenerationfsr_description:
+  belarusian: "Генэрацыя кадраў стварае дадатковыя кадры паміж адмаляванымі, павялічваючы частату кадраў, каб гульня ішла плыўней.\nГэта асабліва карысна для дысплэяў з высокай частатой абнаўленьня: плыўнасьць расьце без дадатковай нагрузкі на відэакарту.\n\nNvidia Reflex несумяшчальны з генэрацыяй кадраў FSR, таму яна адключыць Nvidia Reflex."
+ui_settings_frameratelimit:
+  belarusian: "Ліміт частаты кадраў"
+ui_settings_frameratelimit_description:
+  belarusian: "Не дае частаце кадраў перавышаць зададзенае значэньне.\nГэта можа засьцерагчы відэакарту ад залішняй нагрузкі, якая выклікае перагрэў або хутчэй садзіць акумулятар на партатыўных прыладах."
+ui_settings_frameratelimit_unlimited:
+  belarusian: "Без абмежаваньня"
+ui_settings_game:
+  belarusian: "Гульня"
+ui_settings_gameplay:
+  belarusian: "Гульнявы працэс"
+ui_settings_gamma:
+  belarusian: "Гама"
+ui_settings_gamma_description:
+  belarusian: "Паказьнік ступені для гама-дэкадаваньня колераў.\nЗначэньне па змоўчаньні 2,2 адпавядае кадавальніку, але, у адрозьненьне ад налад карэкцыі колеру, гэтая налада ўплывае на ўвесь відарыс, і зь яе дапамогай можна выправіць занадта яркі або занадта цёмны дысплэй."
+ui_settings_globalilluminationquality:
+  belarusian: "Якасьць глябальнага асьвятленьня"
+ui_settings_globalilluminationquality_description:
+  belarusian: "Чым вышэйшае значэньне, тым рэалістычнейшае асьвятленьне, але тым большая нагрузка на сыстэму.\n\n<em>Улічы, што набор налад Alkimia Overdose можа працаваць толькі на вельмі магутным жалезе.</>"
+ui_settings_graphics:
+  belarusian: "Графіка"
+ui_settings_graphicsmode:
+  belarusian: "Графічны рэжым"
+ui_settings_graphicsmode_description:
+  belarusian: "Выбяры паміж рэжымамі прадукцыйнасьці і якасьці.\nРэжым прадукцыйнасьці аддае перавагу вышэйшай частаце кадраў, а рэжым якасьці — лепшаму выгляду."
+ui_settings_graphicsmode_performance:
+  belarusian: "Прадукцыйнасьць"
+ui_settings_graphicsmode_quality:
+  belarusian: "Якасьць"
+ui_settings_hdr:
+  belarusian: "HDR"
+ui_settings_hdr_description:
+  belarusian: "Калі ўключана, гульня паказвае выяву ў HDR — з шырэйшым дыяпазонам колераў і яркасьці."
+ui_settings_hud:
+  belarusian: "Даступнасьць"
+ui_settings_hudsection:
+  belarusian: "Інтэрфэйс"
+ui_settings_inputaction_callmount:
+  belarusian: "Паклікаць верхавога"
+ui_settings_inputaction_crouch:
+  belarusian: "Прысесьці (пераключыць)"
+ui_settings_inputaction_fly:
+  belarusian: "Ляцець"
+ui_settings_inputaction_hidequickslots:
+  belarusian: "Схаваць хуткія слоты"
+ui_settings_inputaction_interactprimary:
+  belarusian: "Дзеяньне"
+ui_settings_inputaction_interactsecondary:
+  belarusian: "Дзеяньне (дадатковае)"
+ui_settings_inputaction_jump:
+  belarusian: "Скокнуць"
+ui_settings_inputaction_locomotion_backwards:
+  belarusian: "Назад"
+ui_settings_inputaction_locomotion_forward:
+  belarusian: "Наперад"
+ui_settings_inputaction_locomotion_left:
+  belarusian: "Улева"
+ui_settings_inputaction_locomotion_right:
+  belarusian: "Управа"
+ui_settings_inputaction_openglossary:
+  belarusian: "Адкрыць даведнік"
+ui_settings_inputaction_openinventory:
+  belarusian: "Адкрыць інвэнтар"
+ui_settings_inputaction_openmap:
+  belarusian: "Адкрыць мапу"
+ui_settings_inputaction_openmenu:
+  belarusian: "Адкрыць мэню"
+ui_settings_inputaction_openquests:
+  belarusian: "Адкрыць заданьні"
+ui_settings_inputaction_openstats:
+  belarusian: "Адкрыць атрыбуты"
+ui_settings_inputaction_quickload:
+  belarusian: "Хуткая загрузка"
+ui_settings_inputaction_quicksave:
+  belarusian: "Хуткае захаваньне"
+ui_settings_inputaction_showquickslots:
+  belarusian: "Паказаць хуткія слоты"
+ui_settings_inputaction_sprint:
+  belarusian: "Бег (утрымліваць)"
+ui_settings_inputaction_walk:
+  belarusian: "Хада (пераключыць)"
+ui_settings_inputaction_winchleft:
+  belarusian: "Лябёдка ўлева"
+ui_settings_inputaction_winchright:
+  belarusian: "Лябёдка ўправа"
+ui_settings_interactionicons:
+  belarusian: "Значкі дзеяньняў"
+ui_settings_interactionicons_description:
+  belarusian: "Калі ўключана, паказваюцца значкі магчымых дзеяньняў."
+ui_settings_interactioninputhints:
+  belarusian: "Падказкі кнопак"
+ui_settings_interactioninputhints_description:
+  belarusian: "Калі ўключана, паказваецца падказка, якая кнопка пачынае дзеяньне."
+ui_settings_interactionnames:
+  belarusian: "Назвы аб’ектаў"
+ui_settings_interactionnames_description:
+  belarusian: "Калі ўключана, паказваюцца назвы аб’ектаў, зь якімі можна ўзаемадзейнічаць."
+ui_settings_interactionsection:
+  belarusian: "Узаемадзеяньне"
+ui_settings_inventorynotificationduration:
+  belarusian: "Паказ апавяшчэньняў пра рэчы"
+ui_settings_inventorynotificationduration_description:
+  belarusian: "Колькі сэкундаў на экране паказваюцца апавяшчэньні пра рэчы (напрыклад, атрыманая рэч або ўжыты ключ). Нуль сэкундаў фактычна адключае такія апавяшчэньні."
+ui_settings_invertedhcam:
+  belarusian: "Інвэрсія камэры па гарызанталі"
+ui_settings_invertedvcam:
+  belarusian: "Інвэрсія камэры па вэртыкалі"
+ui_settings_invertxaxis:
+  belarusian: "Інвэрсія восі X"
+ui_settings_invertyaxis:
+  belarusian: "Інвэрсія восі Y"
+ui_settings_landscapequality:
+  belarusian: "Якасьць ляндшафту"
+ui_settings_landscapequality_description:
+  belarusian: "Чым вышэйшае значэньне, тым больш дэталёвы ляндшафт, але тым большая нагрузка на сыстэму.\n\n<em>Улічы, што набор налад Alkimia Overdose можа працаваць толькі на вельмі магутным жалезе.</>"
+ui_settings_language_text:
+  belarusian: "Мова тэксту"
+ui_settings_language_voice:
+  belarusian: "Мова агучкі"
+ui_settings_latencysection:
+  belarusian: "Аптымізацыя затрымкі"
+ui_settings_leftsticksensitivity:
+  belarusian: "Адчувальнасьць левага стыка"
+ui_settings_mapping_collisionmessage:
+  belarusian: "Клявіша ўжо была прызначаная: {ActionName}{InputCategory}. Прызначэньні памяняныя месцамі."
+ui_settings_mappings:
+  belarusian: "Клявішы"
+ui_settings_mappings_aim:
+  belarusian: "Цэліцца"
+ui_settings_mappings_attackbottom:
+  belarusian: "Удар зьнізу"
+ui_settings_mappings_attackleft:
+  belarusian: "Удар зьлева"
+ui_settings_mappings_attackmelee1:
+  belarusian: "Атака 1"
+ui_settings_mappings_attackmelee2:
+  belarusian: "Атака 2"
+ui_settings_mappings_attackmelee3:
+  belarusian: "Атака 3"
+ui_settings_mappings_attackmelee4:
+  belarusian: "Атака 4"
+ui_settings_mappings_attackranged:
+  belarusian: "Падрыхтаваць/стрэліць"
+ui_settings_mappings_attackright:
+  belarusian: "Удар справа"
+ui_settings_mappings_attacktop:
+  belarusian: "Удар зьверху"
+ui_settings_mappings_block:
+  belarusian: "Блёк/парыраваньне"
+ui_settings_mappings_callmount:
+  belarusian: "Паклікаць верхавога"
+ui_settings_mappings_castspell:
+  belarusian: "Ужыць чары"
+ui_settings_mappings_changetarget:
+  belarusian: "Зьмяніць цэль"
+ui_settings_mappings_climbingdrop:
+  belarusian: "Саскочыць"
+ui_settings_mappings_dismount:
+  belarusian: "Зьлезьці"
+ui_settings_mappings_dodge:
+  belarusian: "Ухіл/кульбіт"
+ui_settings_mappings_flydown:
+  belarusian: "Сьнізіцца"
+ui_settings_mappings_flystart:
+  belarusian: "Узьляцець"
+ui_settings_mappings_flyup:
+  belarusian: "Падняцца"
+ui_settings_mappings_interact1:
+  belarusian: "Дзеяньне (асноўнае)"
+ui_settings_mappings_interact2:
+  belarusian: "Дзеяньне (дадатковае)"
+ui_settings_mappings_interaction:
+  belarusian: "Узаемадзеяньне"
+ui_settings_mappings_inventory:
+  belarusian: "Інвэнтар"
+ui_settings_mappings_jump:
+  belarusian: "Скокнуць"
+ui_settings_mappings_locktarget:
+  belarusian: "Захапіць цэль"
+ui_settings_mappings_management:
+  belarusian: "Кіраваньне"
+ui_settings_mappings_meleeweapon:
+  belarusian: "Зброя блізкага бою"
+ui_settings_mappings_menu:
+  belarusian: "Мэню"
+ui_settings_mappings_quests:
+  belarusian: "Заданьні"
+ui_settings_mappings_quickload:
+  belarusian: "Хуткая загрузка"
+ui_settings_mappings_quicksave:
+  belarusian: "Хуткае захаваньне"
+ui_settings_mappings_quickslot1:
+  belarusian: "Хуткі слот 1"
+ui_settings_mappings_quickslot2:
+  belarusian: "Хуткі слот 2"
+ui_settings_mappings_quickslot3:
+  belarusian: "Хуткі слот 3"
+ui_settings_mappings_quickslot4:
+  belarusian: "Хуткі слот 4"
+ui_settings_mappings_quickslot5:
+  belarusian: "Хуткі слот 5"
+ui_settings_mappings_quickslot6:
+  belarusian: "Хуткі слот 6"
+ui_settings_mappings_quickslot7:
+  belarusian: "Хуткі слот 7"
+ui_settings_mappings_quickslot8:
+  belarusian: "Хуткі слот 8"
+ui_settings_mappings_quickslots:
+  belarusian: "Хуткія слоты"
+ui_settings_mappings_rangedweapon:
+  belarusian: "Зброя далёкага бою"
+ui_settings_mappings_saving:
+  belarusian: "Захаваньне/загрузка"
+ui_settings_mappings_showquickslots:
+  belarusian: "Паказаць слоты"
+ui_settings_mappings_sprint:
+  belarusian: "Бег"
+ui_settings_mappings_stats:
+  belarusian: "Атрыбуты"
+ui_settings_mappings_swimdown:
+  belarusian: "Нырнуць"
+ui_settings_mappings_swimup:
+  belarusian: "Усплыць"
+ui_settings_mappings_throwitem:
+  belarusian: "Кінуць рэч"
+ui_settings_mappings_throwitem_description:
+  belarusian: "Кідае падрыхтаваную рэч.\nКаб падрыхтаваць рэч, націсьні клявішу яе хуткага слота, калі цэлісься."
+ui_settings_mappings_togglecrouch:
+  belarusian: "Прысесьці/устаць"
+ui_settings_mappings_togglewalk:
+  belarusian: "Хада/бег"
+ui_settings_mappings_traversalair:
+  belarusian: "Палёт"
+ui_settings_mappings_traversalland:
+  belarusian: "Рух"
+ui_settings_mappings_traversalriding:
+  belarusian: "Язда верхам"
+ui_settings_mappings_traversalwall:
+  belarusian: "Лазаньне"
+ui_settings_mappings_traversalwater:
+  belarusian: "Плаваньне"
+ui_settings_mappings_winchleft:
+  belarusian: "Лябёдка (улева)"
+ui_settings_mappings_winchright:
+  belarusian: "Лябёдка (управа)"
+ui_settings_mastervolume:
+  belarusian: "Агульная гучнасьць"
+ui_settings_mastervolume_description:
+  belarusian: "Агульная гучнасьць гульні па-над асобнымі наладамі гучнасьці."
+ui_settings_modalresolutionconfirmation:
+  belarusian: "Захаваць зьмены?"
+ui_settings_motionblurintensity:
+  belarusian: "Сіла размыцьця ў руху"
+ui_settings_motionblurintensity_description:
+  belarusian: "Інтэнсіўнасьць эфэкту размыцьця ў руху.\nЧым меншае значэньне, тым слабейшае размыцьцё пры хуткіх паваротах камэры."
+ui_settings_mouseretargettingsensibility:
+  belarusian: "Адчувальнасьць зьмены цэлі"
+ui_settings_mouseretargettingsensibility_description:
+  belarusian: "Адчувальнасьць мышы пры пераключэньні паміж цэлямі ў баі. Пастаў 0, каб адключыць."
+ui_settings_movementsensitivity:
+  belarusian: "Адчувальнасьць руху"
+ui_settings_musicvolume:
+  belarusian: "Гучнасьць музыкі"
+ui_settings_musicvolume_description:
+  belarusian: "Гучнасьць музыкі ў гульні."
+ui_settings_nvidiastreamlinereflex:
+  belarusian: "Nvidia Reflex"
+ui_settings_nvidiastreamlinereflex_description:
+  belarusian: "Зьмяншае затрымку ўводу, сынхранізуючы рэндэрынг працэсара і відэакарты. Гульня можа адгукацца хутчэй, але агульная прадукцыйнасьць можа зьнізіцца.\n\nГэтую наладу нельга зьмяніць, калі ўключаны генэратар кадраў, які патрабуе пэўнага стану; сама яна патрабуе адключанага VSync."
+ui_settings_nvidiastreamlinereflexboost:
+  belarusian: "Nvidia Reflex Boost"
+ui_settings_nvidiastreamlinereflexboost_description:
+  belarusian: "Перавызначае кіраваньне сілкаваньнем відэакарты, каб трымаць высокія частоты або хутчэй іх падымаць.\n\nГэта можа яшчэ больш зьменшыць затрымку, прыбраўшы паўзы на разгон, але можа выклікаць перагрэў або хутчэй садзіць акумулятар на партатыўных прыладах."
+ui_settings_objectsoutliner:
+  belarusian: "Контур аб’ектаў"
+ui_settings_objectsoutliner_description:
+  belarusian: "Калі ўключана, аб’екты ў гульнявым сьвеце абводзяцца контурам, каб іх было лягчэй заўважыць і ўзаемадзейнічаць зь імі."
+ui_settings_off:
+  belarusian: "Выкл."
+ui_settings_on:
+  belarusian: "Укл."
+ui_settings_overallquality:
+  belarusian: "Набор якасьці"
+ui_settings_overallquality_description:
+  belarusian: "Задае адразу ўсе налады якасьці, пералічаныя ніжэй.\nУвогуле, чым вышэйшая якасьць, тым большая нагрузка на сыстэму.\n\n<em>Улічы, што набор налад Alkimia Overdose можа працаваць толькі на вельмі магутным жалезе.</>"
+ui_settings_playerspeechbubble:
+  belarusian: "Воблачка з рэплікай героя"
+ui_settings_postprocessingquality:
+  belarusian: "Якасьць постапрацоўкі"
+ui_settings_postprocessingquality_description:
+  belarusian: "Чым вышэйшае значэньне, тым лепшыя эфэкты постапрацоўкі — размыцьцё ў руху, зьзяньне, глыбіня рэзкасьці і фонавае зацяненьне, — але тым большая нагрузка на сыстэму.\n\n<em>Улічы, што набор налад Alkimia Overdose можа працаваць толькі на вельмі магутным жалезе.</>"
+ui_settings_postprocesssection:
+  belarusian: "Постапрацоўка"
+ui_settings_quality_cinematic:
+  belarusian: "Alkimia Overdose (экспэрымэнтальная)"
+ui_settings_quality_custom:
+  belarusian: "Свае налады"
+ui_settings_quality_epic:
+  belarusian: "Gothic (вельмі высокая)"
+ui_settings_quality_high:
+  belarusian: "Высокая"
+ui_settings_quality_low:
+  belarusian: "Нізкая"
+ui_settings_quality_medium:
+  belarusian: "Сярэдняя"
+ui_settings_quality_recommended:
+  belarusian: "Рэкамэндаваная"
+ui_settings_qualitysection:
+  belarusian: "Якасьць рэндэрынгу"
+ui_settings_questnotificationduration:
+  belarusian: "Паказ апавяшчэньняў пра заданьні"
+ui_settings_questnotificationduration_description:
+  belarusian: "Колькі сэкундаў на экране паказваюцца апавяшчэньні пра сюжэт і дасьледаваньне (напрыклад, абнаўленьні заданьняў і мэтаў, даведніка і адкрыцьцё новых мясьцінаў).\nНуль сэкундаў фактычна адключае такія апавяшчэньні."
+ui_settings_reflectionquality:
+  belarusian: "Якасьць адлюстраваньняў"
+ui_settings_reflectionquality_description:
+  belarusian: "Чым вышэйшае значэньне, тым больш дэталёвыя адлюстраваньні, але тым большая нагрузка на сыстэму.\n\n<em>Улічы, што набор налад Alkimia Overdose можа працаваць толькі на вельмі магутным жалезе.</>"
+ui_settings_reset:
+  belarusian: "Скінуць"
+ui_settings_resolution:
+  belarusian: "Разрозьненьне"
+ui_settings_resolution_description:
+  belarusian: "Выбяры разрозьненьне, у якім паказваецца гульня.\nРазрозьненьні з такімі ж прапорцыямі, як у роднага разрозьненьня выбранага манітора, адпаведна пазначаныя."
+ui_settings_resolutionquality:
+  belarusian: "Якасьць разрозьненьня"
+ui_settings_restartrequired:
+  belarusian: "Каб зьмена ўступіла ў сілу, трэба перазапусьціць гульню!"
+ui_settings_rightsticksensitivity:
+  belarusian: "Адчувальнасьць правага стыка"
+ui_settings_screenraindroplets:
+  belarusian: "Кроплі дажджу на экране"
+ui_settings_sfxvolume:
+  belarusian: "Гучнасьць эфэктаў"
+ui_settings_sfxvolume_description:
+  belarusian: "Гучнасьць гукавых эфэктаў гульні."
+ui_settings_shadingquality:
+  belarusian: "Якасьць зацяненьня"
+ui_settings_shadingquality_description:
+  belarusian: "Чым вышэйшае значэньне, тым больш дэталёвыя валасы, футра і некаторыя асаблівыя ўласьцівасьці матэрыялаў, але тым большая нагрузка на сыстэму.\n\n<em>Улічы, што набор налад Alkimia Overdose можа працаваць толькі на вельмі магутным жалезе.</>"
+ui_settings_shadowquality:
+  belarusian: "Якасьць ценяў"
+ui_settings_shadowquality_description:
+  belarusian: "Чым вышэйшае значэньне, тым больш дэталёвыя цені, але тым большая нагрузка на сыстэму і відэапамяць.\n\n<em>Улічы, што набор налад Alkimia Overdose можа працаваць толькі на вельмі магутным жалезе.</>"
+ui_settings_sharetelemetrydata:
+  belarusian: "Дасылаць тэлемэтрыю"
+ui_settings_sharetelemetrydata_description:
+  belarusian: "Калі ўключана, распрацоўнікам дасылаюцца ананімныя тэлемэтрычныя даныя, каб палепшыць гульню."
+ui_settings_sharpeningintensity:
+  belarusian: "Сіла рэзкасьці"
+ui_settings_sharpeningintensity_description:
+  belarusian: "Інтэнсіўнасьць эфэкту глыбіні рэзкасьці, які ўжываецца, напрыклад, у дыялёгах. Чым меншае значэньне, тым слабей размываюцца аб’екты па-за фокусам."
+ui_settings_showhudbarnumbers:
+  belarusian: "Лічбы на шкалах"
+ui_settings_showhudbarnumbers_description:
+  belarusian: "Калі ўключана, шкалы стану (напрыклад, здароўя і маны) паказваюць бягучае і максымальнае значэньне лічбамі."
+ui_settings_showhudbars:
+  belarusian: "Паказ шкалаў"
+ui_settings_showhudbars_always:
+  belarusian: "Заўсёды"
+ui_settings_showhudbars_description:
+  belarusian: "Гэтая налада дазваляе выбраць, ці паказваць шкалы стану (напрыклад, здароўя і маны) ніколі, толькі калі яны патрэбныя, ці заўсёды."
+ui_settings_showhudbars_dynamic:
+  belarusian: "Калі трэба"
+ui_settings_showhudbars_never:
+  belarusian: "Ніколі"
+ui_settings_showprojectilecount:
+  belarusian: "Колькасьць боепрыпасаў"
+ui_settings_showprojectilecount_description:
+  belarusian: "Калі ўключана, побач з прыцэлам паказваецца, колькі засталося снарадаў (напрыклад, стрэлаў або болтаў) для экіпіраванай зброі далёкага бою."
+ui_settings_sound:
+  belarusian: "Гук"
+ui_settings_speechballoons:
+  belarusian: "Воблачкі з рэплікамі NPC"
+ui_settings_speechballoons_description:
+  belarusian: "Калі ўключана, над галовамі пэрсанажаў, якія гавораць не з табой, паказваюцца воблачкі з рэплікамі."
+ui_settings_subtitles:
+  belarusian: "Субтытры"
+ui_settings_subtitles_description:
+  belarusian: "Калі ўключана, у размовах з табой паказваюцца субтытры."
+ui_settings_subtitlesize_default:
+  belarusian: "Па змоўчаньні"
+ui_settings_subtitlesize_larger:
+  belarusian: "Большыя"
+ui_settings_subtitlestoggle:
+  belarusian: "Субтытры"
+ui_settings_subtitlestyle:
+  belarusian: "Памер субтытраў"
+ui_settings_subtitlestyle_description:
+  belarusian: "Выбяры памер субтытраў, каб было зручней чытаць."
+ui_settings_textlanguage:
+  belarusian: "Мова тэксту"
+ui_settings_textlanguage_description:
+  belarusian: "Мова тэксту гульні, у тым ліку субтытраў і элемэнтаў інтэрфэйсу. Аўтар перакладу: mashninski."
+ui_settings_textsection:
+  belarusian: "Тэкст"
+ui_settings_texturequality:
+  belarusian: "Якасьць тэкстураў"
+ui_settings_texturequality_description:
+  belarusian: "Чым вышэйшае значэньне, тым больш дэталёвыя тэкстуры, але тым больш патрэбна відэапамяці.\n\n<em>Улічы, што набор налад Alkimia Overdose можа працаваць толькі на вельмі магутным жалезе.</>"
+ui_settings_upscaler:
+  belarusian: "Апскейлер"
+ui_settings_upscaler_description:
+  belarusian: "Апскейлінг дазваляе адмалёўваць гульню ў меншым разрозьненьні дзеля прадукцыйнасьці, імкнучыся захаваць якасьць выявы, як у большым разрозьненьні."
+ui_settings_upscaler_off:
+  belarusian: "Выкл."
+ui_settings_upscalingquality:
+  belarusian: "Якасьць апскейлінгу"
+ui_settings_upscalingquality_auto:
+  belarusian: "Аўтаматычна"
+ui_settings_upscalingquality_balanced:
+  belarusian: "Балянс"
+ui_settings_upscalingquality_description:
+  belarusian: "Наладзь якасьць апскейлінгу, каб палепшыць прадукцыйнасьць або выгляд.\nВышэйшая якасьць можа патрабаваць большай магутнасьці."
+ui_settings_upscalingquality_native:
+  belarusian: "Родная"
+ui_settings_upscalingquality_performance:
+  belarusian: "Прадукцыйнасьць"
+ui_settings_upscalingquality_quality:
+  belarusian: "Якасьць"
+ui_settings_upscalingquality_ultraperformance:
+  belarusian: "Макс. прадукцыйнасьць"
+ui_settings_upscalingquality_ultraquality:
+  belarusian: "Макс. якасьць"
+ui_settings_upscalingquality_ultraqualityplus:
+  belarusian: "Макс. якасьць+"
+ui_settings_upscalingsection:
+  belarusian: "Часавы апскейлінг"
+ui_settings_vfxsection:
+  belarusian: "Візуальныя эфэкты"
+ui_settings_vibration:
+  belarusian: "Вібрацыя"
+ui_settings_vibration_description_pc:
+  belarusian: "Патрэбны кантролер"
+ui_settings_vibration_ps:
+  belarusian: "Вібрацыя"
+ui_settings_viewdistancequality:
+  belarusian: "Далёкасьць прамалёўкі"
+ui_settings_viewdistancequality_description:
+  belarusian: "Чым вышэйшае значэньне, тым з большай адлегласьці відаць аб’екты, але тым большая нагрузка на сыстэму.\n\n<em>Улічы, што набор налад Alkimia Overdose можа працаваць толькі на вельмі магутным жалезе.</>"
+ui_settings_voicevolume:
+  belarusian: "Гучнасьць галасоў"
+ui_settings_voicevolume_description:
+  belarusian: "Гучнасьць агучкі пэрсанажаў."
+ui_settings_volume_master:
+  belarusian: "Агульная гучнасьць"
+ui_settings_volume_music:
+  belarusian: "Музыка"
+ui_settings_volume_sound:
+  belarusian: "Гукавыя эфэкты"
+ui_settings_volume_voice:
+  belarusian: "Галасы"
+ui_settings_vsync:
+  belarusian: "VSync"
+ui_settings_vsync_description:
+  belarusian: "Калі ўключана, гульня сынхранізуе вывад кадраў з частатой абнаўленьня манітора, каб выява не разрывалася.\n\nНельга ўключыць, калі актыўны Nvidia Reflex."
+ui_settings_windquality:
+  belarusian: "Якасьць ветру"
+ui_settings_windquality_description:
+  belarusian: "Наладзь якасьць ветру, каб палепшыць прадукцыйнасьць або выгляд.\nВышэйшая якасьць можа патрабаваць большай магутнасьці."
+ui_settings_windquality_high:
+  belarusian: "Высокая"
+ui_settings_windquality_low:
+  belarusian: "Нізкая"
+ui_settingsrow_mappings_uncontrol:
+  belarusian: "Скасаваць «Кантроль»"
+ui_skill_craftingskills:
+  belarusian: "Рамесныя ўменьні"
+ui_skill_movementskills:
+  belarusian: "Уменьні руху"
+ui_skill_openlocks:
+  belarusian: "Узлом замкоў"
+ui_skill_pickpocketing:
+  belarusian: "Кішэнны крадзеж"
+ui_skill_specialskills:
+  belarusian: "Асаблівыя ўменьні"
+ui_sleep_waitingforpartner:
+  belarusian: "[ Трэба пачакаць напарніка ]"
+ui_sleependedmessage_strange_ch1_1:
+  belarusian: "Ты спаў неспакойна і бяз сноў."
+ui_sleependedmessage_strange_ch1_2:
+  belarusian: "Табе сьніліся тунэлі, якім не было канца."
+ui_sleependedmessage_strange_ch1_3:
+  belarusian: "Праз твае сны адгукаўся ціхі гул."
+ui_sleependedmessage_strange_ch1_4:
+  belarusian: "У сьне вада падымалася. Ты прачнуўся, перш чым яна цябе дасягнула."
+ui_sleependedmessage_strange_ch1_5:
+  belarusian: "Твае сны пахлі мокрым каменем і чымсьці старэйшым."
+ui_sleependedmessage_strange_ch2_1:
+  belarusian: "Табе сьнілася лесьвіца, што спускалася ў зямлю."
+ui_sleependedmessage_strange_ch2_2:
+  belarusian: "У тваім сьне чакалі мерцьвякі. Ланцугі трымалі іх нерухома."
+ui_sleependedmessage_strange_ch2_3:
+  belarusian: "У сьне табе ўсьміхнуўся сябар. Вочы ў яго былі чужыя."
+ui_sleependedmessage_strange_ch2_4:
+  belarusian: "Табе сьнілася, што нехта сочыць за табой зь цемры. Ён хацеў дапамагчы. І хацеў яшчэ чагосьці."
+ui_sleependedmessage_strange_ch2_5:
+  belarusian: "На краі твайго сну зьбіраліся цені. Яны ведалі тваё імя."
+ui_sleependedmessage_strange_ch3_1:
+  belarusian: "Табе сьнілася зялёнае сьвятло зьнізу."
+ui_sleependedmessage_strange_ch3_2:
+  belarusian: "Нешта старажытнае заўважыла цябе ў сьне."
+ui_sleependedmessage_strange_ch3_3:
+  belarusian: "На краі твайго сну зьбіраліся цені. Яны ведалі тваё імя."
+ui_sleependedmessage_strange_ch3_4:
+  belarusian: "Ня ты сьніў. Цябе сьніла нешта."
+ui_sleependedmessage_strange_ch3_5:
+  belarusian: "Голас у тваім сьне гаварыў бяз словаў."
+ui_sleependedmessage_strange_ch4_1:
+  belarusian: "Твае браты падымалі на цябе зброю. Яны ўсьміхаліся."
+ui_sleependedmessage_strange_ch4_2:
+  belarusian: "Табе сьнілася, што ты фігура на дошцы. Рука, што цябе перастаўляла, была ў чорным."
+ui_sleependedmessage_strange_ch4_3:
+  belarusian: "Табе сьніліся чорныя пёры, што шапталі таямніцы таму, хто стаіць над усім. Каралі, дэманы, багі. Ты."
+ui_sleependedmessage_strange_ch4_4:
+  belarusian: "Табе сьнілася пяць удараў сэрца пад зямлёй"
+ui_sleependedmessage_strange_ch4_5:
+  belarusian: "Табе сьніліся знаёмыя галасы, што клікалі цябе, але словы былі ня тыя."
+ui_sleependedmessage_strange_ch5_1:
+  belarusian: "Табе сьнілася, што ты прачнуўся ўнутры іншага сну. І яшчэ аднаго. І яшчэ."
+ui_sleependedmessage_strange_ch5_2:
+  belarusian: "У сьне ты ўбачыў пустэчу. Яна ўбачыла цябе ў адказ."
+ui_sleependedmessage_strange_ch5_3:
+  belarusian: "Ты тануў. Ты гарэў. Ты сыходзіў крывёй. Ты прачнуўся."
+ui_sleependedmessage_strange_ch5_4:
+  belarusian: "Табе сьнілася арэна зь ветру, пяску і старога каменю. Ты быў на ёй адзіным прызам."
+ui_sleependedmessage_strange_ch5_5:
+  belarusian: "У тваім сьне стаялі твае сябры. Яны цябе не пазналі."
+ui_sleependedmessage_strange_ch6_1:
+  belarusian: "Цішыня закрычала, і ты прачнуўся"
+ui_sleependedmessage_strange_ch6_2:
+  belarusian: "У сьне ты забіў сваіх сяброў. Яны падзякавалі табе за гэта."
+ui_sleependedmessage_strange_ch6_3:
+  belarusian: "Сон. Яў. Розьніца расплываецца."
+ui_sleependedmessage_strange_ch6_4:
+  belarusian: "Яно паказала табе вечнасьць. Ты адвёў вочы."
+ui_sleependedmessage_strange_ch6_5:
+  belarusian: "Прарок разьвёў рукі, дэманічныя крылы распасьцерліся."
+ui_sleependedmessage_survival_dehydration_1:
+  belarusian: "Так хочацца піць, што не засну. Трэба вады, і зараз жа."
+ui_sleependedmessage_survival_starving_1:
+  belarusian: "Занадта галодны, каб спаць. Трэба нешта зьесьці."
+ui_sleependedmessage_well_1:
+  belarusian: "Ты моцна спаў."
+ui_sleependedmessage_well_2:
+  belarusian: "Твой сон быў глыбокі і спакойны."
+ui_sleependedmessage_well_3:
+  belarusian: "Ты прачнуўся адпачылым."
+ui_sleependedmessage_well_4:
+  belarusian: "Мірны адпачынак."
+ui_sleependedmessage_well_5:
+  belarusian: "Ты добра выспаўся."
+ui_sleeprefusedmessage_survival_dehydration_1:
+  belarusian: "Не магу заснуць. Спачатку трэба вады."
+ui_sleeprefusedmessage_survival_starving_1:
+  belarusian: "Сон пачакае. Ежа — не."
+ui_stat_duration_measurement:
+  belarusian: "/с"
+ui_stat_duration_text:
+  belarusian: "с"
+ui_stat_initialmanacost_text:
+  belarusian: "Пачатковы кошт маны"
+ui_stat_level_measurement:
+  belarusian: "/узр."
+ui_stat_manacost_text:
+  belarusian: "Кошт маны"
+ui_stat_manaupkeep_text:
+  belarusian: "Кошт маны за зарад"
+ui_stat_totalvalue:
+  belarusian: "Усяго адноўлена"
+ui_stats_characterstats:
+  belarusian: "Атрыбуты"
+ui_stats_learningpoints:
+  belarusian: "Пункты навучаньня"
+ui_stats_learningpoints_letters:
+  belarusian: "ПН"
+ui_stats_level:
+  belarusian: "Узровень"
+ui_tabs_buy:
+  belarusian: "Купіць"
+ui_tabs_inventory:
+  belarusian: "Інвэнтар"
+ui_tabs_map:
+  belarusian: "Мапы"
+ui_tabs_quests:
+  belarusian: "Заданьні"
+ui_tabs_sell:
+  belarusian: "Прадаць"
+ui_tabs_stats:
+  belarusian: "Атрыбуты"
+ui_targetspell:
+  belarusian: "Чары на цэль"
+ui_text_ownstats:
+  belarusian: "Ёсьць"
+ui_trading_balance:
+  belarusian: "Вынік"
+ui_trading_myinventory:
+  belarusian: "Мае рэчы"
+ui_trading_playernotenoughore:
+  belarusian: "Табе не хапае руды"
+ui_trading_remove:
+  belarusian: "Прыбраць"
+ui_trading_sellbuy:
+  belarusian: "Дадаць у абмен"
+ui_trading_sellerinventory:
+  belarusian: "Рэчы гандляра"
+ui_trading_sellernotenoughore:
+  belarusian: "Гандляру не хапае руды"
+ui_trading_sellerore:
+  belarusian: "Гандляр:"
+ui_trading_tradecomplete:
+  belarusian: "Абмен скончаны"
+ui_trading_yourore:
+  belarusian: "Ты:"
+ui_waitendedmessage_survival_dehydration_1:
+  belarusian: "Больш не магу тут сядзець. Мне трэба вады."
+ui_waitendedmessage_survival_starving_1:
+  belarusian: "Хопіць чакаць. Я паміраю з голаду."
+ui_waitrefusedmessage_1:
+  belarusian: "Цяпер мне не да адпачынку."
+ui_waitrefusedmessage_survival_dehydration_1:
+  belarusian: "Цяпер не да адпачынку. Мне трэба вады."
+ui_waitrefusedmessage_survival_starving_1:
+  belarusian: "Мне трэба ежа, а не адпачынак."

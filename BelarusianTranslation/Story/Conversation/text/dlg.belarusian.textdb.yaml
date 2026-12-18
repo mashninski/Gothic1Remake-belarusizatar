@@ -1,0 +1,1555 @@
+# Беларускі пераклад (тарашкевіца) · dlg · v1.0 · аўтар перакладу: mashninski
+dia_baalkagan_trade_15_00:
+  belarusian: "Пакажы свае тавары."
+dia_baalkagan_whyhere_15_00:
+  belarusian: "Што цябе сюды прывяло?"
+dia_dexter_trade_15_00:
+  belarusian: "Пакажы, што ў цябе ёсьць."
+dia_lester_wannajoin_15_00:
+  belarusian: "Я хачу ўступіць у Брацтва."
+dia_mud_firstexit_verpiss_15_00:
+  belarusian: "Адвалі."
+dia_mud_getlost_15_00:
+  belarusian: "Адвалі."
+dia_roscoe_wannajoin_15_00:
+  belarusian: "Я хачу далучыцца да тваёй банды."
+dia_shrike_hello_07_01:
+  belarusian: "Адвалі."
+dia_tpl_1415_torwache_first_13_02:
+  belarusian: "Што цябе сюды прывяло?"
+dia_wedge_lehrer_pickpocket2_05_03:
+  belarusian: "Беражы сябе."
+dia_wolf_sellarmor_15_00:
+  belarusian: "Мне патрэбны лепшы дасьпех."
+grd_200_thorus_aufnahme_info_09_02:
+  belarusian: "Добра! Але спачатку некалькі рэчаў. Я кажу гэта кожнаму новаму і скажу толькі раз, дык слухай."
+grd_200_thorus_aufnahme_info_09_03:
+  belarusian: "Дагэтуль ты спрабаваў выбіцца сам. Гэта ў мінулым — мае хлопцы трымаюцца разам. Мы, стражнікі, ахоўваем рудных баронаў, руду, лягер і шахту."
+grd_200_thorus_aufnahme_info_09_04:
+  belarusian: "Капачы здабываюць самародкі, а мы пільнуем, каб іх ня зжэрлі паўзуны. Бароны таргуюцца з каралём, а мы ў гэты час прыкрываем ім дупы."
+grd_200_thorus_aufnahme_info_09_05:
+  belarusian: "Дзень і ноч мы ў шахце. Дзень і ноч мы ля брамаў лягера і пільнуем, каб людзі маглі спаць, не баючыся, што нехта пераража ім горла."
+grd_200_thorus_aufnahme_info_09_06:
+  belarusian: "Калі гэтая Калёнія толькі пачыналася, кожны з нас быў здабычай, але мы сябе паказалі. Я да таго, што мы халера як цяжка зарабілі гэтае жыцьцё."
+grd_200_thorus_aufnahme_info_09_07:
+  belarusian: "І таму перадусім я патрабую ад сваіх хлопцаў адной рэчы: каб яны трымаліся разам. Бо толькі так мы можам утрымаць увесь гэты гармідар."
+grd_200_thorus_aufnahme_info_09_08:
+  belarusian: "Толькі так мы можам выжыць."
+grd_200_thorus_aufnahme_info_09_09:
+  belarusian: "А з астатнім разьбярэсься па дарозе. Толькі будзь пільны і падстаўляй плячо, калі небясьпека або трэба нешта зрабіць."
+grd_200_thorus_aufnahme_info_09_10:
+  belarusian: "А цяпер хопіць балбатні: ідзі забяры свой дасьпех і меч у Стоўна."
+grd_200_thorus_aufnahme_info_09_11:
+  belarusian: "Знойдзеш яго ва Унутраным коле, у кузьні."
+grd_200_thorus_aufnahme_info_15_01:
+  belarusian: "Я хачу стаць стражнікам."
+grd_200_thorus_gardist_info_09_02:
+  belarusian: "Так. Тое, што ты зрабіў у шахце, паказала: у цябе ёсьць ня толькі адвага, але і сіла, і ўменьне, якіх мы шукаем у гэтым лягеры."
+grd_200_thorus_gardist_info_09_03:
+  belarusian: "Карацей кажучы, я прапаную табе стаць адным з нас — стражнікам."
+grd_200_thorus_gardist_info_09_04:
+  belarusian: "Табе трэба яшчэ крыху досьведу, але ня шмат. Вяртайся, калі набярэш, і тады пагаворым сур’ёзна."
+grd_200_thorus_gardist_info_09_05:
+  belarusian: "Што скажаш?"
+grd_200_thorus_gardist_info_15_01:
+  belarusian: "Ты казаў, што хочаш нешта абмеркаваць?"
+grd_200_thorus_nochwas_info_09_01:
+  belarusian: "А. І яшчэ адно."
+grd_200_thorus_nochwas_info_09_02:
+  belarusian: "Вітаю сярод стражнікаў."
+grd_200_thorus_teach_09_01:
+  belarusian: "Залежыць ад таго, чаму ты хочаш навучыцца. Я магу паказаць, як стаць мацнейшым і спрытнейшым."
+grd_200_thorus_wannabemage_info_09_02:
+  belarusian: "(сьмяецца) Ты кажаш так, быццам гэта гэтак жа проста, як стаць капачом."
+grd_200_thorus_wannabemage_info_15_01:
+  belarusian: "Я б лепей стаў магам."
+grd_200_thorus_zweihand2_info_09_02:
+  belarusian: "Хм. Так. Думаю, ты гатовы. Перш за ўсё зьмяні стойку. Трымай меч вэртыкальна, абедзьве рукі на дзяржальне. І блізка да цела."
+grd_200_thorus_zweihand2_info_09_04:
+  belarusian: "Гэта цудоўна трымае праціўніка на адлегласьці."
+grd_200_thorus_zweihand2_info_09_05:
+  belarusian: "І не сячы праціўнікаў, быццам дровы колеш. Цэль у слабыя месцы — і, можа, нанясеш цяжкі ўдар, які пашкодзіць куды мацней, чым звычайны."
+grd_200_thorus_zweihand2_info_09_06:
+  belarusian: "Як толькі трапіш — крутаніся і дай яшчэ адзін, нішчыўны, добра пастаўлены ўдар."
+grd_200_thorus_zweihand2_info_09_09:
+  belarusian: "Чаргаваньне атак і правільная пазыцыя. Вось ключы да перамогі."
+grd_201_jackal_welcome_info_07_01:
+  belarusian: "Ну-ну, глядзі, хто ўступіў у шэрагі. Нядрэнна, навічок. Зусім нядрэнна."
+grd_205_scorpio_banished_info_13_02:
+  belarusian: "Карацей. Зь мяне хопіць Гомэза, Крумкача і ўсёй гэтай сранай гісторыі з магамі. Не, ну забіваць магаў Інаса? Гэта ж самі напрошваюцца."
+grd_205_scorpio_banished_info_13_03:
+  belarusian: "На тваё шчасьце, перш чым даць дзёру, я прыхапіў са збройні добрай сталі. Кажы, калі нешта трэба."
+grd_205_scorpio_crossbow2_info_13_02:
+  belarusian: "А я з радасьцю дапамагу. За трыста самародкаў."
+grd_205_scorpio_crossbow_info_13_02:
+  belarusian: "Магу. Я найлепшы, халера, арбалетчык у Калёніі. Але давядзецца заплаціць…"
+grd_205_scorpio_crossbow_info_15_01:
+  belarusian: "Можаш мяне чаму-небудзь навучыць?"
+grd_205_scorpio_crossbow_ok_13_02:
+  belarusian: "Добра, адразу да справы."
+grd_205_scorpio_crossbow_ok_13_03:
+  belarusian: "Трымай красуню цьвёрда за пярэднюю частку і прыцісьні прыклад да пляча — тады прыцэл не зьбіецца."
+grd_205_scorpio_crossbow_ok_13_04:
+  belarusian: "Першыя пару дзён табе будзе здавацца, што плячо вось-вось адваліцца."
+grd_205_scorpio_crossbow_ok_13_05:
+  belarusian: "А праз які тыдзень яно стане цьвёрдае, як камень."
+grd_205_scorpio_crossbow_ok_13_06:
+  belarusian: "І дыхай. Гэта галоўнае. Спакойны, глыбокі выдых і ўдых — і ты трапіш у мэту."
+grd_205_scorpio_crossbow_ok_13_07:
+  belarusian: "Дзьвесьце самародкаў, дружа. Я тут не дабрачыннасьцю займаюся."
+grd_205_scorpio_heypc_info_13_01:
+  belarusian: "Гэй! Падыдзі на хвілінку, а? Не хвалюйся, я на тваім баку."
+grd_205_scorpio_trade_info_15_01:
+  belarusian: "Пакажы, што ў цябе ёсьць."
+grd_205_scorpio_welcome_info_13_01:
+  belarusian: "Дык ты цяпер адзін з нас, га? Добры выбар!"
+grd_208_cutter_welcome_info_08_01:
+  belarusian: "Добры выбар, дружа. Ты ў нас адразу прыжывесься."
+grd_211_skip_trade_info_15_01:
+  belarusian: "Мне б спатрэбілася сёе-тое."
+grd_211_skip_welcome_info_12_01:
+  belarusian: "Гэй, а ты шмат чаго дасягнуў, га? Асабліва як для таго, хто толькі што прыйшоў."
+grd_213_torwache_welcome_info_07_01:
+  belarusian: "Эй, чуў, ты цяпер адзін з нас? Хутка ты… нядрэнна."
+grd_214_torwache_nodusty_info_07_01:
+  belarusian: "Гэй, ты! Ты што, Дасьці вывесьці спрабуеш?"
+grd_214_torwache_nodusty_info_07_03:
+  belarusian: "Калі я з табой скончу, ты нічога ўжо хацець ня будзеш!"
+grd_214_torwache_nodusty_info_15_02:
+  belarusian: "Мы проста хацелі…"
+grd_214_torwache_seethorus_info_07_01:
+  belarusian: "Гэй, добра, што ты тут. Торус хоча цябе бачыць."
+grd_214_torwache_seethorus_info_07_03:
+  belarusian: "Ён сам скажа."
+grd_216_torwache_seethorus_info_13_01:
+  belarusian: "А, ты тут, добра. Торус хоча цябе бачыць."
+grd_216_torwache_seethorus_info_13_03:
+  belarusian: "Ён, пэўна, сам табе скажа."
+grd_219_stone_getstuff_info_06_02:
+  belarusian: "Дык Торус выдаў табе Чырвоны, га? Віншую."
+grd_219_stone_getstuff_info_06_03:
+  belarusian: "Яшчэ адзін кладзе галаву на плаху за Гомэза…"
+grd_219_stone_getstuff_info_06_04:
+  belarusian: "Ну, мне ўсё адно. Трымай гэты дасьпех і гэты меч. Вітаю сярод стражнікаў."
+grd_219_stone_getstuff_info_15_01:
+  belarusian: "Мне патрэбны дасьпех."
+grd_233_bloodwyn_welcome_info_08_01:
+  belarusian: "Дык ты цяпер адзін з нас! Малайчына — варце патрэбныя такія хлопцы, як ты."
+grd_255_fletcher_welcome_info_06_01:
+  belarusian: "Дык ты цяпер адзін з нас, га? Малайчына, хутка падняўся. Вітаю сярод стражнікаў!"
+grd_260_drake_crawler_okay_11_02:
+  belarusian: "Дзякуй. Ну, паглядзім… большасьць паўзуноў — у бакавых штрэках."
+grd_260_drake_crawler_okay_11_03:
+  belarusian: "Галоўнага ствала яны пазьбягаюць, дык пакуль ты тут — ты ў бясьпецы. Калі натрапіш на якога — уцякай."
+grd_260_drake_crawler_okay_11_04:
+  belarusian: "А калі давядзецца біцца, знайдзі кут, каб другі не напаў з засады."
+grd_260_drake_crawler_okay_11_06:
+  belarusian: "Жартуеш? Прыходзь, калі будзе."
+grd_260_drake_crawler_okay_15_01:
+  belarusian: "Вось тваё піва. Будзь здароў."
+grd_260_drake_gardeaufnahme_info_11_01:
+  belarusian: "Праўда, што ты лазіў у той чортаў штрэк з шахтавымі паўзунамі?"
+grd_260_drake_gardeaufnahme_info_11_02:
+  belarusian: "Ха! Ты мне падабаесься. Някепска."
+grd_260_drake_gefahr_info_11_02:
+  belarusian: "Ну, не пасьлізьніся. Вільгаць тут, унізе, — тая яшчэ сука."
+grd_260_drake_gefahr_info_11_03:
+  belarusian: "А так магу толькі паўтарыць: сьцеражыся паўзуноў. Ня далей як у мінулым месяцы яны зжэрлі Скіні, хлопца з нашага атрада."
+grd_260_drake_gefahr_info_11_05:
+  belarusian: "Мог бы, мусіць. Толькі вось у горле перасохла."
+grd_260_drake_gefahr_info_11_06:
+  belarusian: "Давай так: ты мне піва, а я табе раскажу, што хочаш."
+grd_260_drake_gefahr_info_15_01:
+  belarusian: "Ёсьць яшчэ якія-небудзь небясьпекі, пра якія мне варта ведаць?"
+grd_260_drake_gefahr_info_15_04:
+  belarusian: "Можаш расказаць больш пра паўзуноў?"
+grd_260_drake_ian_info_11_02:
+  belarusian: "На паўдарозе ўніз па галоўным ствале, каля склада."
+grd_260_drake_ian_info_11_03:
+  belarusian: "Але папярэджваю: не чакай, што ён будзе перад табой кланяцца і падлізвацца, бо цябе паслаў Торус ці Дыега."
+grd_260_drake_ian_info_11_04:
+  belarusian: "Гэта шахта Іяна, і тут ён усім камандуе."
+grd_260_drake_ian_info_11_05:
+  belarusian: "Пойдзеш супраць яго — пойдзеш супраць усіх нас."
+grd_260_drake_mine_info_11_02:
+  belarusian: "Ха, ведаю, мусіць. Ну, глядзі: вось гэтая пячора — галоўны ствол."
+grd_260_drake_mine_info_11_03:
+  belarusian: "Усё зьвязана памостамі, зьверху данізу. Хочаш быць цэлы — трымайся каля іх."
+grd_260_drake_mine_info_11_04:
+  belarusian: "Нязьведаных штрэкаў тут хапае, але яны кішаць, ну, «шахтавымі паўзунамі». Брыдкія вялікія казюркі, якія жаруць усё, што трапіцца на шляху."
+grd_260_drake_mine_info_15_01:
+  belarusian: "Можаш расказаць мне пра шахту?"
+grd_260_drake_mine_mehr_info_11_02:
+  belarusian: "Унізе, на самым дне. Можаш пагаварыць з Вайпэрам, нашым плавільшчыкам."
+grd_260_drake_mine_mehr_info_11_03:
+  belarusian: "Толькі каб бяз дурных думак. Калі хто ўбачыць, што ты цягнеш, адсякуць табе галаву без аніякага папярэджаньня."
+grd_260_drake_mine_mehr_info_15_01:
+  belarusian: "Дзе вы плавіце руду?"
+grd_261_brandick_aleph_info_06_02:
+  belarusian: "Ага. Цікава."
+grd_261_brandick_aleph_info_06_03:
+  belarusian: "А ведаеш, каго я ненавіджу нават больш за гультаёў? Стукачоў. Валі адсюль, мудак."
+grd_261_brandick_aleph_info_15_01:
+  belarusian: "А ты ведаў, што Алэф увесь дзень нічога ня робіць, калі ты за ім не наглядаеш?"
+grd_262_aaron_bluff_bad_09_02:
+  belarusian: "Нічога новага. Ідзі адсюль."
+grd_262_aaron_bluff_bad_15_01:
+  belarusian: "Ён сказаў, што надае табе па дупе за тое, што ты такі гультаяваты гад."
+grd_262_aaron_bluff_bandit_09_02:
+  belarusian: "Ай, конскае гаўно. Яны б ніколі не адважыліся."
+grd_262_aaron_bluff_bandit_15_01:
+  belarusian: "Кажуць, у шахце новалягерцы. Яны па тваю руду."
+grd_262_aaron_bluff_good_09_02:
+  belarusian: "Вось як? Ты б лепш ішоў ужо, навічок."
+grd_262_aaron_bluff_good_15_01:
+  belarusian: "Ён нешта казаў пра ўзнагароду за тваю верную службу?"
+grd_262_aaron_bluff_ian_15_01:
+  belarusian: "Мяне паслаў Іян. Ты яму патрэбны, зараз жа."
+grd_262_aaron_bluff_ore_09_04:
+  belarusian: "Ай, брахня. Валі адсюль."
+grd_262_aaron_bluff_ore_15_01:
+  belarusian: "Кажуць, капачы знайшлі здаравенны самародак руды."
+grd_262_aaron_bluff_ore_15_03:
+  belarusian: "Ён хоча, каб ты зірнуў."
+grd_262_aaron_bluff_ugly_09_02:
+  belarusian: "А, але — ну добра, ладна. Схаджу да яго."
+grd_262_aaron_bluff_ugly_15_01:
+  belarusian: "А чаго б ён мне казаў? Ідзі сам спытай."
+grd_262_aaron_chest_info_09_02:
+  belarusian: "Пільную, каб тыпы накшталт вунь таго Снайпса трымалі свае брудныя пальцы далей ад маёй скрыні."
+grd_262_aaron_chest_info_15_01:
+  belarusian: "Што ты тут робіш?"
+grd_263_asghan_lairfound_info_06_02:
+  belarusian: "Каралевы? Ты жартуеш."
+grd_263_asghan_lairfound_info_15_01:
+  belarusian: "У адрозьненьне ад каралевы паўзуноў."
+grd_263_asghan_nest_info_06_02:
+  belarusian: "Яшчэ адна прычына трымаць яго зачыненым."
+grd_263_asghan_nest_info_06_06:
+  belarusian: "Пакуль Іян ня скажа іначай, кожны валун тут застаецца там, дзе ляжыць. Зразумеў?"
+grd_263_asghan_nest_info_15_01:
+  belarusian: "Лестэр лічыць, што ў тым штрэку недзе гняздо шахтавых паўзуноў."
+grd_263_asghan_nest_info_15_05:
+  belarusian: "А што, калі нехта хоча ЗНАЙСЬЦІ тое гняздо?"
+grd_263_asghan_open_info_06_02:
+  belarusian: "Я ж табе сказаў, не без-"
+grd_263_asghan_open_info_06_04:
+  belarusian: "Хм… ну, добра. І як ты гэта зробіш? Я ня бачу тут ніводнага капача."
+grd_263_asghan_open_info_15_01:
+  belarusian: "Ты б лепш адышоў. Я зараз буду разьбіраць завал."
+grd_263_asghan_open_info_15_03:
+  belarusian: "«Усё будзе добра, Асган». Іян даў нам дазвол."
+grd_263_asghan_smalltalk_info_06_02:
+  belarusian: "А што? Прыгодаў захацелася?"
+grd_263_asghan_smalltalk_info_06_04:
+  belarusian: "Там, унізе, гэта можа быць вельмі шкодна для здароўя. Шахцёры абвалілі той штрэк яшчэ да Бар’ера. Старыя капачы кажуць, што за ім было да халеры шахтавых паўзуноў."
+grd_263_asghan_smalltalk_info_15_01:
+  belarusian: "А што там, за ім?"
+grd_264_gardist_gardeaufnahme_info_07_01:
+  belarusian: "Гэй, добра ты разабраўся з тым гняздом паўзуноў. Нам бы такі спатрэбіўся. Стражнікам, у сэнсе."
+grd_264_gardist_gardeaufnahme_info_07_02:
+  belarusian: "Ня думаю, што для Торуса аднаго гэтага хопіць, але калі так пойдзе і далей — можа, ён цябе і павысіць."
+grd_271_ulbert_angry_info_07_01:
+  belarusian: "Гэй, ты! Ты схлусіў! Ніякага банкету не было!"
+grd_271_ulbert_angry_info_15_02:
+  belarusian: "А, э-э… мусіць, я нешта пераблытаў. Бывай!"
+grd_271_ulbert_drink_info_07_02:
+  belarusian: "Хм… ну, добра, адзін глыток не зашкодзіць. Але ня думай сабе нічога!"
+grd_271_ulbert_drink_info_15_01:
+  belarusian: "Трымай. Будзь здароў."
+grd_271_ulbert_drunk_info_07_02:
+  belarusian: "Ай, проста скрыні з запасамі. Толькі ключ некуды зьнік…"
+grd_271_ulbert_drunk_info_07_04:
+  belarusian: "Ага. Іду ў заклад, гэта неяк Алэф наладзіў. Таму тыпу і на палец верыць нельга…"
+grd_271_ulbert_drunk_info_15_01:
+  belarusian: "Дык — што ты вартуеш?"
+grd_271_ulbert_drunk_info_15_03:
+  belarusian: "Зьнік?"
+grd_271_ulbert_key_info_15_01:
+  belarusian: "Што ты вартуеш?"
+grd_271_ulbert_lock_info_07_02:
+  belarusian: "Банкет? Але… чаму мне ніхто не сказаў? А, пайду вазьму сваю долю!"
+grd_271_ulbert_lock_info_15_01:
+  belarusian: "Мяне паслаў Іян. Там унізе ладзяць банкет і пытаюцца, дзе ты."
+grd_271_ulbert_trick_info_07_02:
+  belarusian: "Не твая- Пачакай. У цябе ёсьць выпіць?"
+grd_271_ulbert_trick_info_15_01:
+  belarusian: "Табе, мусіць, і піць хочацца — цэлы дзень тут стаяць…"
+grd_277_gardist_sittingork_info_06_02:
+  belarusian: "Што? А, гэты. Гэта наш палонны. Драбілка зламалася, дык зараз мы ня можам прымусіць яго працаваць."
+grd_277_gardist_sittingork_info_06_03:
+  belarusian: "Як толькі адрамантуем, прымусім яго адпрацаваць лішнія зьмены. Гад тут ня дзеля таго, каб яйцы сабе мацаць."
+grd_277_gardist_sittingork_info_15_01:
+  belarusian: "А што там з тым оркам?"
+grd_277_gardist_workingork_info_06_02:
+  belarusian: "А як жа. Трэба ж неяк трымаць усё на хаду…"
+grd_277_gardist_workingork_info_15_01:
+  belarusian: "А — вы ўжо адрамантавалі драбілку."
+gur_1200_yberion_earn_info_12_02:
+  belarusian: "Так, казаў. Хоць за тое, што ты для нас зрабіў, зямнымі багацьцямі не аддзячыш."
+gur_1200_yberion_earn_info_12_03:
+  belarusian: "Мабыць, і не. Вось, вазьмі — гэта талісман, які абароніць цябе ад агню."
+gur_1200_yberion_earn_info_15_01:
+  belarusian: "Ты казаў пра ўзнагароду."
+gur_1201_corkalom_bringweed_10_01:
+  belarusian: "Ды ну? А дзе астатнія снапы? Мне патрэбны ЎВЕСЬ ураджай!"
+gur_1201_corkalom_bringweed_10_02:
+  belarusian: "Добра. А цяпер ідзі."
+gur_1201_corkalom_bringweed_15_00:
+  belarusian: "Я прынёс табе дзённы ўраджай балотніку."
+gur_1201_corkalom_crawlerzangen_10_01:
+  belarusian: "Ну-ну, ды іх тут шмат. Так, вазьму."
+gur_1201_corkalom_crawlerzangen_10_02:
+  belarusian: "Так, гэта мне спатрэбіцца. Вось, гэтага за ўзнагароду хопіць."
+gur_1201_corkalom_crawlerzangen_10_03:
+  belarusian: "Што, гэта ўсё? Добра, вазьму. Вось, за твае ня надта вялікія намаганьні."
+gur_1201_corkalom_crawlerzangen_15_00:
+  belarusian: "У мяне для цябе яшчэ трохі жвалаў шахтавых паўзуноў. Спатрэбяцца?"
+gur_1201_corkalom_exit_10_02:
+  belarusian: "Не сьпяшайся."
+gur_1201_corkalom_exit_15_01:
+  belarusian: "Яшчэ пабачымся."
+gur_1201_corkalom_experimente_10_01:
+  belarusian: "Пра рэчы, якіх твой абмежаваны розум не зразумеў бы, нават калі б паспрабаваў. Не марнуй майго часу, хлопча."
+gur_1201_corkalom_experimente_15_00:
+  belarusian: "Дык гэтыя твае досьледы — пра што яны?"
+gur_1201_corkalom_joinpsi_10_02:
+  belarusian: "Далей…"
+gur_1201_corkalom_joinpsi_10_06:
+  belarusian: "Што яшчэ?"
+gur_1201_corkalom_joinpsi_10_08:
+  belarusian: "Добра, добра, хопіць. Калі за цябе стаіць столькі баалаў, ты ня можаш быць такім бескарысным, якім выглядаеш."
+gur_1201_corkalom_joinpsi_10_09:
+  belarusian: "Аднак перш чым я прыму цябе ў наша брацтва і дам табе шату, я хачу, каб ты адказаў на адно пытаньне."
+gur_1201_corkalom_joinpsi_10_11:
+  belarusian: "Добра. Першае: вазьмі гэты балотнік і занясі Гомэзу ў Стары лягер. Калі ягоныя галаварэзы не прапусьцяць цябе — скажы, што цябе прыслаў Калом."
+gur_1201_corkalom_joinpsi_10_14:
+  belarusian: "Другое: знайдзі майго вучня, Кэйна. Гэты гультай-дурань не зьявіўся сёньня раніцай."
+gur_1201_corkalom_joinpsi_15_00:
+  belarusian: "Думаю, я пераканаў баалаў."
+gur_1201_corkalom_joinpsi_15_01:
+  belarusian: "Баал Орун сказаў, што я годны слуга Сьпячага."
+gur_1201_corkalom_joinpsi_15_03:
+  belarusian: "Баал Кадар кажа, што ў мяне «прыроджаная схільнасьць» да магіі."
+gur_1201_corkalom_joinpsi_15_04:
+  belarusian: "Паводле Баала Наміба, я сапраўдны вернік."
+gur_1201_corkalom_joinpsi_15_05:
+  belarusian: "А яшчэ я дапамог Баалу Тыёну ўбачыць відзежу."
+gur_1201_corkalom_joinpsi_15_07:
+  belarusian: "Баал Тондрал таксама лічыць мяне годным. Я знайшоў яму новага навабранца."
+gur_1201_corkalom_joinpsi_15_10:
+  belarusian: "Я гатовы да тваіх заданьняў, настаўніку."
+gur_1201_corkalom_joinpsi_not_10_02:
+  belarusian: "Тады навошта ты марнуеш мой час? Вяртайся, калі пераканаеш прынамсі чатырох зь іх!"
+gur_1201_corkalom_joinpsi_not_15_01:
+  belarusian: "Гэта ўсё."
+gur_1201_corkalom_nest_info_10_02:
+  belarusian: "Я ад цябе нічога не ХАЧУ — хоча Ю’Бэрыён. І я ня ведаю, што можаш ТЫ, чаго ня могуць людзі Ангара."
+gur_1201_corkalom_nest_info_10_03:
+  belarusian: "Але калі табе так карціць памерці, можаш пайсьці да нашых храмоўнікаў у шахце. Ты ж ведаеш Лестэра? Ён таксама там, унізе."
+gur_1201_corkalom_recipe_10_01:
+  belarusian: "Ты жартуеш? Сонны сок — сьвяты эліксір, а ня нейкае пойла, каб гэтыя ёлупні прапівалі свае мазгі."
+gur_1201_corkalom_recipe_15_00:
+  belarusian: "Адзін гандляр са Старога лягера хоча рэцэпт таго «соннага соку», які ты робіш. Можна мне яго купіць?"
+gur_1201_corkalom_sache_ja_10_02:
+  belarusian: "Добра. Тады ты, мабыць, ужо ведаеш, што іхор зь іхніх жвалаў мы выкарыстоўваем для нашага «соннага соку»."
+gur_1201_corkalom_sache_nein_10_02:
+  belarusian: "Гэта небясьпечныя пачвары, якія хаваюцца ў пячорах і пажыраюць капачоў, што працуюць у шахтах."
+gur_1201_corkalom_sache_nein_10_03:
+  belarusian: "У іхніх жвалах ёсьць асаблівы іхор, зь якога мы варым зельле — эліксір, які адкрывае наш розум, каб мы маглі далучыцца да Сьпячага."
+gur_1201_corkalom_sache_nein_15_01:
+  belarusian: "Не сказаў бы."
+gur_1201_corkalom_vision_info_10_02:
+  belarusian: "На шчасьце, Сьпячы нядаўна паслаў мне відзежу і сказаў, дзе ўзяць іхор."
+gur_1201_corkalom_vision_info_10_06:
+  belarusian: "Ціха, дурань! Мы думаем, што ў Старой шахце ёсьць гняздо — і што там і ёсьць крыніца іхору."
+gur_1201_corkalom_vision_info_15_05:
+  belarusian: "Як зручна…"
+gur_1201_corkalom_wannajoin_10_02:
+  belarusian: "Рады за цябе. Тады, спадзяюся, ты ўжо ведаеш, што я занадта заняты, каб займацца кожным тупатварым ахвотнікам."
+gur_1201_corkalom_wannajoin_10_03:
+  belarusian: "Я давяраю меркаваньню іншых баалаў. Калі яны палічаць, што ты варты шаты паслушніка, вяртайся сюды — і не раней."
+gur_1201_corkalom_wannajoin_15_00:
+  belarusian: "Я чуў, ты вырашаеш, хто стане паслушнікам, а хто не."
+gur_1201_corkalom_wannajoin_15_01:
+  belarusian: "Я хачу ўступіць у Брацтва."
+gur_1202_corangar_sends_earn_info_08_02:
+  belarusian: "Пасьля ўсяго, што здарылася, ты пытаесься пра гэта? Добра, будзе табе руда. Вось — падрыхтуйся як сьлед."
+gur_1202_corangar_sends_earn_info_15_01:
+  belarusian: "Здаецца, справа небясьпечная. А што я з гэтага буду мець?"
+gur_1202_corangar_sends_info_08_02:
+  belarusian: "Ты тут. Добра. Я якраз зьбіраўся паслаць па цябе."
+gur_1202_corangar_sends_know_info_08_02:
+  belarusian: "Дзякуй. І вось, вазьмі гэты пярсьцёнак — гэта няшмат, але ў баі ён цябе абароніць."
+gur_1202_corangar_sends_know_info_15_01:
+  belarusian: "Я ўжо іду."
+gur_1202_corangar_where_info_08_02:
+  belarusian: "Крыху вышэй па схіле, каля вадаспаду. Ты ж ведаеш брата Таласа? Знайдзі яго на Храмавым пляцы — ён цябе туды правядзе."
+gur_1202_corangar_where_info_15_01:
+  belarusian: "Нагадай — дзе знайсьці аркскі могільнік?"
+gur_1204_baalnamib_armor_info_02_02:
+  belarusian: "Многім патрэбны. Але ты яшчэ не гатовы да цяжкай шаты паслушніка."
+gur_1204_baalnamib_armor_info_02_03:
+  belarusian: "Прабач, браце, з гэтай шатай я табе не дапамагу."
+gur_1204_baalnamib_armor_info_02_04:
+  belarusian: "Ну што ж. Гэты дасьпех ахоўвае тваё цела гэтак жа, як Сьпячы ахоўвае твой дух."
+gur_1204_baalnamib_armor_info_15_01:
+  belarusian: "Мне патрэбны лепшы дасьпех."
+gur_1208_baalcadar_firsttest_info_02_02:
+  belarusian: "Хм… добра, паспрабую."
+gur_1208_baalcadar_firsttest_info_02_03:
+  belarusian: "Многія могуць навучыцца разумець мову рун, але мала хто калі-небудзь па-сапраўднаму зразумее іхнюю магію."
+gur_1208_baalcadar_firsttest_info_15_01:
+  belarusian: "Я хачу вывучаць магію рун."
+gur_1208_baalcadar_kreis1_info_02_02:
+  belarusian: "Добра. Слухай уважліва:"
+gur_1208_baalcadar_kreis1_info_02_03:
+  belarusian: "Шмат гадоў таму Сьпячы паслаў няшчасным душам Калёніі відзежу."
+gur_1208_baalcadar_kreis1_info_02_04:
+  belarusian: "Але, на жаль, многія не пачулі ягонага покліку — так асьляпіла іх прага руды."
+gur_1208_baalcadar_kreis1_info_02_05:
+  belarusian: "Толькі Ю’Бэрыён і яшчэ некалькі пачулі яго — і гэта яны ўзяліся заснаваць Брацтва."
+gur_1208_baalcadar_kreis1_info_02_06:
+  belarusian: "У той момант, калі яны прынялі Сьпячага ў свае душы, ён і блаславіў іх Першым Колам нашай магіі. Ты таксама знойдзеш яго, калі пусьціш мудрасьць Сьпячага ў сваё сэрца."
+gur_1208_baalcadar_kreis2_info_02_02:
+  belarusian: "Тады слухай мае словы і прасьвятліся."
+gur_1208_baalcadar_kreis2_info_02_03:
+  belarusian: "Сьпячы прывёў Ю’Бэрыёна і ягоных верных вучняў у гэтае месца. Тут яны і пасяліліся."
+gur_1208_baalcadar_kreis2_info_02_04:
+  belarusian: "Яны працавалі без адпачынку — дні, тыдні, месяцы, — і паволі лягер рос, бо ўсё больш людзей ішло на покліч Сьпячага і далучалася да іх."
+gur_1208_baalcadar_kreis2_info_02_05:
+  belarusian: "І праз мэдытацыю і малітву імкнуліся яны зьліцца з розумам Сьпячага."
+gur_1208_baalcadar_kreis2_info_02_06:
+  belarusian: "Так нарадзілася Другое Кола."
+gur_1208_baalcadar_kreis3_info_02_02:
+  belarusian: "Тады слухай мае словы:"
+gur_1208_baalcadar_kreis3_info_02_03:
+  belarusian: "Відзежы Сьпячага рабіліся ўсё ясьнейшымі, але, на жаль, сабранай моцы розумаў Брацтва ўсё яшчэ не хапала для сапраўднага кантакту."
+gur_1208_baalcadar_kreis3_info_02_04:
+  belarusian: "Аднак адзін з гуру, альхімік, знайшоў спосаб: ён зварыў эліксір з іхору шахтавых паўзуноў — сонны сок, — які браты павінны былі піць перад малітвай. Менавіта гэта дазволіла іхнім розумам зьліцца."
+gur_1208_baalcadar_kreis3_info_02_05:
+  belarusian: "Узрадаваныя, паслушнікі рушылі ў іншыя лягеры шукаць новыя заблукалыя душы, якія прагнулі, каб іх прывялі да праўды Сьпячага, і якія ў сваю чаргу аддалі б сваю сілу волі закліку."
+gur_1208_baalcadar_kreis3_info_02_06:
+  belarusian: "Так нарадзілася Трэцяе Кола."
+gur_1208_baalcadar_kreis4_info_02_02:
+  belarusian: "Хай будзе так. Слухай мае словы: шмат часу мінула з таго дня, як Ю’Бэрыён заснаваў лягер, і шмат што зьмянілася."
+gur_1208_baalcadar_kreis4_info_02_03:
+  belarusian: "Наша вера мацнела. Карані яе глыбока ўвайшлі ў нашы душы, і мы несьлі слова, як і належыць нам."
+gur_1208_baalcadar_kreis4_info_02_04:
+  belarusian: "Але мы ніколі не забываліся пра сваё сапраўднае пакліканьне: выклікаць Сьпячага і прывесьці яго ў гэты няшчасны сьвет."
+gur_1208_baalcadar_kreis4_info_02_05:
+  belarusian: "Моц нашай веры, о браце, і ёсьць Чацьвёртае Кола."
+gur_1208_baalcadar_kreis4_info_02_06:
+  belarusian: "Вось і ўсё, што я ведаю пра нашу магію, — цяпер гэта ведаеш і ты. Ты быў выдатным вучнем."
+gur_1208_baalcadar_teach_info_02_02:
+  belarusian: "Ключ — моц твайго розуму."
+gur_1208_baalcadar_teach_info_15_01:
+  belarusian: "Я хачу павялічыць моц сваёй магіі."
+gur_1212_madcorkalom_talk2sc_10_01:
+  belarusian: "Ты прыйшоў скарыцца?"
+gur_1212_madcorkalom_talk2sc_10_05:
+  belarusian: "(хмыкае) Ды не. Але ў глыбіні душы я спадзяваўся, што ты возьмесься за розум."
+gur_1212_madcorkalom_talk2sc_10_06:
+  belarusian: "Але, можа, толькі таму, што мне падабалася думка, што такі цынічны прасьцяк, як ты, убачыць сьвятло Сьпячага."
+gvl_g1r_voice18_orcurshak_reactioncrimewisemove_2:
+  belarusian: "Хутка ты вучысься."
+gvl_g1r_voice23_addressgreetingsect_0:
+  belarusian: "Сьпячы, прачніся!"
+gvl_g1r_voice23_reactioncrimethiefokaytoo_0:
+  belarusian: "Добра, бяру."
+gvl_g1r_voice24_reactioncrimethiefokaytoo_0:
+  belarusian: "Добра, бяру."
+gvl_g1r_voice25_addressgreetingsect_0:
+  belarusian: "Сьпячы, прачніся!"
+gvl_g1r_voice29_addressgreetingsect_0:
+  belarusian: "Сьпячы, прачніся!"
+gvl_g1r_voice33_addressgreetingsect_0:
+  belarusian: "Сьпячы, прачніся!"
+gvl_g1r_voice37_addressgreetingsect_0:
+  belarusian: "Сьпячы, прачніся!"
+gvl_g1r_voice38_addressgreetingsect_0:
+  belarusian: "Сьпячы, прачніся!"
+gvl_g1r_voice38_reactioncrimethiefokaytoo_0:
+  belarusian: "Добра, бяру."
+gvl_g1r_voice46_addressgreetingsect_0:
+  belarusian: "Сьпячы, прачніся!"
+gvl_g1r_voice47_addressgreetingsect_0:
+  belarusian: "Сьпячы, прачніся!"
+gvl_g1r_voice62_lutter_reactioncrimethiefokaytoo_0:
+  belarusian: "Добра, бяру."
+gvl_g1r_voice64_vanlange_reactioncrimethiefokaytoo_0:
+  belarusian: "Добра, бяру."
+gvl_g1voicelester_conversationpassbyscnov_0:
+  belarusian: "Хай Сьпячы вядзе цябе."
+info_bloodwyn_payday_den_08_00:
+  belarusian: "Гэй, ты!"
+info_diego_exit_15_00:
+  belarusian: "Беражы сябе."
+info_exit_info_15_001:
+  belarusian: "Яшчэ пабачымся."
+info_mine_grd_13_daslager_15_00:
+  belarusian: "Што ты можаш расказаць пра паўзуноў?"
+info_roscoe_firstwarn_info_15_01:
+  belarusian: "Я хачу пабачыць Ларэса."
+kdf_401_damarok_heal_info_14_01:
+  belarusian: "Вітаю ў нашых шэрагах, браце. Калі калі-небудзь спатрэбіцца лячэньне — прыходзь да мяне."
+kdf_401_damarok_healinfo_info_14_02:
+  belarusian: "Цела зажывае, розум праясьняецца."
+kdf_401_damarok_healinfo_info_15_01:
+  belarusian: "Я паранены. Можаш мяне вылечыць?"
+kdf_401_damarok_welcome_info_14_01:
+  belarusian: "Хай агонь Інаса ахоўвае цябе!"
+kdf_402_corristo_aufnahme_info_14_01:
+  belarusian: "Браты Інаса. Мы сабраліся сёньня тут, каб прыняць у нашы шэрагі новую душу."
+kdf_402_corristo_explaincircles_info_14_02:
+  belarusian: "Вядома. Колы адлюстроўваюць тваю долю ў крыніцы магіі."
+kdf_402_corristo_explaincircles_info_14_03:
+  belarusian: "Яны азначаюць веды, здольнасьці і авалоданьне новымі чарамі."
+kdf_402_corristo_explaincircles_info_14_04:
+  belarusian: "Чары ўкладзеныя ў руны. Яны невычэрпныя, але памятай: чэрпаюць яны ТВАЮ энэргію."
+kdf_402_corristo_explaincircles_info_14_05:
+  belarusian: "І гэтае адзінства абудзіць у табе прагу чыстай магічнай моцы."
+kdf_402_corristo_explaincircles_info_14_06:
+  belarusian: "Гэта патрабуе шмат гадзін навукі і шмат досьведу, асабліва калі ты імкнесься да вышэйшых Колаў."
+kdf_402_corristo_explaincircles_info_14_08:
+  belarusian: "Але твае намаганьні ўзнагародзяцца значна магутнейшымі чарамі. А руны дазволяць табе чэрпаць магію кожнага з багоў."
+kdf_402_corristo_explaincircles_info_15_01:
+  belarusian: "Раскажы мне пра сутнасьць магічных Колаў."
+kdf_402_corristo_explainmage_info_14_02:
+  belarusian: "Гэта вялікі гонар і вялікая адказнасьць. Многія бачаць у нас манахаў з магіяй, што падлашчваюцца да каралёў і генэралаў, але мы не такія."
+kdf_402_corristo_explainmage_info_14_03:
+  belarusian: "Магія і палітыка — непазьбежныя часткі жыцьця мага, але наш сапраўдны абавязак — шырыць і бараніць Ягоную волю ў гэтым сьвеце — ад дня, калі мы даём прысягу, да дня нашай сьмерці."
+kdf_402_corristo_explainmage_info_14_04:
+  belarusian: "Прынамсі, так было ў вонкавым сьвеце. Тут жа наша жыцьцё зводзіцца пераважна да таго, каб цярпець гэтага бугая Гомэза. І дбаць, каб у гэтай Калёніі захоўвалася хоць нейкае падабенства парадку."
+kdf_402_corristo_explainmage_info_15_01:
+  belarusian: "Што значыць быць магам?"
+kdf_402_corristo_heavyarmor_info_14_03:
+  belarusian: "Няма самародкаў — няма ўрокаў. Прабач, дружа."
+kdf_402_corristo_heavyarmor_info_15_01:
+  belarusian: "Дзе мне ўзяць такую шату, як у цябе?"
+kdf_402_corristo_kreis1_info_14_03:
+  belarusian: "Падрыхтуйся, адкрый свой розум. Слухай і разумей:"
+kdf_402_corristo_kreis1_info_14_04:
+  belarusian: "Інас абраў чалавека і даў яму сьвятло."
+kdf_402_corristo_kreis1_info_14_05:
+  belarusian: "Як упершыню азарыла яно агідную ноч Бэліяра, так азорыць яно і твой розум."
+kdf_402_corristo_kreis1_info_14_06:
+  belarusian: "Як абраньнік Інаса, я магу надзяліць цябе часткай Ягонай моцы."
+kdf_402_corristo_kreis1_info_14_07:
+  belarusian: "Блаславеньне Інаса на твой розум, пасудзіну Ягоных сілаў."
+kdf_402_corristo_kreis2_info_14_03:
+  belarusian: "Агонь Інаса найярчэй гарыць толькі там, дзе цемра найчарнейшая."
+kdf_402_corristo_kreis2_info_14_05:
+  belarusian: "Толькі калі твой розум прыме сутнасьць усіх боскіх братоў, ты зможаш у поўнай меры карыстацца моццю Інаса."
+kdf_402_corristo_kreis2_info_14_06:
+  belarusian: "Сілы Інаса падуладныя табе. Ідзі ж і карыстайся імі."
+kdf_402_corristo_kreis3_info_14_02:
+  belarusian: "Ты больш не шукаеш ведаў. Ты маеш веды."
+kdf_402_corristo_kreis3_info_14_03:
+  belarusian: "Але памятай, што найкаштоўнейшыя ўрокі ты засвоіш там, дзе менш за ўсё чакаеш."
+kdf_402_corristo_kreis3_info_14_04:
+  belarusian: "І чалавек забіў зьвера, і той сышоў у валадарства Бэліяра."
+kdf_402_corristo_kreis3_info_14_05:
+  belarusian: "Ты ведаеш, як полымем Інаса абрынуць праведны гнеў на стварэньні Бэліяра."
+kdf_402_corristo_kreis3_info_14_06:
+  belarusian: "Але табе давядзецца пераўтварыць яго, каб парадак узяў верх над хаосам."
+kdf_402_corristo_kreis3_info_14_07:
+  belarusian: "Запальвай і спальвай іх. Ідзі і дзейнічай імем Інаса."
+kdf_402_corristo_kreis4_info_14_02:
+  belarusian: "Толькі той авалодае Коламі, хто ўцяміць, што ў ягонай уладзе магія ўсіх трох боскіх братоў."
+kdf_402_corristo_kreis4_info_14_03:
+  belarusian: "Напоўні буру Аданаса агнём Інаса. Узьнімі кулак Ягонай справядлівасьці, каб зьбіць ворагаў з ног. Наклікай сьмерць на нежыць."
+kdf_402_corristo_kreis4_info_14_04:
+  belarusian: "Калі ты калі-небудзь вагаўся — больш не вагайся вольна карыстацца сваёй магіяй."
+kdf_402_corristo_kreis4_info_14_05:
+  belarusian: "Але памятай, што найперш ты — слуга Інаса."
+kdf_402_corristo_mana_info_15_01:
+  belarusian: "Я хачу павялічыць ману. Можаш дапамагчы?"
+kdf_402_corristo_wannbekdf_info_14_04:
+  belarusian: "Ты яшчэ не гатовы. Можа, калі-небудзь."
+kdf_403_drago_rune_info_13_01:
+  belarusian: "Вось, вазьмі гэтую руну як дар Інаса. Хай яна добра служыць табе ў дарозе."
+kdf_405_torrez_book_info_04_01:
+  belarusian: "Вітаю ў нашым Коле, браце."
+kdf_405_torrez_book_info_04_02:
+  belarusian: "Веды — гэта сіла, дык заслужы іх."
+kdf_405_torrez_greet_info_04_02:
+  belarusian: "Дапытлівая душа — пахвальна. Я Торэс і, як бачыш, слуга Інаса. А яшчэ я прапаную магічныя рэчы выбраным пакупнікам."
+kdf_405_torrez_greet_info_15_01:
+  belarusian: "Дзякуй. Я проста азіраюся."
+kdf_405_torrez_sellbooks_info_15_01:
+  belarusian: "Я шукаю магічныя рэчы."
+kdw_600_saturas_gotolee_info_14_02:
+  belarusian: "Станеш, калі пагаворыш зь Лі. Растлумач яму, што і як, а потым вяртайся да мяне."
+kdw_600_saturas_gotolee_info_15_01:
+  belarusian: "Дык я цяпер найміт?"
+kdw_600_saturas_heavyarmor_info_14_02:
+  belarusian: "Можна — але пакуль рана. Гэта шаты вышэйшага мага Вады."
+kdw_600_saturas_heavyarmor_info_14_03:
+  belarusian: "Хм… так, ты гатовы яе насіць. Але не задарма. Вяртайся, калі будуць самародкі."
+kdw_600_saturas_heavyarmor_info_14_04:
+  belarusian: "Хм… ну што ж, ты даказаў, што варты. Трымай — хай ахоўвае цябе ад таго зла, зь якім табе яшчэ давядзецца сустрэцца."
+kdw_600_saturas_heavyarmor_info_15_01:
+  belarusian: "Можна мне такую шату, як у цябе?"
+kdw_600_saturas_hogeaufnahme_15_00:
+  belarusian: "Нэфарыюс сказаў, што я заслужыў шаты мага Вады."
+kdw_600_saturas_kreis1_info_14_02:
+  belarusian: "Там, дзе стаяў Аданас, былі і парадак, і хаос. І так было створана мора."
+kdw_600_saturas_kreis1_info_14_03:
+  belarusian: "Магію вады дае нам Аданас. Моц ягоная ўкладзеная ў нашы руны."
+kdw_600_saturas_kreis1_info_14_04:
+  belarusian: "Як і вада, магія Аданаса падатлівая. Ільдом можа яна раструшчыць тваіх ворагаў, ветрам — зьбіць іх з ног."
+kdw_600_saturas_kreis1_info_14_05:
+  belarusian: "І з кожным Колам магіі, якое ты пройдзеш, ты зможаш чэрпаць і з магіі Інаса і Бэліяра."
+kdw_600_saturas_kreis1_info_14_06:
+  belarusian: "Карыстайся ёю, каб усталёўваць парадак там, дзе пануе хаос, і сеяць хаос там, дзе парадак душыць."
+kdw_600_saturas_kreis1_info_14_07:
+  belarusian: "А цяпер ідзі і выпрабуй свае новыя веды на справе."
+kdw_600_saturas_kreis2_info_14_02:
+  belarusian: "Паглядзеў Аданас на сьвет. І задаволены быў тым, што паўстала. І радаваўся ён усім стварэньням аднолькава."
+kdw_600_saturas_kreis2_info_14_03:
+  belarusian: "Абраны Аданаса спазнае, што ўсё мусіць быць ураўнаважана."
+kdw_600_saturas_kreis2_info_14_04:
+  belarusian: "Ня кожны, на каго ты накіроўваеш чары, мусіць быць ворагам — і ня кожны ўдар па ворагу мусіць быць сьмяротным."
+kdw_600_saturas_kreis2_info_14_05:
+  belarusian: "Карыстайся гэтымі ведамі мудра."
+kdw_600_saturas_kreis3_info_14_02:
+  belarusian: "Аданас прабывае ў кожнай кроплі вады, у нешматлікіх студнях Варанта і ў вечных сьнягах Нордмара."
+kdw_600_saturas_kreis3_info_14_03:
+  belarusian: "Калі браты ягоныя зайшлі ў сварцы сваёй задалёка, наслаў ён паводку, што паглынула ўсё. З моцы той паводкі і паўстае ягоная магія."
+kdw_600_saturas_kreis3_info_14_04:
+  belarusian: "Але зьяўляюцца яны і ў іншых абліччах — ці нават безаблічна. Аднак увасабляюцца празь зьмену і ператварэньне."
+kdw_600_saturas_kreis3_info_14_05:
+  belarusian: "А цяпер ідзі і спазнай іхнюю моц."
+kdw_600_saturas_kreis4_info_14_02:
+  belarusian: "Аданас — бог раўнавагі. Ён — Шалі справядлівасьці."
+kdw_600_saturas_kreis4_info_14_03:
+  belarusian: "Але ён жа — і разбушаванае мора, вечная бура."
+kdw_600_saturas_kreis4_info_14_04:
+  belarusian: "Валодаючы часткай ягонай магіі, ты носіш у сабе і частку гэтай спрадвечнай буры."
+kdw_600_saturas_kreis4_info_14_05:
+  belarusian: "Калі апынесься ў воку буры з ворагаў — не вагайся паказаць ім гнеў Аданаса."
+kdw_600_saturas_kreis4_info_14_06:
+  belarusian: "Карыстайся ёю асьцярожна."
+kdw_600_saturas_kreis5_info_14_02:
+  belarusian: "Убачыўшы, што парадак і хаос няроўныя, загадаў Аданас Інасу пакінуць сьвету частку сваёй моцы. І так Інас і зрабіў."
+kdw_600_saturas_kreis5_info_14_03:
+  belarusian: "Аданасу падуладная моц зьмены. Але без парадку і хаосу, безь сьвятла і цемры ніякая зьмена паміж імі не магла б існаваць."
+kdw_600_saturas_kreis5_info_14_04:
+  belarusian: "Як ніводзін з боскіх братоў ня можа існаваць сам па сабе, так і чалавек ня можа."
+kdw_600_saturas_kreis5_info_14_05:
+  belarusian: "Ня можа без дапамогі багоў. Калі сам ты дасягаеш мала, то як абраны Аданаса ты нясеш у сабе моц зьмены."
+kdw_600_saturas_lesson_info_15_01:
+  belarusian: "Можаш навучыць мяне магічнаму мастацтву?"
+kdw_600_saturas_nomoreoc_info_14_02:
+  belarusian: "Хм. Дзіўна прымаць аднаго з былых людзей Гомэза…"
+kdw_600_saturas_nomoreoc_info_15_01:
+  belarusian: "Цяпер, калі Гомэз мяне выгнаў, — можна мне да вас?"
+kdw_600_saturas_timesup_info_14_00:
+  belarusian: "Вось ты дзе! Ты знайшоў Ксардаса?"
+kdw_600_saturas_timesup_info_14_02:
+  belarusian: "Тады чаго ты чакаеш? Ён патрэбны нам для рытуалу."
+kdw_600_saturas_timesup_info_14_06:
+  belarusian: "Як гэта?"
+kdw_600_saturas_timesup_info_14_08:
+  belarusian: "І ты проста… што, здаўся? Не разумею. Ты ж знайшоў камяні-фокусы!"
+kdw_600_saturas_timesup_info_14_10:
+  belarusian: "…Чаму?"
+kdw_600_saturas_timesup_info_15_05:
+  belarusian: "(схлусіць) Я яго не знайшоў."
+kdw_600_saturas_timesup_info_15_07:
+  belarusian: "Я ня змог прабіцца празь ягоных големаў."
+kdw_600_saturas_timesup_info_15_09:
+  belarusian: "Я яго знайшоў. Ваш плян не спрацуе."
+kdw_600_saturas_timesup_info_15_11:
+  belarusian: "Вы ня зможаце ўтрымаць столькі магіі адразу. А нават калі б і змаглі — нездарма ж тое закляцьце калісьці пайшло ня так."
+kdw_604_cronos_greet_info_08_02:
+  belarusian: "Блаславеньне Аданаса, дзіця. Так, я маг Вады. Мяне завуць Кронас, я — Захавальнік руды."
+kdw_604_cronos_greet_info_08_03:
+  belarusian: "А яшчэ дапамагаю іншым загартоўваць розум і гандлюю магічнымі рэчамі. Можа, хочаш паглядзець?"
+kdw_604_cronos_greet_info_15_01:
+  belarusian: "Ты ж адзін з магаў Вады, так? Чым ты тут займаесься?"
+kdw_604_cronos_mana_info_08_02:
+  belarusian: "Пахвальнае імкненьне. Паглядзім, што я магу зрабіць."
+kdw_604_cronos_sellstuff_info_15_01:
+  belarusian: "Што ў цябе ёсьць?"
+kdw_604_cronos_welcome_info_08_01:
+  belarusian: "Дык ты нарэшце адзін з нас… ты зрабіў правільны выбар. Вітаю, браце!"
+kdw_605_riordian_greet_info_14_02:
+  belarusian: "Я Рыярдыян, альхімік. Шукаеш зельлі?"
+kdw_605_riordian_greet_info_15_01:
+  belarusian: "Вітаю. Ты хто?"
+kdw_605_riordian_heal_info_14_01:
+  belarusian: "Калі паранены — прыходзь да мяне, мая магія дапаможа."
+kdw_605_riordian_healinfo_info_14_02:
+  belarusian: "Вядома. Стой спакойна. Словам маім заклікаю сілы лячэньня — хай загояць яны цела і душу гэтага чалавека!"
+kdw_605_riordian_healinfo_info_15_01:
+  belarusian: "Я паранены. Можаш мяне вылечыць?"
+kdw_605_riordian_trade_info_15_01:
+  belarusian: "Пакажы свае тавары."
+kdw_605_riordian_welcome_info_14_01:
+  belarusian: "Глядзіце, глядзіце, вось і наш новы брат. Вітаю ў Коле Вады!"
+nov_1300_talas_back_info_02_01:
+  belarusian: "Ты знайшоў яе, праўда?"
+nov_1300_talas_bridge_info_02_01:
+  belarusian: "Вунь — гэта той мост. Здаецца, далей унізе ёсьць пячора, мо там яны і хаваюцца."
+nov_1300_talas_bridge_info_02_03:
+  belarusian: "Гэй, тут жа крывамухі і цікуны! Ты ж ня хочаш, каб цябе адцягвалі, пакуль ты б’есься з тымі віскунамі?"
+nov_1300_talas_bridge_info_15_02:
+  belarusian: "І што гэта ўвогуле значыць?"
+nov_1300_talas_help_more_02_02:
+  belarusian: "Чортаў махляр… ну, добра, ладна. Трымай."
+nov_1300_talas_help_more_15_01:
+  belarusian: "Пяцьдзясят."
+nov_1300_talas_ready_info_02_02:
+  belarusian: "Ну? Кніга ў цябе?"
+nov_1300_talas_ur_info_02_02:
+  belarusian: "Гэй! Пачакай."
+nov_1301_caine_chest_info_13_02:
+  belarusian: "Хм…? А навошта табе?"
+nov_1301_caine_chest_info_15_01:
+  belarusian: "Ты ведаеш, дзе Калом трымае свае рэцэпты?"
+nov_1303_nyras_greet_info_03_00:
+  belarusian: "Ён… ён загаварыў да мяне."
+nov_1371_baalnetbek_again_info_03_02:
+  belarusian: "Ой, глядзі пад ногі! Не тапчы мае кветкі!"
+nov_1371_baalnetbek_again_info_15_01:
+  belarusian: "Гэй, як справы?"
+nov_1371_baalnetbek_crazy_info_03_02:
+  belarusian: "Я? Я гуру. ТОЙ САМЫ гуру балота. Баал Нэтбэк — вось як мяне завуць мае слугі."
+nov_1371_baalnetbek_crazy_info_03_04:
+  belarusian: "Тады ты, дружа мой, сьляпы! Мае слугі ўсюды — у дрэвах, у кветках, у грыбах! Яны сьмяюцца, яны скачуць, яны танчаць… о, паглядзі на іх! Ці ж яны не ЦУДОЎНЫЯ?"
+nov_1371_baalnetbek_crazy_info_03_06:
+  belarusian: "Не, не, пачакай! Ты мог бы мне дапамагчы, ведаеш? Ты мог бы дапамагчы мне ператварыць гэтае балота ў цудоўнае рознакаляровае поле кветак!"
+nov_1371_baalnetbek_crazy_info_15_03:
+  belarusian: "Я ня бачу ніякіх слугаў."
+nov_1371_baalnetbek_crazy_info_15_05:
+  belarusian: "…Я, мабыць, пайду."
+nov_1371_baalnetbek_crazy_info_15_07:
+  belarusian: "Выдатная думка. Ты пачынай, а я далучуся пазьней."
+nov_1371_baalnetbek_crazy_info_15_08:
+  belarusian: "Ня думаю, што гэты тып мне чым-небудзь дапаможа."
+org_801_lares_400ore_11_01:
+  belarusian: "Так-так, што гэта ў нас тут. Малайчына. Я гэта запомню."
+org_801_lares_400ore_15_00:
+  belarusian: "У мяне чатырыста самародкаў за балотнік Ісідры."
+org_801_lares_400ore_noore_11_00:
+  belarusian: "Лічыць — ня твой конік, га? Прыходзь, калі БУДЗЕ."
+org_801_lares_bringlist_11_01:
+  belarusian: "Ты — ты зьдзекуесься, ці што? Пакажы."
+org_801_lares_bringlist_11_04:
+  belarusian: "Ну, каб мяне аж да неба і назад! Сапраўдны. Малайчына, чалавеча. Пачакай хвілінку…"
+org_801_lares_bringlist_11_05:
+  belarusian: "Вось — я дапісаў сёе-тое. Занясі назад Дыегу і трымайся так, быццам нічога не было."
+org_801_lares_bringlist_15_00:
+  belarusian: "У мяне для цябе сёе-тое ёсьць. Сьпіс паставак Іяна са Старой шахты."
+org_801_lares_bringlistback_11_01:
+  belarusian: "Выдатна. Ён што-небудзь сказаў?"
+org_801_lares_bringlistback_15_00:
+  belarusian: "Я аддаў Дыегу сьпіс."
+org_801_lares_getkraut_11_01:
+  belarusian: "Хм. А ведаеш, можаш. У Баала Ісідры, аднаго з вар’ятаў, ёсьць вялікая куча балотніку. Самародкаў на чатырыста, ня менш, а то і болей."
+org_801_lares_getkraut_11_03:
+  belarusian: "Сапраўды? Шпаркі ты гад. Тады падумай, ці не аддаць нам тыя самародкі, што выручыў."
+org_801_lares_getkraut_11_04:
+  belarusian: "Гэта быў бы, ну, знак адданасьці. Я б такое запомніў."
+org_801_lares_getkraut_15_00:
+  belarusian: "А для ЦЯБЕ я магу што-небудзь зрабіць?"
+org_801_lares_getkraut_15_02:
+  belarusian: "Я ведаю, пра каго ты. Я ўжо забраў у яго траву і прадаў."
+org_801_lares_gotokalom_15_00:
+  belarusian: "Як заўсёды."
+org_801_lares_mordragsentme_11_01:
+  belarusian: "А, мая доля зь ягонай апошняй здабычы. Дай гляну. Хм… якасная работа. І ён хацеў, каб яго прынёс менавіта ты, га?"
+org_801_lares_mordragsentme_11_02:
+  belarusian: "Мабыць, так ён дае нам знаць, што ты нішто сабе. Узята пад увагу."
+org_801_lares_mordragsentme_15_00:
+  belarusian: "Мяне Мордраг прыслаў. Сказаў аддаць табе вось гэты пярсьцёнак."
+org_801_lares_reicht_15_00:
+  belarusian: "Ну, як? Выйдзе зь мяне бандыт?"
+org_801_lares_reicht_aufnahme_11_00:
+  belarusian: "Думаю, так."
+org_801_lares_reicht_aufnahme_11_01:
+  belarusian: "Амаль. Ёсьць яшчэ адна справа, якую я хачу табе даручыць. Так бы мовіць… асаблівае заданьне."
+org_801_lares_wannajoin_11_01:
+  belarusian: "Ты і кожны чортаў рысавод на тых палях."
+org_801_lares_wannajoin_15_00:
+  belarusian: "Я хачу далучыцца да тваёй банды."
+org_801_lares_wherelearn_info_11_02:
+  belarusian: "Гледзячы чаму. Я, напрыклад, магу дапамагчы табе стаць мацнейшым і спрытнейшым."
+org_801_lares_wherelearn_info_15_01:
+  belarusian: "Дзе тут можна чаму-небудзь навучыцца?"
+org_801_lares_youhere_11_00:
+  belarusian: "Як ты сюды трапіў? Дзе Роска?"
+org_801_lares_youhere_15_01:
+  belarusian: "Яму сёньня не хацелася нікога выпіхваць."
+org_804_organisator_greet_06_00:
+  belarusian: "Гэй! І куды гэта ты сабраўся?"
+org_804_organisator_perm_06_01:
+  belarusian: "Пытай Роску."
+org_804_organisator_perm_15_00:
+  belarusian: "Можна мне да Ларэса?"
+org_804_organisator_tolares_06_01:
+  belarusian: "Наўрад ці ён захоча марнаваць час на такога жаўтаротага, як ты."
+org_804_organisator_tolares_06_03:
+  belarusian: "Ха — яйцы ў цябе ёсьць, гэтага не адняць. Ну, паспрабуй — толькі не прыходзь да мяне плакацца, калі ён дасьць табе пад дупу."
+org_804_organisator_tolares_15_00:
+  belarusian: "Я хачу пабачыць Ларэса."
+org_804_organisator_tolares_15_02:
+  belarusian: "Нічога, я ўмею зацікавіць."
+org_804_organisator_wayto_06_01:
+  belarusian: "Ларэса. Важака нашай банды."
+org_804_organisator_wayto_15_00:
+  belarusian: "Што ты вартуеш?"
+org_818_ratford_morelocations_07_01:
+  belarusian: "Перш за ўсё: калі хочаш вандраваць — дастань сабе мапу. Яна дапаможа адрозьніць нармальную дарогу ад тупіка."
+org_818_ratford_morelocations_07_02:
+  belarusian: "А тупікоў у Калёніі хапае, і часта яны заводзяць туды, дзе водзяцца зьвяры, якія табе зусім не па зубах."
+org_818_ratford_morelocations_07_03:
+  belarusian: "І яшчэ, дзеля свайго ж дабра: трымайся далей ад старых руінаў. Іх тут процьма, і большасьць — старыя крэпасьці зь Першай аркскай вайны ці закінутыя аркскія хаціны."
+org_818_ratford_morelocations_07_04:
+  belarusian: "Ага, хоць яны пераважна сядзяць у сваім анкляве. Ну, дык вось я і кажу: абыходзь руіны, асабліва як сьцямнее."
+org_818_ratford_morelocations_07_05:
+  belarusian: "А, і яшчэ адно, таксама важнае: у лес, халера, ня лезь."
+org_818_ratford_morelocations_15_00:
+  belarusian: "Раскажы мне яшчэ пра мясьціны Калёніі."
+org_818_ratford_thanks_07_01:
+  belarusian: "Ды няма за што. Але ня думай, што тут усе такія прыязныя."
+org_818_ratford_thanks_07_02:
+  belarusian: "З такога навічка, як ты, багата ня здымеш, але тут ёсьць людзі, якія за сраную кірку зробяць зь цябе кашу зь мяснога жука."
+org_818_ratford_thanks_15_00:
+  belarusian: "Дзякуй за параду."
+org_818_ratford_thanks_15_04:
+  belarusian: "Буду мець на ўвазе."
+org_818_ratford_whatgame_07_01:
+  belarusian: "Пераважна на сьцярвятнікаў. Мяса на гэтых гадах шмат, і здабыча лёгкая. Калі ведаеш як."
+org_818_ratford_whatgame_07_03:
+  belarusian: "Спытай вось майго дружбана Дракса. Ён такія рэчы лепш тлумачыць."
+org_818_ratford_whatgame_15_00:
+  belarusian: "На якую дзічыну ты палюеш?"
+org_818_ratford_whatgame_15_02:
+  belarusian: "Гэта як?"
+org_818_ratford_whydangerous_07_01:
+  belarusian: "Зялёны, як трава, га? Ня ўсе мясьціны ў Калёніі аднолькавыя. Трэба глядзець, куды ідзеш."
+org_818_ratford_whydangerous_07_02:
+  belarusian: "Галоўныя дарогі паміж лягерамі пераважна бясьпечныя, але і там можна нарвацца на ваўкоў, а такі мямля, як ты, для іх лёгкая здабыча."
+org_818_ratford_whydangerous_07_03:
+  belarusian: "І так, менавіта такі ты зараз і ёсьць. Прынамсі, пакуль не разжывесься зброяй і дасьпехам."
+org_818_ratford_whydangerous_15_00:
+  belarusian: "А што такога небясьпечнага ў вашых паляўнічых угодзьдзях?"
+org_818_ratford_woequipment_07_01:
+  belarusian: "Ну, бліжэй за ўсё — Стары лягер. Проста ідзі па гэтай дарозе."
+org_818_ratford_woequipment_07_02:
+  belarusian: "Але ў нашым лягеры, Новым, усё можна дастаць нашмат выгадней. Калі ведаеш патрэбных людзей, вядома."
+org_818_ratford_woequipment_07_03:
+  belarusian: "Калі дабярэсься да Старога лягера — пытай Мордрага. Ён з нашых і дасьць табе добрую цану."
+org_818_ratford_woequipment_15_00:
+  belarusian: "Дзе мне знайсьці лепшы рыштунак?"
+org_818_ratford_wokarte_07_01:
+  belarusian: "Папытайся ў Старым лягеры. Здаецца, у іх ёсьць картограф."
+org_818_ratford_wokarte_07_02:
+  belarusian: "Гэй, можа, заадно нават сьцягнеш у яго якую мапу. Калі сьцягнеш — прыхапі і мне адну, добра?"
+org_818_ratford_wokarte_15_00:
+  belarusian: "Дзе можна знайсьці мапу?"
+org_818_ratford_wokarte_kaufen_07_01:
+  belarusian: "Чаму ж, можна. Калі ты ТАКІ тып…"
+org_818_ratford_wokarte_kaufen_15_00:
+  belarusian: "А купіць хіба нельга?"
+org_818_ratford_wokarte_stehlen_07_01:
+  belarusian: "Ха, вось гэта гад якраз па мне. Падумай, ці не далучыцца да нас у Новым лягеры! Калі раптам туды трапіш, пытай Ларэса, ён у нас галоўны. Калі ўразіш яго — можа, і возьме цябе ў нашу банду."
+org_818_ratford_wokarte_stehlen_15_00:
+  belarusian: "Прынясу, колькі змагу панесьці."
+org_818_ratford_wrongway_07_00:
+  belarusian: "Гэй, ты!"
+org_818_ratford_wrongway_07_02:
+  belarusian: "Ты ж навічок, так? Хачу цябе папярэдзіць. Пойдзеш далей гэтым шляхам — трапіш у нашы паляўнічыя ўгодзьдзі, а табе гэтага ня трэба."
+org_819_drax_creatures_06_01:
+  belarusian: "Ды шмат чаму — толькі адным півам тут не адбудзешся, заплаціць давядзецца куды болей."
+org_819_drax_creatures_06_02:
+  belarusian: "Магу паказаць, як зьдзіраць са зьвяроў шкуру ці выцягваць зубы і кіпцюры, не зламаўшы іх. Такое ў гэтых мясьцінах цяжка здабыць, таму і цэніцца дорага."
+org_819_drax_creatures_06_03:
+  belarusian: "Гандляры дадуць табе добрую цану."
+org_819_drax_creatures_15_00:
+  belarusian: "Чаму яшчэ ты можаш навучыць мяне ў паляваньні?"
+org_819_drax_creatures_fell_06_01:
+  belarusian: "Значыць так, перш за ўсё: шкуру здымаюць ад галавы да хваста. Як наб’еш руку — гэта проста, а шкуры добра прадаюцца."
+org_819_drax_creatures_fell_06_02:
+  belarusian: "Са шкураў ваўкоў і змрочнікаў выходзіць выдатная вопратка. Ці варта зьдзіраць шкуру зь мёртвага зьвера, пабачыш, як падыдзеш бліжэй і агледзіш яго."
+org_819_drax_creatures_fell_15_00:
+  belarusian: "Добра — навучы мяне зьдзіраць шкуру."
+org_819_drax_creatures_haut_06_01:
+  belarusian: "Ну, па-першае, рэптылій, чыя шкура чагосьці вартая, у Калёніі ня так і шмат."
+org_819_drax_creatures_haut_06_02:
+  belarusian: "Проста зрабі невялікі надрэз з абодвух бакоў — і шкура амаль сама зьлезе."
+org_819_drax_creatures_haut_15_00:
+  belarusian: "А рэптыліі? Як зь іх зьдзіраць шкуру?"
+org_819_drax_creatures_kein_erz_06_00:
+  belarusian: "Спачатку самародкі, навічок. Я ж казаў: у жыцьці нічога задарма няма."
+org_819_drax_creatures_kein_erz_06_01:
+  belarusian: "Спачатку самародкі, навічок. Як я казаў, у жыцьці нічога задарма няма."
+org_819_drax_creatures_kein_erz_06_02:
+  belarusian: "Спачатку самародкі, навічок. Як я казаў, у жыцьці нічога задарма няма."
+org_819_drax_creatures_kein_erz_06_03:
+  belarusian: "Спачатку самародкі, навічок. Як я казаў, у жыцьці нічога задарма няма."
+org_819_drax_creatures_keine_lp_06_00:
+  belarusian: "Прабач, жаўтароты, але табе яшчэ рана. Пазнаёмся лепей з гэтымі зьвяругамі, тады пабачым."
+org_819_drax_creatures_keine_lp_06_01:
+  belarusian: "Прабач, жаўтароты, але табе яшчэ рана. Пазнаёмся лепей з гэтымі зьвяругамі, тады пагаворым."
+org_819_drax_creatures_keine_lp_06_02:
+  belarusian: "Прабач, жаўтароты, але табе яшчэ рана. Пазнаёмся лепей з гэтымі зьвяругамі, тады пагаворым."
+org_819_drax_creatures_keine_lp_06_03:
+  belarusian: "Прабач, жаўтароты, але табе яшчэ рана. Пазнаёмся лепей з гэтымі зьвяругамі, тады пагаворым."
+org_819_drax_creatures_kralle_06_01:
+  belarusian: "Раз плюнуць, калі ведаеш сакрэт: кіпцюр, калі выломваеш, трэба гнуць наперад. Ніколі не назад і, што б ні было, НЕ цягнуць."
+org_819_drax_creatures_kralle_06_02:
+  belarusian: "Па кіпцюры лепш за ўсё паляваць на яшчарак. А якія вартыя таго, каб браць, а якія не, — сам убачыш."
+org_819_drax_creatures_kralle_15_00:
+  belarusian: "Добра — навучы мяне выцягваць кіпцюры."
+org_819_drax_creatures_prettymuch_06_01:
+  belarusian: "Можа быць. Але на гэтым можна зарабіць шмат самародкаў."
+org_819_drax_creatures_prettymuch_06_02:
+  belarusian: "Заб’еш зьвера, ня ведаючы, як яго разабраць, — і ўсё згніе, як тое сранае яблыка."
+org_819_drax_creatures_prettymuch_06_03:
+  belarusian: "А значыць, прапала цудоўная шкура, за якую ты мог бы ўзяць добрыя самародкі."
+org_819_drax_creatures_prettymuch_06_04:
+  belarusian: "Я на тваім месцы навучыўся б гэтаму як мага хутчэй."
+org_819_drax_creatures_prettymuch_15_00:
+  belarusian: "Шмат ты просіш самародкаў."
+org_819_drax_creatures_taughtall_06_00:
+  belarusian: "Я табе ўжо расказаў усё, што ведаю."
+org_819_drax_creatures_zahn_06_01:
+  belarusian: "Галоўнае — каб яны не зламаліся. Прыстаў нож да самай асновы зуба пасярэдзіне і асьцярожна выкалупні — проста."
+org_819_drax_creatures_zahn_06_02:
+  belarusian: "Добрыя зубы — у ваўкоў, кляцуноў і змрочнікаў."
+org_819_drax_creatures_zahn_15_00:
+  belarusian: "Як дабрацца да зубоў?"
+org_819_drax_hunthere_06_01:
+  belarusian: "Цікава, што мяне выдала. Чаго табе?"
+org_819_drax_hunthere_06_03:
+  belarusian: "Хм… Можна, мабыць. Але давядзецца заплаціць. У жыцьці нічога задарма няма."
+org_819_drax_hunthere_06_05:
+  belarusian: "Ну, для пачатку — піва. А там пабачым."
+org_819_drax_hunthere_15_00:
+  belarusian: "Ты тут палюеш — так?"
+org_819_drax_hunthere_15_02:
+  belarusian: "Дасі мне якую параду пра паляваньне?"
+org_819_drax_hunthere_15_04:
+  belarusian: "Хм, колькі?"
+org_819_drax_scavenger_06_01:
+  belarusian: "Добра. Калі натрапіш на зграю сьцярвятнікаў — так мы завём тых вялікіх птушак, — лепш выманьвай з чарады па адным гадзе і кладзі іх аднаго за адным."
+org_819_drax_scavenger_06_02:
+  belarusian: "Насамрэч гэта дзіцячая забаўка: ледзь падыдзеш дастаткова блізка — яны закрычаць і пачнуць тыцкаць у цябе дзюбай. Пачакай колькі ўдыхаў, і яны кінуцца на цябе — вядома, да таго часу зброя ў цябе мусіць быць напагатове."
+org_819_drax_scavenger_06_03:
+  belarusian: "Калі ты не разява і ўдарыш яго першым — бі, пакуль ня ляжа, і выйдзеш з бойкі без адной драпіны."
+org_819_drax_scavenger_06_04:
+  belarusian: "А вось калі ён ударыць першым… ну, проста не давай яму. Разумееш, пра што я?"
+org_819_drax_scavenger_15_00:
+  belarusian: "Добра, вось табе піва. А цяпер раскажы мне штосьці пра паляваньне."
+org_819_drax_scavenger_kein_bier_06_01:
+  belarusian: "Дык дастань — павер, так танна цябе больш ніхто вучыць ня будзе. І, э-э, самародкаў заадно прынясі."
+org_819_drax_scavenger_kein_bier_06_02:
+  belarusian: "Пра паляваньне я магу навучыць цябе шмат чаму, але за гэта давядзецца заплаціць."
+org_819_drax_scavenger_kein_bier_15_00:
+  belarusian: "Няма ў мяне з сабою піва."
+org_825_organisator_perm_07_01:
+  belarusian: "Пільную, каб ніхто з галаварэзаў Лі ці Гомэза не падышоў да Ларэса занадта блізка."
+org_826_hauab_gotonewcamp_15_00:
+  belarusian: "Адвалі."
+org_826_mordrag_atnewcamp_11_00:
+  belarusian: "Ну вось. Прыйшлі."
+org_826_mordrag_atnewcamp_11_01:
+  belarusian: "Ну, праходзь вунь праз тую браму — і ты ў Новым лягеры. Пагавары з Ларэсам і дай яму гэты пярсьцёнак. Ён зразумее, што гэта я цябе паслаў."
+org_826_mordrag_atnewcamp_11_02:
+  belarusian: "Інакш да яго цябе ня пусьцяць."
+org_826_mordrag_atnewcamp_11_03:
+  belarusian: "А, мабыць, пакручуся тут крыху. Самародкаў пакуль нагроб досыць, а ў Старым лягеры мне ўжо крышку гарачавата."
+org_826_mordrag_atnewcamp_11_04:
+  belarusian: "Захочаш калі куфлем перакуліць — шукай мяне ў карчме, гэта на востраве пасярод возера. Бывай."
+org_826_mordrag_atnewcamp_late_11_00:
+  belarusian: "Вось ты дзе. Я ўжо думаў, цябе змрочнік зжэр. Карацей, вось мы і тут."
+org_826_mordrag_courier_11_01:
+  belarusian: "А хоць бы і так?"
+org_826_mordrag_courier_11_03:
+  belarusian: "Ясна. Ну, у нас, кур’ераў магаў, ёсьць пячатка, якая адчыняе ўваход. Калі б ты быў адным з нас, мог бы таксама атрымаць."
+org_826_mordrag_courier_15_00:
+  belarusian: "Гэта праўда, што ты кур’ер магаў Вады?"
+org_826_mordrag_courier_15_02:
+  belarusian: "Я хацеў бы пагаварыць з магамі Агню, але не магу трапіць у замак."
+org_826_mordrag_fight_11_01:
+  belarusian: "Што-што?"
+org_826_mordrag_fight_15_00:
+  belarusian: "Гэты лягер замалы для нас дваіх."
+org_826_mordrag_gotonewcamp_11_01:
+  belarusian: "Ха! Я ведаў, што ты возьмесься за розум. Хадзі за мной."
+org_826_mordrag_gotonewcamp_15_00:
+  belarusian: "Завядзі мяне ў Новы лягер."
+org_826_mordrag_greet_11_00:
+  belarusian: "Гэй, навічок! Я Мордраг — запомні гэтае імя, бо ў мяне тавар па найлепшых цэнах."
+org_826_mordrag_joinnewcamp_11_01:
+  belarusian: "Ну, калі ты сур’ёзна, можам рушыць хоць зараз. Завяду цябе да Ларэса, ватажка нашай маленькай банды."
+org_826_mordrag_joinnewcamp_11_02:
+  belarusian: "А калі ты хутчэй хочаш наваліцца на мяне толькі таму, што табе загадаў нейкі сраны стражнік… што ж, паспрабуй."
+org_826_mordrag_joinnewcamp_15_00:
+  belarusian: "Скажам, я захацеў бы да вас далучыцца. Ты б мне дапамог?"
+org_826_mordrag_ncinfo_11_01:
+  belarusian: "А што тут казаць? Мы вольныя. Ніякія гуру ці рудныя бароны намі не камандуюць."
+org_826_mordrag_ncinfo_11_02:
+  belarusian: "У нас нават свая шахта ёсьць — толькі кароль ня бачыць ні халернага самародка з таго, што мы там здабываем."
+org_826_mordrag_ncinfo_11_04:
+  belarusian: "Ну, скажам так: нашы магі варажаць над маленькім плянам уцёкаў, і руда — частка гэтага пляну."
+org_826_mordrag_ncinfo_11_05:
+  belarusian: "Карацей, вось і ўвесь сказ: пакуль Гомэз са сваім кодлам сядзіць ды яйцы чухае, мы працуем дзеля сваёй волі."
+org_826_mordrag_ncinfo_15_00:
+  belarusian: "Раскажы мне што-небудзь пра Новы лягер."
+org_826_mordrag_ncinfo_15_03:
+  belarusian: "А на што вы яе пускаеце?"
+org_826_mordrag_problem_11_01:
+  belarusian: "У мяне?"
+org_826_mordrag_problem_11_03:
+  belarusian: "Дык чаму яны не пашлюць кагосьці гэтым заняцца?"
+org_826_mordrag_problem_11_05:
+  belarusian: "Ты? Не-е. Ты кемлівы хлопец. Пэўна ж, у цябе пляны большыя, чым стаць адным з Гомэзавых халуёў."
+org_826_mordrag_problem_11_06:
+  belarusian: "Калі падумаць, такі, як ты, нам у Новым лягеры спатрэбіўся б."
+org_826_mordrag_problem_15_00:
+  belarusian: "У цябе клопат."
+org_826_mordrag_problem_15_02:
+  belarusian: "Ага. Тут ёсьць людзі, якія хочуць, каб ты зьнік зь лягера."
+org_826_mordrag_problem_15_04:
+  belarusian: "Якраз гэтым я зараз і займаюся."
+org_826_mordrag_trade_15_00:
+  belarusian: "Пакажы тавар."
+org_843_sharky_fisk_info_10_03:
+  belarusian: "А ведаеш, і праўда ня супраць. Добра, перадай яму, што я зь ім зьвяжуся."
+org_843_sharky_fisk_info_15_00:
+  belarusian: "Фіск са Старога лягера шукае новага скупшчыка."
+org_843_sharky_fisk_info_15_02:
+  belarusian: "Я падумаў, ты ня супраць зарабіць крыху самародкаў збоку."
+org_843_sharky_greet_info_10_02:
+  belarusian: "Як калі. Хочаш нешта купіць?"
+org_843_sharky_greet_info_15_01:
+  belarusian: "Гэй, як справы?"
+org_843_sharky_trade_info_15_01:
+  belarusian: "Шукаю новы рыштунак."
+org_855_wolf_sellbow_info_09_02:
+  belarusian: "У мяне. Калі самародкаў хопіць — зраблю табе, які хочаш."
+org_855_wolf_sellbow_info_15_01:
+  belarusian: "Дзе тут можна дастаць лук?"
+org_855_wolf_trade_09_01:
+  belarusian: "Не, тады б я збанкрутаваў. Я яшчэ скупляю шкуры зьвяроў. Калі маеш — нясі, дам добрую цану."
+org_855_wolf_trade_15_00:
+  belarusian: "Ты гандлюеш толькі дасьпехамі?"
+org_855_wolf_trainoffer_info_09_02:
+  belarusian: "Вядома. Але задарма не — чалавеку трэба есьці, разумееш?"
+org_855_wolf_trainoffer_info_09_04:
+  belarusian: "Пяцьдзясят самародкаў за ўрок. Без таргоў."
+org_855_wolf_trainoffer_info_15_01:
+  belarusian: "Ты ж лучнік, так? Можаш навучыць мяне сёе-чаму?"
+org_855_wolf_wherehunter_09_01:
+  belarusian: "Ну, перш за ўсё трэба ўмець зьдзіраць шкуру. Эйдан, адзін з нашых, мае стаянку па дарозе да Старога лягера — ён можа цябе навучыць."
+org_855_wolf_wherehunter_09_02:
+  belarusian: "Альбо Рэтфард з Драксам — яны звычайна швэндаюцца на поўнач ад Старога лягера, каля Зоны абмену."
+org_855_wolf_wherehunter_15_00:
+  belarusian: "Як мне здабываць шкуры?"
+org_859_aidan_creatures_13_01:
+  belarusian: "Ну, калі ёсьць руда, магу і навучыць."
+org_859_aidan_creatures_15_00:
+  belarusian: "Я хачу навучыцца як сьлед разьбіраць здабычу."
+org_859_aidan_creatures_fell_13_01:
+  belarusian: "Галоўнае — пачынай сьпераду і рухайся назад. Як наб’еш руку, будзе лёгка. За шкуры добра плацяць самародкамі."
+org_859_aidan_creatures_fell_13_02:
+  belarusian: "Найлепшыя шкуры — са змрочнікаў і ваўкоў: самае тое для любога дасьпеха."
+org_859_aidan_creatures_fell_15_00:
+  belarusian: "Як зьдзіраць шкуру?"
+org_859_aidan_creatures_haut_13_01:
+  belarusian: "Ну, па-першае, ня так ужо іх і многа — тых, зь якіх варта зьдзіраць шкуру."
+org_859_aidan_creatures_haut_13_02:
+  belarusian: "Зрабі надрэз з абодвух бакоў — і яна амаль сама сыдзе."
+org_859_aidan_creatures_haut_15_00:
+  belarusian: "А як зьдзіраць шкуру з рэптылій?"
+org_859_aidan_creatures_kein_erz_13_00:
+  belarusian: "Я ж казаў, мае ўрокі каштуюць грошай. Прынясі самародкаў, тады й пагаворым."
+org_859_aidan_creatures_kralle_13_01:
+  belarusian: "А, гэта раз плюнуць: бярэш абцугі, хапаеш кіпцюр — і выламваеш. Толькі не цягні яго занадта далёка назад, а то зламаеш."
+org_859_aidan_creatures_kralle_13_02:
+  belarusian: "Найлепшыя кіпцюры — у яшчарак, напрыклад у цікуноў. Як заб’еш такога, проста паглядзі на лапы — ці варта браць кіпцюры."
+org_859_aidan_creatures_kralle_15_00:
+  belarusian: "Навучы мяне выцягваць кіпцюры."
+org_859_aidan_creatures_taughtall_13_00:
+  belarusian: "Ты ўжо ўсё ўмееш — больш мне цябе няма чаму вучыць."
+org_859_aidan_creatures_zahn_13_01:
+  belarusian: "Глядзі, найчасьцейшая памылка навічкоў — прыкласьці занадта шмат сілы і зламаць зубы. Але гэтага лёгка пазьбегнуць: проста стаў кончык нажа ля самага кораня зуба і падважвай акуратна, памаленьку."
+org_859_aidan_creatures_zahn_13_02:
+  belarusian: "Найлепш плацяць за зубы ваўкоў, змрочнікаў і кляцуноў."
+org_859_aidan_creatures_zahn_15_00:
+  belarusian: "Як дабрацца да зубоў?"
+org_861_killian_getlost_info_13_00:
+  belarusian: "Ох, валі адсюль."
+org_862_jacko_banditencamp_06_01:
+  belarusian: "Ага… на валасок ад сьмерці былі. Тыя вар’яты пасеклі б нас на кавалкі."
+org_862_jacko_banditencamp_15_00:
+  belarusian: "Дык вось куды ты ўцёк."
+org_862_jacko_goaway_info_06_00:
+  belarusian: "Якога Бэліяра ты тут робіш?"
+org_862_jacko_guard_angriff_info_06_01:
+  belarusian: "…Вунь як. Хлопцы! Дапамажыце мне тут, га?"
+org_862_jacko_guard_angriff_info_15_00:
+  belarusian: "Я проста падумаў, што магу і сам вас прыкончыць."
+org_862_jacko_guard_info_06_00:
+  belarusian: "Глядзі-ка, нехта заблукаў."
+org_862_jacko_guard_info_06_02:
+  belarusian: "І? Табе што да таго?"
+org_862_jacko_guard_info_15_01:
+  belarusian: "Кор Калом ведае пра вашу маленькую справу."
+org_862_jacko_guard_infowert_info_06_01:
+  belarusian: "А, дык вось пра што гаворка. Ну добра — рука руку мые. На, гэтага мусіць хапіць, га?"
+org_862_jacko_guard_infowert_info_06_02:
+  belarusian: "Мы зараз зьбіраем манаткі… і табе таксама лепш адсюль зьнікнуць."
+org_862_jacko_guard_infowert_info_15_00:
+  belarusian: "Я проста падумаў, што ты будзеш удзячны за папярэджаньне."
+org_862_jacko_guard_templer_info_06_01:
+  belarusian: "(хмыкае) Брахня."
+org_862_jacko_guard_templer_info_06_03:
+  belarusian: "…Халера. Хлопцы! Трэба ўцякаць!"
+org_862_jacko_guard_templer_info_15_00:
+  belarusian: "Я проста прыйшоў папярэдзіць. Калом паслаў пяць храмоўнікаў, каб з вамі разабрацца."
+org_862_jacko_guard_templer_info_15_02:
+  belarusian: "Яны будуць тут з хвіліны на хвіліну."
+sld_700_lee_becomesld_info_08_01:
+  belarusian: "Хм… Я чуў пра тваю выхадку ў Старой шахце — каралева паўзуноў і ўсё такое."
+sld_700_lee_becomesld_info_08_02:
+  belarusian: "Усё яшчэ не разумею, навошта ты дапамагаеш вар’ятам, але гэта прынамсі даказвае, што з клінком ты абыходзіцца ўмееш."
+sld_700_lee_becomesldnow_freedom_08_02:
+  belarusian: "Так і ёсьць. Вітаю ў атрадзе, НАЙМІЦЕ."
+sld_700_lee_becomesldnow_freedom_15_01:
+  belarusian: "Бо ваш лягер — мой найлепшы шанец выбрацца адсюль."
+sld_700_lee_becomesldnow_info_08_03:
+  belarusian: "Толькі адно пытаньне. Чаму? Чаму ты тады далучыўся да нас, а не да Старога лягера ці Брацтва?"
+sld_700_lee_becomesldnow_justbecause_08_02:
+  belarusian: "Зразумела. Ну што ж. Вітаю ў атрадзе, НАЙМІЦЕ."
+sld_700_lee_becomesldnow_justbecause_15_01:
+  belarusian: "Шчыра кажучы, так проста выйшла."
+sld_700_lee_becomesldnow_noother_08_02:
+  belarusian: "Лепш і ня скажаш."
+sld_700_lee_becomesldnow_noother_15_01:
+  belarusian: "У іншых лягерах — адны ідыёты."
+sld_700_lee_changeside_info_08_02:
+  belarusian: "І, на шчасьце, ты, Горн і Корд ужо зрабілі так, што яны за гэта заплацілі."
+sld_700_lee_changeside_info_08_03:
+  belarusian: "Не, не «вось так проста». Ты што, сапраўды думаеш, што мы не сачылі за табой з той хвіліны, як ты ступіў у той лягер?"
+sld_700_lee_changeside_info_08_04:
+  belarusian: "Але ўсё ж. Ты дапамог з камянямі-фокусамі, Гомэз хацеў тваёй сьмерці, а Горн кажа, што ты добры чалавек — для мяне гэтага дастаткова."
+sld_700_lee_changeside_info_15_01:
+  belarusian: "Я ня ведаў пра напад."
+sld_700_lee_damnpast_info_08_02:
+  belarusian: "Хто… а. Прывітаньне."
+sld_700_lee_damnpast_info_08_09:
+  belarusian: "Трымай. Вып’ем. Я частую."
+sld_709_cord_train_info_15_00:
+  belarusian: "Я хачу стаць лепшым байцом."
+sld_709_cord_trainagain_info_15_01:
+  belarusian: "Можаш навучыць мяне больш складаным баявым прыёмам?"
+sld_709_cord_trainoffer_info_14_02:
+  belarusian: "Калі гэта ты так пытаесься, ці магу я цябе навучыць, — магу. Трыццаць самародкаў за ўрок."
+sld_709_cord_trainoffer_info_15_01:
+  belarusian: "Ты ж добра валодаеш аднаручнай зброяй, так?"
+sld_728_jarvis_aufnahmesoldier_info_08_01:
+  belarusian: "Гэй, чуў пра тваю справу ў Старой шахце — паўзуноў вытравіў і ўсё такое."
+sld_728_jarvis_aufnahmesoldier_info_08_02:
+  belarusian: "Нам бы спатрэбіўся такі, як ты, — схадзі пагавары зь Лі."
+stt_300_alberto_buy_info_15_01:
+  belarusian: "Гандлюеш?"
+stt_301_ian_exit_info_13_02:
+  belarusian: "Толькі не ўчыняй тут калатнечы."
+stt_301_ian_exit_info_15_01:
+  belarusian: "Пайду азірнуся."
+stt_301_ian_gear_run_info_13_02:
+  belarusian: "Гэта ты і павінен высьветліць — такая работа."
+stt_301_ian_gear_run_info_13_03:
+  belarusian: "Але ў адным бакавым штрэку стаіць старая драбілка, яшчэ з часоў да Бар’ера. Як ведаць, можа, табе пашчасьціць."
+stt_301_ian_gear_run_info_15_01:
+  belarusian: "А дзе мне знайсьці новую шасьцярню на замену?"
+stt_301_ian_gear_suc_info_13_02:
+  belarusian: "Пф, каб мяне чэрці ўзялі — і праўда знайшоў. Някепска. Трымай — за стараньні."
+stt_301_ian_gear_suc_info_15_01:
+  belarusian: "Я знайшоў шасьцярню, якую ты хацеў."
+stt_301_ian_getlist_info_13_02:
+  belarusian: "Так-так… хочаш стаць Ценем, га? Ну, трымай сьпіс. Скажы Дыегу, хай паварушыцца."
+stt_301_ian_getlist_info_15_01:
+  belarusian: "«Паўзуны нешта дужа галодныя»."
+stt_301_ian_gomez_info_13_02:
+  belarusian: "Вельмі сьмешна. Так, вядома, яна належыць Гомэзу — але пакуль яго тут няма, галоўны тут я."
+stt_301_ian_gomez_info_15_01:
+  belarusian: "А хіба гэтая шахта не належыць Гомэзу?"
+stt_301_ian_hi_info_13_02:
+  belarusian: "Ага, я. І гэта МАЯ шахта — дык нават ня думай тут штукарыць."
+stt_301_ian_hi_info_15_01:
+  belarusian: "Ты Іян?"
+stt_301_ian_magic_info_13_02:
+  belarusian: "Калі думаеш і сам узяцца за гэтую справу — забудзь: нават Стоўн, наш найлепшы каваль, ня можа выкаваць яе як трэба."
+stt_301_ian_magic_info_13_03:
+  belarusian: "Для гэтага патрэбны асаблівы горан, а адзіныя мэханікі, што ўмеюць такія рабіць, жывуць аж у Нордмары."
+stt_301_ian_magic_info_15_01:
+  belarusian: "А як яе куюць «як трэба»?"
+stt_301_ian_mine_info_13_02:
+  belarusian: "Проста будзь асьцярожны, асабліва ў штрэках, дзе няма людзей, — там дзясяткі шахтавых паўзуноў. Найбясьпечней трымацца галоўнага ствала."
+stt_301_ian_mine_info_13_03:
+  belarusian: "Хутчэй за ўсё, натрапіш і на пару храмоўнікаў — яны палююць на паўзуноў, дык калі за табой калі-небудзь пагоніцца паўзун, знайдзі найбліжэйшага храмоўніка, і ён зь ім разьбярэцца."
+stt_301_ian_mine_info_13_05:
+  belarusian: "Ага: не замінай маім хлопцам працаваць."
+stt_301_ian_mine_info_15_01:
+  belarusian: "Можаш нешта параіць наконт шахты?"
+stt_301_ian_mine_info_15_04:
+  belarusian: "Зразумеў. Яшчэ нешта?"
+stt_301_ian_mine_info_15_06:
+  belarusian: "Ня буду."
+stt_301_ian_more_info_13_02:
+  belarusian: "Ну, можна і так сказаць — калі выкаваць яе як трэба, зброя становіцца амаль незьнішчальнай і вастрэйшай за іклы кляцуна."
+stt_301_ian_more_info_13_03:
+  belarusian: "Дзьве якасьці, якіх, як ты разумееш, любы генэрал хацеў бы для сваіх войскаў."
+stt_301_ian_more_info_15_01:
+  belarusian: "Але ж гэтая руда незвычайная, праўда? Я чуў, што яна магічная."
+stt_301_ian_nest_info_13_02:
+  belarusian: "На якую Бэліяраву цемру вам гэта ТРЭБА?"
+stt_301_ian_nest_info_13_04:
+  belarusian: "(доўга ўздыхае) Ты гэта ўсур’ёз, га? Ну, добра, вось што мы зробім."
+stt_301_ian_nest_info_13_05:
+  belarusian: "Адна з нашых драбілак руды днямі аддала Бэліяру душу — думаем, справа ў шасьцярні."
+stt_301_ian_nest_info_13_06:
+  belarusian: "Дастань мне такую на замену, і я падумаю."
+stt_301_ian_nest_info_15_01:
+  belarusian: "Мяне паслаў Ю’Бэрыён. Мы шукаем гняздо шахтавых паўзуноў."
+stt_301_ian_nest_info_15_03:
+  belarusian: "Доўгая гісторыя. Але храмоўнікі думаюць, што яно дзесьці ў заваленым штрэку."
+stt_301_ian_notenough_info_13_02:
+  belarusian: "Ага, чуў. Мушу прызнаць, такога я не чакаў. Някепска."
+stt_301_ian_notenough_info_15_01:
+  belarusian: "Я расчысьціў для цябе той штрэк."
+stt_301_ian_ore_info_13_02:
+  belarusian: "Ды няма чаго асабліва расказваць: мы здабываем самародкі для караля, дзьвесьце мяхоў на месяц, і яшчэ крыху плавім для ўласных патрэбаў."
+stt_301_ian_ore_info_13_03:
+  belarusian: "А кароль забясьпечвае ёю свае войскі."
+stt_301_ian_ore_info_15_01:
+  belarusian: "Можаш расказаць мне сёе-тое пра здабычу руды?"
+stt_301_ian_wantlist_info_13_02:
+  belarusian: "Хітра, ды ня выйшла, навічок. Валі адсюль."
+stt_301_ian_wantlist_info_15_01:
+  belarusian: "Я па сьпіс паставак."
+stt_302_viper_buy_info_15_01:
+  belarusian: "Можна ў цябе раздабыць самародкаў?"
+stt_302_viper_greet_info_11_02:
+  belarusian: "Ну і як жа ты здагадаўся."
+stt_302_viper_greet_info_15_01:
+  belarusian: "Ты ж плавільшчык, праўда?"
+stt_302_viper_melt_info_11_02:
+  belarusian: "Не. Гэта найвялікшая асалода ў маім жыцьці. Хочаш паспрабаваць?"
+stt_302_viper_melt_info_11_03:
+  belarusian: "ВЯДОМА, цяжкая. Калі напартачыш, руда страціць магію і нічога ня будзе вартая."
+stt_302_viper_melt_info_11_04:
+  belarusian: "Ужо ня кажучы пра ўвесь гэты курвін пыл. Увесь час лезе ў вочы і разьядае, як сука."
+stt_302_viper_melt_info_11_05:
+  belarusian: "Але ўсё ж. Лепш, чым капаць."
+stt_302_viper_melt_info_15_01:
+  belarusian: "Плавіць руду — цяжкая работа?"
+stt_311_fisk_first_12_00:
+  belarusian: "Гэй, ты ж тут новы, праўда? Я Фіск, гандлюю ўсім патроху. Што б табе ні спатрэбілася — зьвяртайся да мяне."
+stt_311_fisk_forgetsword_12_01:
+  belarusian: "Перадай яму, што ня бачыць яму таго мяча, як сваіх вушэй."
+stt_311_fisk_forgetsword_15_00:
+  belarusian: "Наконт мяча Вістлера…"
+stt_311_fisk_hehlersuccess_12_01:
+  belarusian: "Сапраўды? Ну, каб мяне чэрці ўзялі. Ты і праўда стараесься, га?"
+stt_311_fisk_hehlersuccess_12_02:
+  belarusian: "Мне пасуе. Хто ён?"
+stt_311_fisk_hehlersuccess_12_04:
+  belarusian: "Шаркі? Халера, ды ён горшы за Мордрага."
+stt_311_fisk_hehlersuccess_12_05:
+  belarusian: "Ну, усё адно дзякую. Наконт Дыега не турбуйся — падножку я табе не падстаўлю."
+stt_311_fisk_hehlersuccess_15_00:
+  belarusian: "Я знайшоў табе новага скупшчыка. З Новага лягера."
+stt_311_fisk_hehlersuccess_15_03:
+  belarusian: "Яго завуць Шаркі."
+stt_311_fisk_mordragko_12_00:
+  belarusian: "Гэй, ты!"
+stt_311_fisk_mordragko_12_01:
+  belarusian: "Гэта ж ты, ідыёт, выгнаў Мордрага, так? Ён быў маім галоўным пастаўшчыком, курва!"
+stt_311_fisk_mordragko_12_02:
+  belarusian: "Спадзяюся, ты не зьбіраесься ўступаць у наш лягер, бо я буду галасаваць супраць."
+stt_311_fisk_mordragko_fuckoff_15_00:
+  belarusian: "Мне насраць."
+stt_311_fisk_mordragko_petze_12_01:
+  belarusian: "Ты мне пагражаеш? Кепская ідэя, навічок. Вельмі кепская."
+stt_311_fisk_mordragko_petze_15_00:
+  belarusian: "Торус казаў, што Мордраг крадзе ў рудных баронаў. Цікава, што ён скажа, калі даведаецца, што Мордраг быў тваім пастаўшчыком."
+stt_311_fisk_mordragko_relax_12_01:
+  belarusian: "Ня ведаю як. Хіба што знойдзеш мне іншага скупшчыка ў Новым лягеры."
+stt_311_fisk_mordragko_relax_12_03:
+  belarusian: "Тц, каб я ведаў, сам бы знайшоў. Я ж табе сказаў: хочаш гэта ўладзіць — давядзецца папрацаваць."
+stt_311_fisk_mordragko_relax_15_00:
+  belarusian: "Супакойся. Упэўнены, мы гэта неяк уладзім."
+stt_311_fisk_mordragko_relax_15_02:
+  belarusian: "І дзе мне такога знайсьці?"
+stt_311_fisk_trade_15_00:
+  belarusian: "Пакажы, што ў цябе ёсьць."
+stt_311_fisk_whistlerssword_12_01:
+  belarusian: "Ха, ну тады ты шчасьлівы гад, бо ў мяне якраз ёсьць такі. Цень, які яго замовіў, так і не прыйшоў забраць."
+stt_311_fisk_whistlerssword_12_02:
+  belarusian: "Усяго сто дзесяць самародкаў — і ён твой. Што скажаш?"
+stt_311_fisk_whistlerssword_15_00:
+  belarusian: "Я шукаю меч. Не абы-які — штосьці прыгожае, з узорамі."
+stt_311_fisk_whistlerssword_fault_12_01:
+  belarusian: "А, пачакай… дакладна, ня сто дзесяць, а пяцьсот."
+stt_311_fisk_whistlerssword_fault_12_03:
+  belarusian: "Мала? Тады, можа, тысяча? Мне пасуе. Хаця, калі падумаць, пакіну, мабыць, яго сабе."
+stt_311_fisk_whistlerssword_fault_15_00:
+  belarusian: "Ты ж зьбіраўся прадаць яго за сотню?"
+stt_311_fisk_whistlerssword_fault_15_02:
+  belarusian: "Пяцьсот?"
+stt_311_fisk_whistlerssword_takeit_12_01:
+  belarusian: "Выгадная ўгода."
+stt_311_fisk_whistlerssword_takeit_12_02:
+  belarusian: "Можа, спачатку прынясеш самародкі? Я да таго часу адкладу меч для цябе. Толькі не марудзь."
+stt_311_fisk_whistlerssword_takeit_15_00:
+  belarusian: "Добра, бяру."
+stt_335_santino_buy_info_07_02:
+  belarusian: "Гледзячы хто пытаецца."
+stt_335_santino_buy_info_15_01:
+  belarusian: "Гандлюеш?"
+stt_336_cavalorn_sellbow_info_12_02:
+  belarusian: "Уласна, у мяне. Я раблю і прадаю найлепшыя лукі ў Калёніі."
+stt_336_cavalorn_sellbow_info_15_01:
+  belarusian: "Ня ведаеш, дзе можна дастаць лук?"
+stt_336_cavalorn_trade_info_15_01:
+  belarusian: "Пакажы мне лукі, што ты прадаеш."
+tpl_1400_gornabar_info_info_09_02:
+  belarusian: "Што я магу пра іх расказаць? Трымайся ад іх далей, калі ня ведаеш, што робіш."
+tpl_1400_gornabar_info_info_15_01:
+  belarusian: "Што ты можаш расказаць пра паўзуноў?"
+tpl_1400_gornabar_suggest_info_15_01:
+  belarusian: "Мне патрэбная твая дапамога. Мы зьбіраемся адкрыць завалены штрэк, але нам трэба, каб хтосьці дапамог абараняць яго, калі вылезуць паўзуны."
+tpl_1400_gornabar_suggest_info_15_03:
+  belarusian: "Магу на цябе разьлічваць?"
+tpl_1400_gornabar_victory_info_09_02:
+  belarusian: "А іхор? Калі ласка, скажы, што ты знайшоў нейкую іншую крыніцу, я-"
+tpl_1400_gornabar_victory_info_15_01:
+  belarusian: "І іхнюю каралеву, так."
+tpl_1401_gornakosh_crawler_info_13_02:
+  belarusian: "Уцякаць у другі бок."
+tpl_1401_gornakosh_crawler_info_13_03:
+  belarusian: "А калі няма куды — біся і цэль проста ў галаву."
+tpl_1401_gornakosh_crawler_info_15_01:
+  belarusian: "Што рабіць, калі я натраплю на паўзуна?"
+tpl_1401_gornakosh_exit_info_13_02:
+  belarusian: "Сьпячы, прачніся!"
+tpl_1401_gornakosh_info_info_15_01:
+  belarusian: "Што цябе сюды прывяло?"
+tpl_1401_gornakosh_victory_info_13_02:
+  belarusian: "Ты яшчэ дыхаеш."
+tpl_1401_gornakosh_victory_info_15_01:
+  belarusian: "Як ты здагадаўся?"
+tpl_1402_gornatoth_getstuff_info_11_02:
+  belarusian: "Тады ты прыйшоў куды трэба! Для мяне гэта вялікая ўцечка… уцеха… э-э… Я рады аддаць гэты дасьпех таму, хто так лыса… сьмела палез у логва паўзуноў!"
+tpl_1402_gornatoth_getstuff_info_11_03:
+  belarusian: "Трымай! Хай ён ахоўвае цябе, як Сьпячы ахоўвае Брацтва!"
+tpl_1402_gornatoth_getstuff_info_15_01:
+  belarusian: "Я прыйшоў па свой дасьпех храмоўніка."
+tpl_1402_gornatoth_teach_11_01:
+  belarusian: "Ты адзін з нас, дык так, магу. Сіла і спрыт для добласьці храмоўніка гэтак жа важныя, як сіла волі."
+tpl_1402_gornatoth_trainagain_info_15_01:
+  belarusian: "Пакажы, як яшчэ лепш валодаць аднаручнай зброяй."
+tpl_1415_torwache_important_info_13_01:
+  belarusian: "Браце, рады цябе бачыць! Я чуў, што здарылася ў шахце, — малайчына. Ты ня думаў далучыцца да шэрагаў храмоўнікаў?"
+tpl_1433_gornavid_exit_info_13_02:
+  belarusian: "Хай Сьпячы вядзе цябе."
+tpl_1433_gornavid_health_info_13_04:
+  belarusian: "Бо ў мяне скончыліся Дымы Сьпячага, а бязь іх мой клінок нічога ня варты."
+tpl_1433_gornavid_health_info_15_01:
+  belarusian: "Мне патрэбная твая дапамога. Мы знайшлі спосаб расчысьціць закінуты штрэк, але нам патрэбныя байцы, каб абараніць яго, калі вылезуць паўзуны."
+tpl_1433_gornavid_health_suc_info_13_02:
+  belarusian: "А-а-ах… так. Мой клінок — твой. Куды мне ісьці?"
+tpl_1433_gornavid_ian_info_13_02:
+  belarusian: "Ён унізе, каля заваленага штрэка."
+tpl_1433_gornavid_ian_info_15_01:
+  belarusian: "Я шукаю Лестэра."
+tpl_1433_gornavid_victory_info_15_01:
+  belarusian: "Я знайшоў гняздо шахтавых паўзуноў!"
+tpl_1436_templer_crawler_info_13_02:
+  belarusian: "Забівае паўзуноў, вось што. Мы паляваем на іх дзеля іхору — наш альхімік, Кор Калом, варыць зь яго зельлі."
+tpl_1436_templer_crawler_info_13_03:
+  belarusian: "Стражнікі ня супраць, каб гэтых казюрак біла яшчэ некалькі клінкоў, дык пускаюць нас сюды і выпускаюць, як нам заўгодна."
+tpl_1436_templer_crawler_info_15_01:
+  belarusian: "А што храмоўнік робіць тут, унізе?"
+tpl_1437_templer_leave_info_13_02:
+  belarusian: "Чортаў- Табе што, па літарах растлумачыць? Я не хачу размаўляць! Ідзі дакучай каму-небудзь іншаму!"
+tpl_1437_templer_leave_info_15_01:
+  belarusian: "Гэй, што ў цябе новага?"
+tpl_1437_templer_leavenow_info_13_02:
+  belarusian: "Добра, яшчэ раз для тупых."
+tpl_1437_templer_leavenow_info_13_03:
+  belarusian: "Дай. Мне. Спакой."
+tpl_1437_templer_leavenow_info_13_04:
+  belarusian: "Ідзі прэч, вымятайся з гэтай шахты!"
+tpl_1437_templer_leavenow_info_13_05:
+  belarusian: "НІКОЛІ больш да мяне не загаворвай."
+tpl_1437_templer_leavenow_info_13_07:
+  belarusian: "ВАЛІ. АДСЮЛЬ!"
+tpl_1437_templer_leavenow_info_15_01:
+  belarusian: "Я проста ніяк не разьбяру, што ты кажаш…"
+tpl_1437_templer_nerv_info_13_02:
+  belarusian: "Воля Сьпячага, ты што, мусіш тут унізе ўсім дакучаць?"
+tpl_1438_templer_eggsearch_info_13_02:
+  belarusian: "Я — не, але Гор На Від, Гор На Кош ці Гор На Бар — можа быць. Яны ведаюць гэтае месца лепш за мяне."
+tpl_1438_templer_eggsearch_info_15_01:
+  belarusian: "Дзесьці ў штрэках мусіць быць гняздо шахтавых паўзуноў. Ня ведаеш, дзе яно?"
+tpl_1438_templer_exit_info_15_01:
+  belarusian: "Беражы сябе."
+tpl_1438_templer_info_info_13_02:
+  belarusian: "Палююць на паўзуноў. Лепш вяртайся ў лягер, навічок, тут небясьпечна."
+tpl_1438_templer_info_info_15_01:
+  belarusian: "Што храмоўнікі робяць тут, унізе?"
+tpl_1438_templer_kalom_info_13_02:
+  belarusian: "Цікаўны ты, га? Ён адзін з наймагутнейшых людзей у Брацтве. Ён нават можа кіраваць розумам."
+tpl_1438_templer_kalom_info_13_03:
+  belarusian: "Але найперш ён адзіны, хто ўмее варыць сонны сок, які нам патрэбны, каб адкрыць розум мудрасьці Сьпячага. Чаму б табе не зазірнуць у наш лягер? Нам заўсёды патрэбныя новыя паслушнікі."
+tpl_1438_templer_kalom_info_15_01:
+  belarusian: "Хто такі Кор Калом?"
+tpl_1438_templer_why_info_13_02:
+  belarusian: "Дзеля жвалаў. Дакладней, дзеля іхору ў іх."
+tpl_1438_templer_why_info_13_04:
+  belarusian: "Гэта такая атрута. Адзін з нашых гуру, Кор Калом, варыць зь яго зельлі."
+tpl_1438_templer_why_info_15_01:
+  belarusian: "Навошта вы на іх паляваеце?"
+tpl_1438_templer_why_info_15_03:
+  belarusian: "«Іхору»?"
+vlk_583_glen_buy_info_15_01:
+  belarusian: "Мне патрэбныя адмычкі."
+vlk_583_glen_info_info_02_02:
+  belarusian: "Можна і так сказаць. Паўзуноў."
+vlk_583_glen_info_info_02_03:
+  belarusian: "Чым ніжэй спускаесься, тым бліжэй да гэтых пачвар. Кажу табе, гэтыя гады выпаўзьлі проста з Бэліяравай дупы."
+vlk_583_glen_info_info_02_04:
+  belarusian: "Калі прыслухацца, чуваць, як яны шкрабуцца і дзяруць нават тут, наверсе. Яны заўсёды там, цікуюць у цемры, толькі і чакаюць, каб які-небудзь бядак павярнуў не туды."
+vlk_583_glen_info_info_02_05:
+  belarusian: "Аднойчы я бачыў, як яны забіваюць… яны проста адкусваюць табе галаву. Хочаш застацца жывы — ідзі ў галоўны ствол, там бясьпечна."
+vlk_583_glen_info_info_15_01:
+  belarusian: "Ёсьць тут, унізе, нешта, чаго мне варта сьцерагчыся?"
+vlk_583_glen_lockpick_02_02:
+  belarusian: "Калі ты такі кемлівы, што да гэтага дапяў, — так, ёсьць. Дзесяць самародкаў за штуку."
+vlk_583_glen_lockpick_15_01:
+  belarusian: "Чуў, ты прадаеш адмычкі."
+vlk_584_snipes_deal_2_info_07_02:
+  belarusian: "Мудры выбар."
+vlk_584_snipes_deal_2_info_07_04:
+  belarusian: "Бо, у адрозьненьне ад цябе, я тут унізе цэлы дзень — і калі б у мяне знайшлі рэчы Аарона, мне б так надавалі па дупе, што на ўсё жыцьцё запомніў бы."
+vlk_584_snipes_deal_2_info_07_05:
+  belarusian: "Я сказаў — трыццаць, без таргоў. Прынясі руду, і я дам табе ключ."
+vlk_584_snipes_deal_2_info_15_01:
+  belarusian: "Давай сюды ключ."
+vlk_584_snipes_deal_2_info_15_03:
+  belarusian: "Калі ключ у цябе, чаму ты сам яе не абчысьціш?"
+vlk_584_snipes_deal_info_07_02:
+  belarusian: "Якая праніклівасьць. Хачу зрабіць табе прапанову."
+vlk_584_snipes_deal_info_07_03:
+  belarusian: "Калі прымусіш Аарона на нейкі час адцягнуць сваю дупу ад той скрыні, я дам табе дзесяць самародкаў."
+vlk_584_snipes_deal_info_15_01:
+  belarusian: "Бачу, ты нешта хочаш сказаць."
+vlk_584_snipes_deal_run_info_07_02:
+  belarusian: "І я стрымаю слова."
+vlk_584_snipes_deal_run_info_07_03:
+  belarusian: "Цябе часам не цікавіць ключ ад ягонай скрыні? Усяго трыццаць самародкаў — без таргоў."
+vlk_584_snipes_deal_run_info_15_01:
+  belarusian: "Аарон сышоў. Ты вінны мне дзесяць самародкаў."
+vlk_585_aleph_angry_info_05_01:
+  belarusian: "Гэй, ты на мяне настукаў? Курвін ты кротапацучыны вырадак… валі адсюль!"
+vlk_585_aleph_clever_info_05_01:
+  belarusian: "Ха, чортавы дурні…"
+vlk_585_aleph_glen_info_05_02:
+  belarusian: "Добра — ты, мусіць, ужо прыкмеціў, але ў гэтай шахце процьма замкнёных скрыняў. Глен, капач, можа раздабыць табе адмычак. Ён працуе наверсе, каля пачатку галоўнага ствала."
+vlk_585_aleph_glen_info_15_01:
+  belarusian: "Трымай. Спадзяюся, гэта таго варта."
+vlk_585_aleph_guards_info_05_02:
+  belarusian: "Стражнікі. Я працую толькі тады, калі яны побач альбо калі бачаць мяне. А так проста байдыкую сабе."
+vlk_585_aleph_guards_info_05_04:
+  belarusian: "Ай, ну, бывае, у мяне выходзіць крыху менш, чым у іншых капачоў. Але гэта нічога, добры гандаль усё выправіць."
+vlk_585_aleph_guards_info_05_05:
+  belarusian: "Бачыш, калі ня рвеш сабе жылы, чуеш усякія цікавыя плёткі. У цябе выпадкова ня знойдзецца пары самародкаў? Ну, дзесяці?"
+vlk_585_aleph_guards_info_15_01:
+  belarusian: "Хто дурань?"
+vlk_585_aleph_guards_info_15_03:
+  belarusian: "І яны не заўважаюць?"
+vlk_585_aleph_info_info_05_02:
+  belarusian: "Добра. Калі вернесься да галоўнага ствала і пойдзеш па памостах уніз, мінеш два бакавыя штрэкі."
+vlk_585_aleph_info_info_05_03:
+  belarusian: "Каля другога стаіць стражнік, але ён наўрад ці цябе спыніць. Ідзі па штрэку, пакуль ня дойдзеш да старога руднага млына."
+vlk_585_aleph_info_info_05_04:
+  belarusian: "Там, паблізу, знойдзеш некалькі дарагіх лекавых зельляў. Я б і сам схадзіў, але там надта шмат паўзуноў, каб іх сьцягнуць."
+vlk_585_aleph_info_info_05_05:
+  belarusian: "Заходзь у любы час, як спатрэбяцца яшчэ плёткі. Упэўнены, я змагу дапамагчы."
+vlk_585_aleph_info_info_15_01:
+  belarusian: "Ну добра. Вось дзесяць самародкаў."
+vlk_585_aleph_key_info_05_02:
+  belarusian: "А як жа. Самародкі ёсьць?"
+vlk_585_aleph_key_info_15_01:
+  belarusian: "Раскажаш мне яшчэ якія-небудзь плёткі?"
+vlk_585_aleph_schuppen_15_05_02:
+  belarusian: "Пятнаццаць, кажаш? Ох… памяць у мяне ўся ў тумане…"
+vlk_585_aleph_schuppen_15_15_01:
+  belarusian: "А як наконт пятнаццаці?"
+vlk_585_aleph_schuppen_30_05_02:
+  belarusian: "Добра. А наконт ключа — сьмешна, што ты пытаесься, бо я якраз днямі на яго натрапіў. Трымай. Ён твой."
+vlk_585_aleph_schuppen_30_05_03:
+  belarusian: "У цябе столькі няма. Паспрабуй яшчэ."
+vlk_585_aleph_schuppen_30_15_01:
+  belarusian: "Трыццаць самародкаў — справядліва?"
+vlk_585_aleph_schuppen_50_05_02:
+  belarusian: "Якая шчодрасьць. Вось ключ — ах, і вазьмі яшчэ гэты пярсьцёнак. На знак нашага сяброўства."
+vlk_585_aleph_schuppen_50_05_03:
+  belarusian: "У цябе столькі няма…"
+vlk_585_aleph_schuppen_50_15_01:
+  belarusian: "Пяцідзесяці павінна хапіць."
+vlk_585_aleph_schuppen_info_05_02:
+  belarusian: "Ну… гэта залежыць…"
+vlk_585_aleph_schuppen_info_05_04:
+  belarusian: "Хутка ты вучысься."
+vlk_585_aleph_schuppen_info_15_01:
+  belarusian: "Што можаш расказаць пра ключ ад склада?"
+vlk_585_aleph_schuppen_info_15_03:
+  belarusian: "Ад таго, колькі руды я гатовы аддаць?"
+vlk_586_grimes_exit_info_04_02:
+  belarusian: "І ты, хлопча. І ты."
+vlk_586_grimes_exit_info_15_01:
+  belarusian: "Ну, я пайду. Беражы сябе."
+vlk_586_grimes_first_info_04_02:
+  belarusian: "А-а… новы твар. Ужо адкалупаў сіняе, хлопча?"
+vlk_586_grimes_know_info_04_02:
+  belarusian: "А-а, ведаю, куды ты хіліш… дружа мой, проста забудзь пра гэта."
+vlk_586_grimes_know_info_04_03:
+  belarusian: "Мы ўсе праз гэта прайшлі, марылі пра вонкавы сьвет… але гэта толькі і ёсьць мара. Бар’ер тут назаўсёды, і, павер, я надзівіўся на людзей, якія думалі, што яны разумнейшыя."
+vlk_586_grimes_know_info_04_04:
+  belarusian: "Не рабі той самай памылкі."
+vlk_586_grimes_know_info_04_06:
+  belarusian: "Ага, я сабе тое самае казаў, а вось жа я тут. Хоць як ведаць, можа, ты яшчэ выб’есься ў галоўныя. Час пакажа."
+vlk_586_grimes_know_info_04_07:
+  belarusian: "Але і тады Бар’еру будзе ўсё адно. Ён забівае ўсіх аднолькава."
+vlk_586_grimes_know_info_15_01:
+  belarusian: "За дзесяць гадоў, што ты тут, ты, мусіць, бачыў нямала тых, хто спрабаваў уцячы."
+vlk_586_grimes_know_info_15_05:
+  belarusian: "Я ня буду ўсё жыцьцё здабываць руду."
+vlk_586_grimes_story_info_04_02:
+  belarusian: "Здабыў свой першы самародак. Прабач, я тут так даўно, што забыўся: ёсьць людзі, якія ня дыхаюць шахтавым паветрам цэлымі днямі."
+vlk_586_grimes_story_info_04_03:
+  belarusian: "Дзесяць гадоў ужо, уяўляеш? Дзесяць гадоў, а я ўсё яшчэ тут, здабываю. Ня ведаю, ці гэта добра."
+vlk_586_grimes_story_info_04_04:
+  belarusian: "Хоць старая шахта каля Зоны абмену была лепшая — прынамсі, пакуль яе ўсю не затапіла. Я-"
+vlk_586_grimes_story_info_04_05:
+  belarusian: "Ай, ну, паслухай, як я мялю… відаць, я і праўда ўжо стары дзед."
+vlk_586_grimes_story_info_15_01:
+  belarusian: "«Адкалупаў сіняе»?"
+vlk_587_garp_ork_info_01_02:
+  belarusian: "Гэты? Стражнікі яго злавілі… з таго часу ён на нас працуе."
+vlk_587_garp_ork_info_01_04:
+  belarusian: "Аднойчы паспрабаваў — стражнікі так яго адмудохалі, што ён месяц хадзіць ня мог. З таго часу ён даволі пакорлівы."
+vlk_587_garp_ork_info_15_01:
+  belarusian: "А што тут робіць гэты орк?"
+vlk_587_garp_ork_info_15_03:
+  belarusian: "Ён жа нават не ў ланцугах. Чаму ён проста не ўцячэ?"
