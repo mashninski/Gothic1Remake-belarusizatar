@@ -1,4 +1,4 @@
-# Беларускі пераклад (тарашкевіца) · quest · v1.0 · аўтар перакладу: mashninski
+# Беларускі пераклад (тарашкевіца) · quest · v1.1 · аўтар перакладу: mashninski
 itmw_1h_sword_whistler:
   belarusian: "Меч Вістлера"
 itmw_2h_sword_uriziel_02:
@@ -20,7 +20,7 @@ quest-banditscamp_banditstrust_banditstrust_obj_key-name:
 quest-banditscamp_banditstrust_banditstrust_obj_report-name:
   belarusian: "Можна вярнуцца да Бранака."
 quest-freemine_baloros_waffe-description:
-  belarusian: "Трохі ежы і выпіўкі за такую магутную зброю? Аж ня верыцца."
+  belarusian: "Торба ежы і выпіўкі за такую магутную зброю? Аж ня верыцца."
 quest-freemine_baloros_waffe-name:
   belarusian: "Зброя Балоры"
 quest-freemine_baloros_waffe_baloros_waffe_obj_apple-name:
@@ -88,7 +88,7 @@ quest-newcamp_ncchapter1_carrywater_carrywater_obj_lefty-name:
 quest-newcamp_ncchapter1_carrywater_carrywater_obj_ulmar-name:
   belarusian: "Ваду можна ўзяць у Ульмара."
 quest-newcamp_ncchapter1_convoy-description:
-  belarusian: "Сьпіс паставак падменены — пара напасьці на абоз."
+  belarusian: "Сьпіс паставак падроблены — пара напасьці на абоз."
 quest-newcamp_ncchapter1_convoy-name:
   belarusian: "Налёт"
 quest-newcamp_ncchapter1_convoy_convoy_obj_decoy-name:
@@ -118,19 +118,19 @@ quest-newcamp_ncchapter1_dealerjob-name:
 quest-newcamp_ncchapter1_dealerjob_dealerjob_obj_sell-name:
   belarusian: "Баал Ісідра чакае сваю долю."
 quest-newcamp_ncchapter1_joinnc-description:
-  belarusian: "Новы лягер — месца без начальства. Банда, што дбае пра сваіх, — пакуль кожны гатовы ўкласьціся. Сюды варта далучыцца."
+  belarusian: "Новы лягер — месца без начальства. Банда, што дбае пра сваіх, — пакуль кожны гатовы рабіць сваю частку. Сюды варта далучыцца."
 quest-newcamp_ncchapter1_joinnc-name:
   belarusian: "Прыём у Новы лягер"
 quest-newcamp_ncchapter1_joinnc_joinnc_obj_convoy-name:
   belarusian: "Мне трэба ўзяць удзел у налёце."
 quest-newcamp_ncchapter1_joinnc_joinnc_obj_lares_bringlistback-name:
-  belarusian: "Мушу аднесьці Дыегу падменены сьпіс."
+  belarusian: "Мушу аднесьці Дыегу падроблены сьпіс."
 quest-newcamp_ncchapter1_joinnc_joinnc_obj_lares_get400ore-name:
   belarusian: "Ларэс хоча 400 самародкаў руды."
 quest-newcamp_ncchapter1_joinnc_joinnc_obj_ricelordforeman-name:
   belarusian: "Рысаваму Лорду можа спатрэбіцца дапамога."
 quest-newcamp_ncchapter1_lares_bringlistback-description:
-  belarusian: "Ларэс падмяніў сьпіс — цяпер яго можна аддаць Дыегу."
+  belarusian: "Ларэс падрабіў сьпіс — цяпер яго можна аддаць Дыегу."
 quest-newcamp_ncchapter1_lares_bringlistback-name:
   belarusian: "Нешта ня так?"
 quest-newcamp_ncchapter1_lares_bringlistback_lares_birnglistback_obj_give-name:
@@ -146,7 +146,7 @@ quest-newcamp_ncchapter1_lares_get400ore_lares_get400ore_obj_report-name:
 quest-newcamp_ncchapter1_lares_get400ore_lares_get_400ore_obj_weed-name:
   belarusian: "Мне трэба трава ад Баала Ісідры."
 quest-newcamp_ncchapter1_ricelordforeman-description:
-  belarusian: "Рысавы Лорд шукае свайго наглядчыка, Брана. Калі знайду яго, можа, пакажу сябе зь лепшага боку."
+  belarusian: "Рысавы Лорд шукае свайго наглядчыка, Брана. Калі я яго знайду, можа, пакажу сябе з найлепшага боку."
 quest-newcamp_ncchapter1_ricelordforeman-name:
   belarusian: "Па самыя вушы"
 quest-newcamp_ncchapter1_ricelordforeman_ricelordforeman_obj_confront-name:
@@ -358,7 +358,7 @@ quest-oldcamp_occhapter1_fingers_ring_fingers_ring_obj_getring-name:
 quest-oldcamp_occhapter1_fingers_ring_fingers_ring_obj_returnring-name:
   belarusian: "Варта аднесьці пярсьцёнак Фінгерсу."
 quest-oldcamp_occhapter1_firemagesletter-description:
-  belarusian: "Перад тым як кінуць мяне сюды, адзін маг Агню сунуў мне ліст. Мне трэба перадаць яго найвышэйшаму магу Агню ў Старым лягеры. Ня ведаю, што ў лісьце, — але, відаць, нешта важнае."
+  belarusian: "Перад тым як мяне кінулі сюды, адзін маг Агню сунуў мне ліст. Мне трэба перадаць яго найвышэйшаму магу Агню ў Старым лягеры. Ня ведаю, што ў лісьце, — але, відаць, нешта важнае."
 quest-oldcamp_occhapter1_firemagesletter-name:
   belarusian: "Ліст ад магаў Агню"
 quest-oldcamp_occhapter1_firemagesletter_firemagesletter_obj_deliver-name:
@@ -376,7 +376,7 @@ quest-oldcamp_occhapter1_forgoten_recipe-description:
 quest-oldcamp_occhapter1_forgoten_recipe-name:
   belarusian: "Забыты рэцэпт"
 quest-oldcamp_occhapter1_forgoten_recipe_forgoten_recipe_obj_craft-name:
-  belarusian: "Цяпер можна згатаваць страву па старым рэцэпце."
+  belarusian: "Цяпер можна згатаваць страву паводле старога рэцэпту."
 quest-oldcamp_occhapter1_forgoten_recipe_forgoten_recipe_obj_ingredients-name:
   belarusian: "Снаф хоча інгрэдыенты са старога рэцэпту."
 quest-oldcamp_occhapter1_forgoten_recipe_forgoten_recipe_obj_return-name:
@@ -388,7 +388,7 @@ quest-oldcamp_occhapter1_joinoc-name:
 quest-oldcamp_occhapter1_joinoc_joinoc_obj_audience-name:
   belarusian: "Цяпер мне можна пагаварыць з Гомэзам."
 quest-oldcamp_occhapter1_joinoc_joinoc_obj_browniepoints-name:
-  belarusian: "«Уразі самых уплывовых людзей у Вонкавым коле», — сказаў ён."
+  belarusian: "«Уразь самых уплывовых людзей у Вонкавым коле», — сказаў ён."
 quest-oldcamp_occhapter1_joinoc_joinoc_obj_howtoaccess-name:
   belarusian: "Мушу высьветліць, як уступіць у Стары лягер."
 quest-oldcamp_occhapter1_joinoc_joinoc_obj_improveskills-name:
@@ -440,11 +440,11 @@ quest-oldcamp_occhapter1_lurker_bite_lurker_bite_obj_fisk-name:
 quest-oldcamp_occhapter1_lurker_bite_lurker_bite_obj_return-name:
   belarusian: "Варта сказаць Хуну."
 quest-oldcamp_occhapter1_magictransaction-description:
-  belarusian: "Торэс мог бы навучыць мяне магіі — але спачатку мне трэба прынесьці яму чысты пэргамэнт і два ваўчыныя кіпцюры для скрутка з чарамі."
+  belarusian: "Торэс мог бы навучыць мяне магіі — але спачатку мне трэба прынесьці яму чысты пэргамэнт і два воўчыя кіпцюры для скрутка з чарамі."
 quest-oldcamp_occhapter1_magictransaction-name:
   belarusian: "Цана магіі"
 quest-oldcamp_occhapter1_magictransaction_magictransaction_obj_claw-name:
-  belarusian: "Мне трэба два ваўчыныя кіпцюры."
+  belarusian: "Мне трэба два воўчыя кіпцюры."
 quest-oldcamp_occhapter1_magictransaction_magictransaction_obj_paper-name:
   belarusian: "Мне трэба чысты пэргамэнт."
 quest-oldcamp_occhapter1_magictransaction_magictransaction_obj_return-name:
@@ -592,9 +592,9 @@ quest-oldcamp_occhapter3_trialoffire_trialoffire_obj_sea-name:
 quest-oldcamp_occhapter3_trialoffire_trialoffire_obj_waterfall-name:
   belarusian: "Адна ляжыць за сьцяной Аданаса…"
 quest-oldcamp_occhapter3_trollcanyon-description:
-  belarusian: "Адзін з камянёў-фокусаў — у Кан’ёне тролей."
+  belarusian: "Адзін з камянёў-фокусаў — у Кан’ёне троляў."
 quest-oldcamp_occhapter3_trollcanyon-name:
-  belarusian: "Фокус у Кан’ёне тролей"
+  belarusian: "Фокус у Кан’ёне троляў"
 quest-oldcamp_occhapter3_trollcanyon_trollcanyon_obj_focus-name:
   belarusian: "Мушу знайсьці камень-фокус."
 quest-oldcamp_occhapter3_trollcanyon_trollcanyon_obj_fur-name:
@@ -640,13 +640,13 @@ quest-oldmine_omchapter2_ian_gearwheel_ian_gearwheel_obj_findwheel-name:
 quest-oldmine_omchapter2_ian_gearwheel_ian_gearwheel_obj_return-name:
   belarusian: "Мушу аднесьці шасьцярню Іяну."
 quest-oldmine_omchapter2_snipesdeal-description:
-  belarusian: "Снайпс хоча, каб я адцягнуў Аарона ад ягонай скрыні."
+  belarusian: "Снайпс хоча, каб я адвабіў Аарона ад ягонай скрыні."
 quest-oldmine_omchapter2_snipesdeal-name:
   belarusian: "Скрыня Аарона"
 quest-oldmine_omchapter2_snipesdeal_snipesdeal_obj_buykey-name:
   belarusian: "Можна купіць ключ ад скрыні."
 quest-oldmine_omchapter2_snipesdeal_snipesdeal_obj_lure-name:
-  belarusian: "Можна адцягнуць Аарона."
+  belarusian: "Можна адвабіць Аарона."
 quest-oldmine_omchapter2_snipesdeal_snipesdeal_obj_ore-name:
   belarusian: "Снайпс вінен мне дзесяць самародкаў."
 quest-oldmine_omchapter2_snipesdeal_snipesdeal_obj_sellkey-name:
@@ -728,7 +728,7 @@ quest-sleepertemple_stchapter6_sleeper_sleeper_obj_kill-name:
 quest-swampcamp_scchapter1_climbingcliffs-description:
   belarusian: "Тэрон хоча шэсьць самакрутак гатунку «Паўночная цемра» — тады ён навучыць мяне лазіць па скалах."
 quest-swampcamp_scchapter1_climbingcliffs-name:
-  belarusian: "Высока мэціць"
+  belarusian: "Высока цэліць"
 quest-swampcamp_scchapter1_climbingcliffs_climbcliffs_obj_climb-name:
   belarusian: "Пара ўзьлезьці на тыя скалы."
 quest-swampcamp_scchapter1_climbingcliffs_climbcliffs_obj_joints-name:
@@ -766,7 +766,7 @@ quest-swampcamp_scchapter1_ghorimsrelief_ghorimsrelief_obj_harlok-name:
 quest-swampcamp_scchapter1_ghorimsrelief_ghorimsrelief_obj_return-name:
   belarusian: "Варта сказаць Горыму."
 quest-swampcamp_scchapter1_joinpsi-description:
-  belarusian: "Балотны лягер не падобны да астатніх. Гуру гавораць пра Сьпячага і абяцаюць прасьвятленьне. Калі я буду служыць і сябе пакажу, магу стаць адным зь іх — і дакрануцца да той дзіўнай сілы, што вісіць тут у паветры…"
+  belarusian: "Балотны лягер не падобны да астатніх. Гуру гавораць пра Сьпячага і абяцаюць прасьвятленьне. Калі паслужу і пакажу сябе, магу стаць адным зь іх — і дакрануцца да той дзіўнай сілы, што вісіць тут у паветры…"
 quest-swampcamp_scchapter1_joinpsi-name:
   belarusian: "Прыём у Балотны лягер"
 quest-swampcamp_scchapter1_joinpsi_joinpsi_obj_cadar-name:
@@ -852,7 +852,7 @@ quest-swampcamp_scchapter2_findingcaine_findingcaine_obj_find-name:
 quest-swampcamp_scchapter2_findingcaine_findingcaine_obj_return-name:
   belarusian: "Варта вярнуцца да Кор Калома з дакладам."
 quest-swampcamp_scchapter2_focus-description:
-  belarusian: "Ю’Бэрыён пасылае нас зь Нірасам па камень-фокус на скалах."
+  belarusian: "Ю’Бэрыён пасылае нас зь Нірасам у скалы па камень-фокус."
 quest-swampcamp_scchapter2_focus-name:
   belarusian: "Камень-фокус"
 quest-swampcamp_scchapter2_focus_focus_obj_getfocus-name:
@@ -964,7 +964,7 @@ quest-valleyofmines_chromanin-name:
 quest-valleyofmines_chromanin_chromanin_obj_resolve-name:
   belarusian: "Гэта загадка?"
 quest-valleyofmines_fighter-description:
-  belarusian: "Яну патрэбная гаючая мазь ад магаў. Калі я яе прынясу, ён навучыць мяне біцца на кулаках."
+  belarusian: "Яну патрэбная гаючая мазь ад магаў. Калі я яе прынясу, ён навучыць мяне кулачнаму бою."
 quest-valleyofmines_fighter-name:
   belarusian: "Голымі рукамі"
 quest-valleyofmines_fighter_fighter_obj_bring-name:
@@ -978,7 +978,7 @@ quest-valleyofmines_scavengerraider-name:
 quest-valleyofmines_scavengerraider_scavengerraider_obj_algae-name:
   belarusian: "Кохсэлю трэба пяць пучкоў каралеўніку."
 quest-valleyofmines_scavengerraider_scavengerraider_obj_material-name:
-  belarusian: "Кохсэлю трэба 3 ваўчыныя шкуры і 2 скураныя рамяні."
+  belarusian: "Кохсэлю трэба 3 воўчыя шкуры і 2 скураныя рамяні."
 quest-valleyofmines_scavengerraider_scavengerraider_obj_wait-name:
   belarusian: "Кохсэлю трэба крыху часу…"
 quest-valleyofmines_vomchapter1_bestiary_1-description:
@@ -998,7 +998,7 @@ quest-valleyofmines_vomchapter2_bestiary_2-name:
 quest-valleyofmines_vomchapter2_bestiary_2_bestiary_2_obj_bringsample-name:
   belarusian: "Мушу аднесьці Каваларну ўзор."
 quest-valleyofmines_vomchapter2_bestiary_2_bestiary_2_obj_cavalorn-name:
-  belarusian: "Кніга павінна быць у Каваларна."
+  belarusian: "Варта аддаць кнігу Каваларну."
 quest-valleyofmines_vomchapter2_bestiary_2_bestiary_2_obj_find-name:
   belarusian: "Хтосьці ж будзе ведаць, што рабіць з гэтай кнігай."
 quest-valleyofmines_vomchapter2_bestiary_2_bestiary_2_obj_findbuyer-name:
@@ -1010,7 +1010,7 @@ quest-valleyofmines_vomchapter3_bestiary_3-description:
 quest-valleyofmines_vomchapter3_bestiary_3-name:
   belarusian: "Зьвяры Хорыніса III"
 quest-valleyofmines_vomchapter3_bestiary_3_bestiary_3_obj_cavalorn-name:
-  belarusian: "Кніга павінна быць у Каваларна."
+  belarusian: "Варта аддаць кнігу Каваларну."
 quest-valleyofmines_vomchapter3_bestiary_3_bestiary_3_obj_find-name:
   belarusian: "Хтосьці ж будзе ведаць, што рабіць з гэтай кнігай."
 quest-valleyofmines_vomchapter3_bestiary_3_bestiary_3_obj_harvestscutes-name:

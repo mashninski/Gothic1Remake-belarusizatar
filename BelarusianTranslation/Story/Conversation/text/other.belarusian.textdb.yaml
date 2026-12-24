@@ -1,4 +1,4 @@
-# Беларускі пераклад (тарашкевіца) · other · v1.0 · аўтар перакладу: mashninski
+# Беларускі пераклад (тарашкевіца) · other · v1.1 · аўтар перакладу: mashninski
 alchemylab:
   belarusian: "Альхімічны стол"
 am_juveniletroll_01:
@@ -36,9 +36,9 @@ cauldron:
 chair:
   belarusian: "Крэсла"
 cheatmode_disclaimer:
-  belarusian: "Калі ўключыць рэжым Marvin, дасягненьні для гэтага файла захаваньня адключацца. Рэжым дазваляе зьмяняць асноўныя асаблівасьці гульні і можа сапсаваць праходжаньне. Раім спачатку захаваць гульню. Аўтазахаваньне таксама адключаецца. Прыемнай гульні!"
+  belarusian: "Калі ўключыць рэжым Marvin, дасягненьні для гэтага файла захаваньня адключацца. Рэжым дазваляе мяняць самую аснову гульні і можа сапсаваць праходжаньне. Раім спачатку захаваць гульню. Аўтазахаваньне таксама адключаецца. Прыемнай гульні!"
 cheatmode_disclaimer_ps:
-  belarusian: "Калі ўключыць рэжым Marvin, трафэі для гэтага файла захаваньня адключацца. Рэжым дазваляе зьмяняць асноўныя асаблівасьці гульні і можа сапсаваць праходжаньне. Раім спачатку захаваць гульню. Аўтазахаваньне таксама адключаецца. Прыемнай гульні!"
+  belarusian: "Калі ўключыць рэжым Marvin, трафэі для гэтага файла захаваньня адключацца. Рэжым дазваляе мяняць самую аснову гульні і можа сапсаваць праходжаньне. Раім спачатку захаваць гульню. Аўтазахаваньне таксама адключаецца. Прыемнай гульні!"
 cheatmode_marvinmode:
   belarusian: "Рэжым Marvin"
 chest:
@@ -258,9 +258,9 @@ lurker:
 lurker_homer:
   belarusian: "Цікун з плаціны"
 maplayer_focusroute:
-  belarusian: "Шлях да каменя-фокуса зь Нірасам"
+  belarusian: "Нірасаў шлях да каменя-фокуса"
 maplayer_focusstones:
-  belarusian: "Мапа камянёў-фокусаў Сатураса"
+  belarusian: "Сатурасава мапа камянёў-фокусаў"
 maplayer_lighthouse:
   belarusian: "Месца сустрэчы: Туманная вежа"
 maplayer_mandiblesoldmine:
@@ -290,13 +290,13 @@ minecrawlernamed:
 minecrawlertemple:
   belarusian: "Храмавы паўзун"
 mis_1_psi_kalom_drugmonopol_10_01:
-  belarusian: "Хм… насамрэч, можа, і можаш. Купка людзей з Новага лягера завяла ўласную лябараторыю балотніку."
+  belarusian: "Хм… а што, мабыць, і можаш. Купка людзей з Новага лягера завяла ўласную лябараторыю балотніку."
 mis_1_psi_kalom_drugmonopol_10_03:
   belarusian: "Разьбярыся зь імі."
 mis_1_psi_kalom_drugmonopol_10_05:
   belarusian: "Мне ўсё адно! Сам прыдумай!"
 mis_1_psi_kalom_drugmonopol_10_06:
-  belarusian: "Здаецца, гэтыя «травнікі» трымаюць сваю лябараторыю недзе за галоўнай брамай. Разьбярыся."
+  belarusian: "Здаецца, гэтыя «зельнікі» трымаюць сваю лябараторыю недзе за галоўнай брамай. Разьбярыся."
 mis_1_psi_kalom_drugmonopol_15_00:
   belarusian: "Ці магу я зрабіць для цябе яшчэ што-небудзь, настаўніку?"
 mis_1_psi_kalom_krautboteback_10_01:
@@ -310,7 +310,7 @@ mis_1_psi_kalom_success_10_03:
 mis_1_psi_kalom_success_10_05:
   belarusian: "Вось як. Хм… можа, ты ўсё ж такі на нешта нам згодзісься."
 mis_1_psi_kalom_success_15_00:
-  belarusian: "Наконт тых травнікаў з Новага лягера…"
+  belarusian: "Наконт тых зельнікаў з Новага лягера…"
 mis_1_psi_kalom_success_15_02:
   belarusian: "Я не магу іх знайсьці."
 mis_1_psi_kalom_success_15_04:
@@ -374,7 +374,7 @@ ore_armor_m:
 ore_armor_m_description:
   belarusian: "Руда дае непераўзыдзеную абарону."
 pc_psionic_balkon_info_05_01:
-  belarusian: "Пайду пагляджу"
+  belarusian: "Пайду пагляджу."
 pc_psionic_change_info_05_02:
   belarusian: "Добра. Ты ведаеш, дзе мяне знайсьці."
 pc_psionic_change_info_15_01:
@@ -384,7 +384,7 @@ pc_psionic_comeagain_info_15_01:
 pc_psionic_comeback_info_05_01:
   belarusian: "Пачакай, ты куды? Мы тут яшчэ ня скончылі."
 pc_psionic_comewithme_info_05_02:
-  belarusian: "Так. Я чуў адтуль нейкія дзіўныя гукі, дык мы -"
+  belarusian: "Так. Я чуў адтуль нейкія дзіўныя гукі, дык мы-"
 pc_psionic_comewithme_info_15_01:
   belarusian: "Дык што, наверх, да крэпасьці?"
 pc_psionic_finish_info_15_02:
@@ -392,7 +392,7 @@ pc_psionic_finish_info_15_02:
 pc_psionic_fokusplace_info_05_01:
   belarusian: "Глядзі, вунь там! Гэта, мусіць, фок-"
 pc_psionic_followme_info_05_03:
-  belarusian: "У цябе ёсьць з сабой тупая зброя?"
+  belarusian: "У цябе ёсьць з сабой дробячая зброя?"
 pc_psionic_guidefirst_herb_info_05_02:
   belarusian: "Гэта недалёка. Хадзем."
 pc_psionic_guidefirst_herb_info_15_01:
@@ -406,7 +406,7 @@ pc_psionic_guidefirst_tarin_info_05_02:
 pc_psionic_guidefirst_tempel_info_05_02:
   belarusian: "Ахвотна. Хадзем!"
 pc_psionic_herb_info_05_01:
-  belarusian: "Так — проста ўзьлезь па той лесьвіцы, і апынесься якраз перад лябараторыяй Калома. Дарэчы, той худы за прылаўкам — Фартуна, наш квартырмайстар. Ты ўжо зь ім гаварыў? Ён раздае штодзённыя порцыі балотніку."
+  belarusian: "Так — проста ўзьлезь па той лесьвіцы, і апынесься якраз перад лябараторыяй Калома. Дарэчы, той худы за прылаўкам — Фартуна, наш інтэндант. Ты ўжо зь ім гаварыў? Ён раздае штодзённыя порцыі балотніку."
 pc_psionic_herb_info_05_02:
   belarusian: "Ведаеш, я, мабыць, затрымаюся тут крыху і выкуру адну. Калі, як вернесься, мяне ня будзе — знойдзеш мяне каля ўваходу."
 pc_psionic_iamhurt_info_05_02:
@@ -420,7 +420,7 @@ pc_psionic_soon_info_05_02:
 pc_psionic_soon_info_15_01:
   belarusian: "Колькі яшчэ ісьці?"
 pc_psionic_story_info_05_02:
-  belarusian: "Гэта грамата на ўладаньне — дакумэнт, які дае права ўласнасьці на гэтыя горы і крэпасьць. Мусіць, належаў шляхціцу, які тут жыў."
+  belarusian: "Гэта грамата на ўласнасьць — хто яе мае, таму належаць гэтыя горы і крэпасьць. Мусіць, засталася ад шляхціца, які тут жыў."
 pc_psionic_story_info_05_05:
   belarusian: "Не, але калі Бар’ер упадзе, за яе можна будзе ўзяць цэлае багацьце."
 pc_psionic_story_info_15_04:

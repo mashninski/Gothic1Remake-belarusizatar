@@ -1,4 +1,4 @@
-# Беларускі пераклад (тарашкевіца) · skill · v1.0 · аўтар перакладу: mashninski
+# Беларускі пераклад (тарашкевіца) · skill · v1.1 · аўтар перакладу: mashninski
 ge_skill_orcish:
   belarusian: "Аркская мова"
 skill_acrobatics_trained_description:
@@ -44,7 +44,7 @@ skill_crafting_blacksmith:
 skill_crafting_blacksmith_description:
   belarusian: "Уменьне каваць зброю з сыравіны. Далейшае навучаньне адкрывае больш складаныя віды зброі."
 skill_crafting_blacksmith_master:
-  belarusian: "Двухручнае кавальства"
+  belarusian: "Каваньне двухручнай зброі"
 skill_crafting_blacksmith_master_description:
   belarusian: "Майстэрства каля горна дазваляе табе каваць двухручную зброю."
 skill_crafting_blacksmith_master_learningdescription0:
@@ -52,7 +52,7 @@ skill_crafting_blacksmith_master_learningdescription0:
 skill_crafting_blacksmith_master_learningdescription1:
   belarusian: "Ты вывучыш некалькі простых чарцяжоў двухручнай зброі."
 skill_crafting_blacksmith_trained:
-  belarusian: "Аднаручнае кавальства"
+  belarusian: "Каваньне аднаручнай зброі"
 skill_crafting_blacksmith_trained_description:
   belarusian: "Ты засвоіў асновы кавальства і можаш каваць розную аднаручную зброю."
 skill_crafting_blacksmith_trained_learningdescription0:
@@ -70,9 +70,9 @@ skill_crafting_inscription_learningdescription0:
 skill_crafting_inscription_learningdescription1:
   belarusian: "Ты вывучыш некалькі простых надпісаў."
 skill_diving_trained_description:
-  belarusian: "Ты можаш даўжэй трымаць дыханьне пад вадой."
+  belarusian: "Ты можаш даўжэй затрымліваць дыханьне пад вадой."
 skill_diving_trained_learningdescription0:
-  belarusian: "Паляпшае дыханьне пад вадой."
+  belarusian: "Ты даўжэй вытрымліваеш пад вадой."
 skill_hunting_claw:
   belarusian: "Здабыць кіпцюры"
 skill_hunting_claw_description:
@@ -122,15 +122,15 @@ skill_hunting_shadowbeasthorn:
 skill_hunting_shadowbeasthorn_description:
   belarusian: "Дазваляе як сьлед здымаць рогі са змрочнікаў."
 skill_hunting_skin:
-  belarusian: "Здабыць скуру"
+  belarusian: "Здабыць шкуру"
 skill_hunting_skin_description:
-  belarusian: "Дазваляе як сьлед здымаць скуру з рэптыліяў."
+  belarusian: "Дазваляе як сьлед здымаць шкуру з рэптыліяў."
 skill_hunting_skin_learningdescription0:
-  belarusian: "Ты ўмееш здабываць скуру."
+  belarusian: "Ты ўмееш здабываць шкуру."
 skill_hunting_skinswampshark:
-  belarusian: "Здабыць скуру акулы"
+  belarusian: "Здабыць шкуру акулы"
 skill_hunting_skinswampshark_description:
-  belarusian: "Дазваляе як сьлед здымаць скуру з балотных акул."
+  belarusian: "Дазваляе як сьлед здымаць шкуру з балотных акул."
 skill_hunting_skullarmor:
   belarusian: "Здабыць чарапны панцыр"
 skill_hunting_skullarmor_description:
@@ -160,7 +160,7 @@ skill_hunting_tongueoffire_description:
 skill_hunting_trollhorn:
   belarusian: "Здабыць рог"
 skill_hunting_trollhorn_description:
-  belarusian: "Дазваляе як сьлед здымаць рогі з тролей."
+  belarusian: "Дазваляе як сьлед здымаць рогі з троляў."
 skill_hunting_ulumulu:
   belarusian: "Здабыць Улу-Мулу"
 skill_hunting_ulumulu_description:
@@ -170,13 +170,13 @@ skill_lockpicking:
 skill_lockpicking_description:
   belarusian: "Дазваляе адчыняць замкнёныя скрыні і дзьверы. Чым вышэйшы ўзровень уменьня, тым больш памылак можна зрабіць, перш чым адмычка зламаецца, і тым прасьцейшыя замкі."
 skill_lockpicking_master_description:
-  belarusian: "Твой досьвед дазваляе зрабіць да шасьці памылак, перш чым адмычка зламаецца. Акрамя таго, у кожным замку прыбіраюцца дзьве ключавыя сувязі, і адчыніць яго значна прасьцей."
+  belarusian: "Твой досьвед дазваляе зрабіць да шасьці памылак, перш чым адмычка зламаецца. Акрамя таго, у кожным замку на дзьве ключавыя сувязі менш, і адчыніць яго значна прасьцей."
 skill_lockpicking_master_learningdescription0:
   belarusian: "Ты можаш зрабіць да шасьці памылак, перш чым зламаеш адмычку."
 skill_lockpicking_master_learningdescription1:
   belarusian: "Спрашчае замкі: прыбірае сувязь паміж дзьвюма дэталямі."
 skill_lockpicking_trained_description:
-  belarusian: "Ты можаш зрабіць да чатырох памылак, перш чым адмычка зламаецца. Зламаная адмычка больш не скідае прагрэс узлому. Акрамя таго, у кожным замку прыбіраецца адна ключавая сувязь, і адчыніць яго значна прасьцей."
+  belarusian: "Ты можаш зрабіць да чатырох памылак, перш чым адмычка зламаецца. Зламаная адмычка больш не скідае прагрэс узлому. Акрамя таго, у кожным замку на адну ключавую сувязь менш, і адчыніць яго значна прасьцей."
 skill_lockpicking_trained_learningdescription0:
   belarusian: "Зламаная адмычка не скідае прагрэс узлому."
 skill_lockpicking_trained_learningdescription1:
@@ -264,7 +264,7 @@ skill_melee_onehanded_master_learningdescription0:
 skill_melee_onehanded_master_learningdescription1:
   belarusian: "Павялічвае шанец крытычнага ўдару аднаручнай зброяй."
 skill_melee_onehanded_master_learningdescription2:
-  belarusian: "Можна завяршаць камбо аднаручнай зброяй дабіваньнем."
+  belarusian: "Камбо аднаручнай зброяй можна завяршаць дабіваньнем."
 skill_melee_onehanded_master_learningdescription3:
   belarusian: "Можна ўжываць рыпост пасьля парыраваньня."
 skill_melee_onehanded_master_learningdescription4:
@@ -294,7 +294,7 @@ skill_melee_orc_master_learningdescription0:
 skill_melee_orc_master_learningdescription1:
   belarusian: "Павялічвае шанец крытычнага ўдару аркскай зброяй."
 skill_melee_orc_master_learningdescription2:
-  belarusian: "Можна завяршаць камбо аркскай зброяй дабіваньнем."
+  belarusian: "Камбо аркскай зброяй можна завяршаць дабіваньнем."
 skill_melee_orc_master_learningdescription3:
   belarusian: "Можна адказаць рыпостам пасьля парыраваньня."
 skill_melee_orc_master_learningdescription4:
@@ -324,7 +324,7 @@ skill_melee_twohanded_master_learningdescription0:
 skill_melee_twohanded_master_learningdescription1:
   belarusian: "Павялічвае шанец крытычнага ўдару двухручнай зброяй."
 skill_melee_twohanded_master_learningdescription2:
-  belarusian: "Можна завяршаць камбо двухручнай зброяй дабіваньнем."
+  belarusian: "Камбо двухручнай зброяй можна завяршаць дабіваньнем."
 skill_melee_twohanded_master_learningdescription3:
   belarusian: "Можна адказаць рыпостам пасьля парыраваньня."
 skill_melee_twohanded_master_learningdescription4:
@@ -356,7 +356,7 @@ skill_orcish_master_learningdescription0:
 skill_orcish_skilled_learningdescription0:
   belarusian: "Ты крыху разумееш аркскую мову."
 skill_orcish_trained_description:
-  belarusian: "Ты ведаеш асновы аркскай мовы і разумееш частку іхняй гаворкі."
+  belarusian: "Ты ведаеш асновы аркскай мовы і часткова разумееш, што гавораць оркі."
 skill_orcish_untrained_description:
   belarusian: "Ты не разумееш аркскай мовы."
 skill_pickpocketing_description:
@@ -376,25 +376,25 @@ skill_pickpocketing_trained_learningdescription1:
 skill_pickpocketing_untrained_description:
   belarusian: "Ты можаш паспрабаваць абчысьціць чужую кішэню, але шанцы на посьпех вельмі малыя."
 skill_ranged_bow_description:
-  belarusian: "Вызначае, наколькі ўмела ты страляеш з луку: хуткасьць прыцэльваньня, дакладнасьць і здольнасьць прычыняць крытычныя пашкоджаньні."
+  belarusian: "Вызначае, наколькі ўмела ты страляеш з лука: хуткасьць прыцэльваньня, дакладнасьць і здольнасьць прычыняць крытычныя пашкоджаньні."
 skill_ranged_bow_master_description:
   belarusian: "Майстэрства дазваляе нашмат хутчэй нацягваць цеціву і цэліцца. Дакладнасьць вышэйшая, а крытычныя ўдары прычыняюць значна больш пашкоджаньняў."
 skill_ranged_bow_master_learningdescription0:
-  belarusian: "Ты хутчэй нацягваеш цеціву і цэлісься з луку."
+  belarusian: "Ты хутчэй нацягваеш цеціву і цэлісься з лука."
 skill_ranged_bow_master_learningdescription1:
-  belarusian: "Ты страляеш з луку дакладней."
+  belarusian: "Ты страляеш з лука дакладней."
 skill_ranged_bow_master_learningdescription2:
-  belarusian: "Ты прычыняеш больш крытычных пашкоджаньняў з луку."
+  belarusian: "Ты прычыняеш больш крытычных пашкоджаньняў з лука."
 skill_ranged_bow_trained_description:
   belarusian: "Ты хутчэй нацягваеш лук і цэлісься. Дакладнасьць вышэйшая, і ты можаш наносіць крытычныя ўдары."
 skill_ranged_bow_trained_learningdescription0:
-  belarusian: "Ты хутчэй нацягваеш цеціву і цэлісься з луку."
+  belarusian: "Ты хутчэй нацягваеш цеціву і цэлісься з лука."
 skill_ranged_bow_trained_learningdescription1:
-  belarusian: "Ты страляеш з луку дакладней."
+  belarusian: "Ты страляеш з лука дакладней."
 skill_ranged_bow_trained_learningdescription2:
-  belarusian: "Можна наносіць крытычныя ўдары з луку."
+  belarusian: "Можна наносіць крытычныя ўдары з лука."
 skill_ranged_bow_untraineddescriptions:
-  belarusian: "Ты можаш страляць з луку, але цеціву нацягваеш і цэлісься павольна, а дакладнасьць нізкая."
+  belarusian: "Ты можаш страляць з лука, але цеціву нацягваеш і цэлісься павольна, а дакладнасьць нізкая."
 skill_ranged_crossbow_description:
   belarusian: "Вызначае, наколькі ўмела ты страляеш з арбалета: хуткасьць перазараджаньня, дакладнасьць і здольнасьць прычыняць крытычныя пашкоджаньні."
 skill_ranged_crossbow_master_description:

@@ -1,6 +1,6 @@
-# Беларускі пераклад (тарашкевіца) · loading · v1.0 · аўтар перакладу: mashninski
+# Беларускі пераклад (тарашкевіца) · loading · v1.1 · аўтар перакладу: mashninski
 storyloadingscreen_cainereveal:
-  belarusian: "Кэйн загінуў ад рукі неўміручага орка. Але цікавейшы быў той амулет — найперш для самога альхіміка."
+  belarusian: "Кэйн загінуў ад рукі нежывога орка. Але цікавейшы быў той амулет — найперш для самога альхіміка."
 storyloadingscreen_cainesearch:
   belarusian: "Доказы, знойдзеныя ў хаціне Кэйна, указвалі на Закінутую шахту."
 storyloadingscreen_cainestart:
@@ -32,9 +32,9 @@ storyloadingscreen_greatprayerlukor:
 storyloadingscreen_greatprayerquest:
   belarusian: "Усё ў той відзежы, здавалася, паказвала на аркскія могілкі…"
 storyloadingscreen_laresmole:
-  belarusian: "Вучань Кор Калома зьнік — а ў Ларэса ня ладзілася з Кэйнавымі пастаўкамі балотніку, таму ён хацеў, каб нехта з тым пагаварыў…"
+  belarusian: "Вучань Кор Калома зьнік — а Кэйн спазьняўся з пастаўкамі балотніку, таму Ларэс хацеў, каб нехта зь ім пагаварыў…"
 storyloadingscreen_miltenalmanach:
-  belarusian: "Як высьветлілася, апошнім альманах меў Мільтэн — а потым страціў: на яго напала зграя гоблінаў…"
+  belarusian: "Як высьветлілася, апошнім альманах трымаў Мільтэн — і страціў, калі на яго напала зграя гоблінаў…"
 storyloadingscreen_newcampconvoy:
   belarusian: "Каб сябе паказаць, яму заставалася выканаць апошняе даручэньне Ларэса: напасьці на абоз Старога лягера."
 storyloadingscreen_newcampjoined:
@@ -46,7 +46,7 @@ storyloadingscreen_oldcampgomez:
 storyloadingscreen_oldcampjoined:
   belarusian: "Ён стаў адным зь Ценяў Старога лягера. Але грэшнікам спакою няма…"
 storyloadingscreen_oldcamplist:
-  belarusian: "Дыега даў яму яшчэ адно даручэньне: прынесьці са Старой шахты сьпіс патрэбаў."
+  belarusian: "Дыега даў яму яшчэ адно даручэньне: прынесьці са Старой шахты сьпіс паставак."
 storyloadingscreen_oldcampstart:
   belarusian: "Каб стаць сваім у Старым лягеры, яму яшчэ трэба было ўгаварыць колькі чалавек замовіць за яго слова…"
 storyloadingscreen_oldminenest:
@@ -80,7 +80,7 @@ storyloadingscreen_urizielcharged:
 storyloadingscreen_urizielstart:
   belarusian: "Ён вярнуўся зь мячом Урызіэль — вось толькі каштоўныя камяні, у якіх уся сіла мяча, мусіць, засталіся дзесьці ў храме…"
 storyloadingscreen_urizielxardas:
-  belarusian: "Камяням патрэбны быў зарад энэргіі ад вялікай магічнай крыніцы. Напрыклад, ад рудной гары…"
+  belarusian: "Камяням патрэбны быў зарад энэргіі ад вялікай магічнай крыніцы. Напрыклад, ад руднай гары…"
 storyloadingscreen_xardasgatekeeper:
   belarusian: "Яго спыніў дэман, які вартуе вежу. Каб прайсьці міма яго, патрэбныя тры сэрцы големаў…"
 storyloadingscreen_xardasquest:
@@ -90,7 +90,7 @@ storyloadingscreen_xardasstart:
 storyloadingscreen_yberionalmanach:
   belarusian: "Ю’Бэрыёну спатрэбіўся пэўны альманах зь бібліятэкі магаў Агню."
 storyloadingscreen_yberionfocus:
-  belarusian: "Здабыць камень-фокус удалося не зусім па пляне — у Ніраса нешта нібыта зламалася ў галаве. Ці не ў камені справа? Ці ў Сьпячым? Ю’Бэрыёна гэта дакладна зацікавіць."
+  belarusian: "Здабыць камень-фокус удалося не зусім паводле пляну — у Ніраса нешта нібыта зламалася ў галаве. Ці не ў камені справа? Ці ў Сьпячым? Ю’Бэрыёна гэта напэўна зацікавіць."
 storyloadingscreen_yberionquest:
   belarusian: "Ю’Бэрыён паслаў яго разам зь Нірасам па камень-фокус."
 storyloadingscreen_yberionstart:

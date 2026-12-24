@@ -1,4 +1,4 @@
-# Беларускі пераклад (тарашкевіца) · attribute · v1.0 · аўтар перакладу: mashninski
+# Беларускі пераклад (тарашкевіца) · attribute · v1.1 · аўтар перакладу: mashninski
 attributeset_armor_resistance_blunt:
   belarusian: "Дробячы"
 attributeset_armor_resistance_blunt_description:
@@ -10,7 +10,7 @@ attributeset_armor_resistance_edge_description:
 attributeset_armor_resistance_energy:
   belarusian: "Энэргія"
 attributeset_armor_resistance_energy_description:
-  belarusian: "Зьмяншае пашкоджаньні ад нападаў магічнай энэргіяй, такіх як маланкі."
+  belarusian: "Зьмяншае пашкоджаньні ад нападаў магічнай энэргіяй, накшталт маланак."
 attributeset_armor_resistance_falling:
   belarusian: "Падзеньне"
 attributeset_armor_resistance_falling_description:

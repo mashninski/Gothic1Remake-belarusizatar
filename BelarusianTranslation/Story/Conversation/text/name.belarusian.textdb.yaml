@@ -1,6 +1,6 @@
-# Беларускі пераклад (тарашкевіца) · name · v1.0 · аўтар перакладу: mashninski
+# Беларускі пераклад (тарашкевіца) · name · v1.1 · аўтар перакладу: mashninski
 am_uow_undeadorctempleguard01_3032:
-  belarusian: "Неўміручы орк"
+  belarusian: "Нежывы орк"
 bc_ban_arlin_852:
   belarusian: "Арлін"
 bc_ban_bandit_01:
@@ -228,17 +228,17 @@ grd_armor_mid_h_01:
 grd_armor_mid_h_02:
   belarusian: "Баявыя пальчаткі і набедранікі II"
 grd_armor_mid_l_01:
-  belarusian: "Нарукаўі і пояс I"
+  belarusian: "Нарукаўнікі і пояс I"
 grd_armor_mid_l_02:
-  belarusian: "Нарукаўі і пояс II"
+  belarusian: "Нарукаўнікі і пояс II"
 grd_armor_mid_m_01:
-  belarusian: "Узмоцненыя нарукаўі і набедранікі I"
+  belarusian: "Узмоцненыя нарукаўнікі і набедранікі I"
 grd_armor_mid_m_02:
-  belarusian: "Узмоцненыя нарукаўі і набедранікі II"
+  belarusian: "Узмоцненыя нарукаўнікі і набедранікі II"
 grd_armor_top_h_01:
   belarusian: "Нагруднік"
 grd_armor_top_h_02:
-  belarusian: "Нагруднік са скуры змрочніка"
+  belarusian: "Нагруднік са шкуры змрочніка"
 grd_armor_top_l_01:
   belarusian: "Наплечнікі I"
 grd_armor_top_l_02:
@@ -346,9 +346,9 @@ nc_nov_baalisidro_1333:
 nc_nov_baalkagan_1332:
   belarusian: "Баал Каган"
 nc_org_bouncer01_875:
-  belarusian: "Вышыбала"
+  belarusian: "Выкідала"
 nc_org_bouncer02_876:
-  belarusian: "Вышыбала"
+  belarusian: "Выкідала"
 nc_org_bruce_828:
   belarusian: "Брус"
 nc_org_buster_833:
@@ -522,7 +522,7 @@ nov_armor:
 nov_armor_bot_l_01:
   belarusian: "Абмоткі"
 nov_armor_description:
-  belarusian: "Шаты вучняў. Дае лёгкую абарону."
+  belarusian: "Шаты вучняў. Даюць лёгкую абарону."
 nov_armor_mid_m_01:
   belarusian: "Пояс Брацтва"
 nov_armor_top_h_01:
@@ -1034,17 +1034,17 @@ org_armor_bot_m_02:
 org_armor_description:
   belarusian: "Скура, футра і тканіна — так ходзяць бандыты Новага лягера."
 org_armor_mid_h_01:
-  belarusian: "Скураны пояс і нарукаўі з пласьцінамі I"
+  belarusian: "Скураны пояс і нарукаўнікі з пласьцінамі I"
 org_armor_mid_h_02:
-  belarusian: "Скураны пояс і нарукаўі з пласьцінамі II"
+  belarusian: "Скураны пояс і нарукаўнікі з пласьцінамі II"
 org_armor_mid_l_01:
-  belarusian: "Скураны пояс і нарукаўі I"
+  belarusian: "Скураны пояс і нарукаўнікі I"
 org_armor_mid_l_02:
-  belarusian: "Скураны пояс і нарукаўі II"
+  belarusian: "Скураны пояс і нарукаўнікі II"
 org_armor_mid_m_01:
-  belarusian: "Пояс і нарукаўі з клёпанай скуры I"
+  belarusian: "Пояс і нарукаўнікі з клёпанай скуры I"
 org_armor_mid_m_02:
-  belarusian: "Пояс і нарукаўі з клёпанай скуры II"
+  belarusian: "Пояс і нарукаўнікі з клёпанай скуры II"
 org_armor_top_h_01:
   belarusian: "Футравая безрукаўка і наплечнікі I"
 org_armor_top_h_02:
@@ -1460,17 +1460,17 @@ sld_armor_bot_m_02:
 sld_armor_description:
   belarusian: "Моцны дасьпех наймітаў. Трывалы, і яго можна добра ўзмацніць."
 sld_armor_mid_h_01:
-  belarusian: "Пояс, сталёвыя нарукаўі і набедранікі I"
+  belarusian: "Пояс, сталёвыя нарукаўнікі і набедранікі I"
 sld_armor_mid_h_02:
-  belarusian: "Пояс, сталёвыя нарукаўі і набедранікі II"
+  belarusian: "Пояс, сталёвыя нарукаўнікі і набедранікі II"
 sld_armor_mid_l_01:
-  belarusian: "Пояс і скураныя нарукаўі I"
+  belarusian: "Пояс і скураныя нарукаўнікі I"
 sld_armor_mid_l_02:
-  belarusian: "Пояс і скураныя нарукаўі II"
+  belarusian: "Пояс і скураныя нарукаўнікі II"
 sld_armor_mid_m_01:
-  belarusian: "Пояс і сталёвыя нарукаўі I"
+  belarusian: "Пояс і сталёвыя нарукаўнікі I"
 sld_armor_mid_m_02:
-  belarusian: "Пояс і сталёвыя нарукаўі II"
+  belarusian: "Пояс і сталёвыя нарукаўнікі II"
 sld_armor_top_h_01:
   belarusian: "Нагруднік на футры I"
 sld_armor_top_h_02:
@@ -1514,7 +1514,7 @@ st_tpl_templar14_1461:
 st_tpl_templar15_1462:
   belarusian: "Храмоўнік"
 stt_armor:
-  belarusian: "Вопратка Ценю"
+  belarusian: "Вопратка Ценя"
 stt_armor_bot_h_01:
   belarusian: "Высокія боты і сьцёганыя нагавіцы I"
 stt_armor_bot_h_02:
@@ -1562,11 +1562,11 @@ tpl_armor_bot_l_01:
 tpl_armor_description:
   belarusian: "Дае ўладальніку абарону і фанатычную рашучасьць."
 tpl_armor_mid_h_01:
-  belarusian: "Пласьцінчатыя нарукаўі і пояс"
+  belarusian: "Пласьцінчатыя нарукаўнікі і пояс"
 tpl_armor_mid_l_01:
-  belarusian: "Скураныя нарукаўі"
+  belarusian: "Скураныя нарукаўнікі"
 tpl_armor_mid_m_01:
-  belarusian: "Пласьцінчатыя нарукаўі"
+  belarusian: "Пласьцінчатыя нарукаўнікі"
 tpl_armor_top_h_01:
   belarusian: "Лямэлярны нагруднік і наплечнікі"
 tpl_armor_top_l_01:

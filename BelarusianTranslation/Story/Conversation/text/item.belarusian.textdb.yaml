@@ -1,4 +1,4 @@
-# Беларускі пераклад (тарашкевіца) · item · v1.0 · аўтар перакладу: mashninski
+# Беларускі пераклад (тарашкевіца) · item · v1.1 · аўтар перакладу: mashninski
 document-itwr_book_chromanin_02-description:
   belarusian: "Храманін 2"
 document-itwr_book_chromanin_03-description:
@@ -68,7 +68,7 @@ itar_rune_pyrokinesis_description:
 itar_rune_sleep_description:
   belarusian: "Час ненадоўга заплюшчыць вочы."
 itar_rune_stormfist_description:
-  belarusian: "Удар, як навальніца, нішчыць усё, да чаго дакранаецца."
+  belarusian: "Удар, нібы віхура: нішчыць усё, да чаго дакранецца."
 itar_rune_stormoffire:
   belarusian: "Вогненная бура"
 itar_rune_stormoffire_description:
@@ -140,7 +140,7 @@ itar_scroll_pyrokinesis_description:
 itar_scroll_shrink:
   belarusian: "Памяншэньне троля"
 itar_scroll_shrink_description:
-  belarusian: "Нават найвялікшыя тролі выглядаюць малымі."
+  belarusian: "Робіць малымі нават найвялікшых троляў."
 itar_scroll_sleep_description:
   belarusian: "Табе цяпер трэба адпачыць."
 itar_scroll_stormfist_description:
@@ -150,19 +150,19 @@ itar_scroll_stormoffire:
 itar_scroll_stormoffire_description:
   belarusian: "Гнеў Інаса."
 itar_scroll_summonarmyofdarkness:
-  belarusian: "Заклік войска цемры"
+  belarusian: "Выкліканьне войска цемры"
 itar_scroll_summonarmyofdarkness_description:
   belarusian: "Слугі Бэліяра паўстаюць зь зямлі."
 itar_scroll_summondemon:
-  belarusian: "Заклік дэмана"
+  belarusian: "Выкліканьне дэмана"
 itar_scroll_summondemon_description:
   belarusian: "Воін зь іншай сфэры. Жах для кожнага, хто стане яму на шляху."
 itar_scroll_summongolem:
-  belarusian: "Заклік голема"
+  belarusian: "Выкліканьне голема"
 itar_scroll_summongolem_description:
-  belarusian: "Магія ператварэньня стыхій. Голем умее толькі дзьве рэчы: ісьці сьледам і біць."
+  belarusian: "Магія ператварэньня стыхіяў. Голем умее толькі дзьве рэчы: ісьці сьледам і біць."
 itar_scroll_summonskeletons:
-  belarusian: "Заклік шкілетаў"
+  belarusian: "Выкліканьне шкілетаў"
 itar_scroll_summonskeletons_description:
   belarusian: "Падымае косьці да нежыцьця."
 itar_scroll_telekinesis_description:
@@ -170,7 +170,7 @@ itar_scroll_telekinesis_description:
 itar_scroll_teleporttomagiciansofwater:
   belarusian: "Тэлепорт да магаў Вады"
 itar_scroll_teleporttoorccementery:
-  belarusian: "Аркскія чары тэлепорту"
+  belarusian: "Аркскія чары тэлепартацыі"
 itar_scroll_teleporttosleeperstemple:
   belarusian: "Тэлепорт у Храм Сьпячага"
 itar_scroll_transformbiter:
@@ -266,9 +266,9 @@ itat_amulet_weapon:
 itat_biter_01:
   belarusian: "Кіпцюр кусакі"
 itat_biter_02:
-  belarusian: "Ікло кусакі"
+  belarusian: "Ікол кусакі"
 itat_biter_03:
-  belarusian: "Скура кусакі"
+  belarusian: "Шкура кусакі"
 itat_bloodfly_01:
   belarusian: "Крылы крывамухі"
 itat_bloodfly_02:
@@ -278,7 +278,7 @@ itat_bloodfly_03:
 itat_bloodhound_01:
   belarusian: "Зубы крывавага ганчака"
 itat_bloodhound_02:
-  belarusian: "Скура крывавага ганчака"
+  belarusian: "Шкура крывавага ганчака"
 itat_claws_01:
   belarusian: "Кіпцюры"
 itat_crawler_01:
@@ -290,7 +290,7 @@ itat_crawler_02_description:
 itat_crawlerqueen:
   belarusian: "Яйка паўзуна"
 itat_crawlerqueen_description:
-  belarusian: "Утрымлівае іхор паўзуноў."
+  belarusian: "Унутры — іхор паўзуноў."
 itat_damlurker_01:
   belarusian: "Кіпцюры цікуна з плаціны"
 itat_firegolem_01:
@@ -308,7 +308,7 @@ itat_firelizard_02:
 itat_firelizard_03:
   belarusian: "Вогненны сьпінны грэбень"
 itat_firelizard_04:
-  belarusian: "Скура вогненнай яшчаркі"
+  belarusian: "Шкура вогненнай яшчаркі"
 itat_firelizard_05:
   belarusian: "Вялікі вогненны язык"
 itat_harpy_01:
@@ -324,13 +324,13 @@ itat_icegolem_02:
 itat_lizard_01:
   belarusian: "Кіпцюр яшчаркі"
 itat_lizard_02:
-  belarusian: "Скура яшчаркі"
+  belarusian: "Шкура яшчаркі"
 itat_lizard_03:
   belarusian: "Касьцявы шчытак яшчаркі"
 itat_lurker_01:
   belarusian: "Кіпцюры цікуна"
 itat_lurker_02:
-  belarusian: "Скура цікуна"
+  belarusian: "Шкура цікуна"
 itat_lurker_03:
   belarusian: "Жабры цікуна"
 itat_meatbug_01:
@@ -338,9 +338,9 @@ itat_meatbug_01:
 itat_minecrawlerqueen_01:
   belarusian: "Пахучая залоза каралевы"
 itat_orcdog_01:
-  belarusian: "Ікло аркскага сабакі"
+  belarusian: "Ікол аркскага сабакі"
 itat_orcdog_02:
-  belarusian: "Скура аркскага сабакі"
+  belarusian: "Шкура аркскага сабакі"
 itat_razor_01:
   belarusian: "Кіпцюр брытвазуба"
 itat_razor_02:
@@ -370,7 +370,7 @@ itat_ring_mordrag:
 itat_ring_mordrag_description:
   belarusian: "Пярсьцёнак Мордрага — знак даверу."
 itat_ring_power:
-  belarusian: "Пярсьцёнак магутнасьці воіна"
+  belarusian: "Пярсьцёнак моцы воіна"
 itat_ring_projectile_01:
   belarusian: "Пярсьцёнак драўлянай скуры"
 itat_ring_projectile_02:
@@ -388,7 +388,7 @@ itat_ring_skill_01:
 itat_ring_skill_02:
   belarusian: "Пярсьцёнак вялікага спрыту"
 itat_ring_strong_01:
-  belarusian: "Пярсьцёнак магутнасьці"
+  belarusian: "Пярсьцёнак моцы"
 itat_ring_strong_02:
   belarusian: "Пярсьцёнак сілы"
 itat_ring_total_01:
@@ -404,19 +404,19 @@ itat_scavenger_01:
 itat_scavenger_02:
   belarusian: "Чэрапная пласьціна сьцярвятніка"
 itat_shadow_01:
-  belarusian: "Скура змрочніка"
+  belarusian: "Шкура змрочніка"
 itat_shadow_02:
   belarusian: "Рог змрочніка"
 itat_shadow_02_description:
   belarusian: "Рог змрочніка."
 itat_shadow_03:
-  belarusian: "Ікло змрочніка"
+  belarusian: "Ікол змрочніка"
 itat_shadow_04:
   belarusian: "Хрыбет змрочніка"
 itat_shadow_05:
   belarusian: "Рог вялікага змрочніка"
 itat_shadow_06:
-  belarusian: "Скура ледзянога змрочніка"
+  belarusian: "Шкура ледзянога змрочніка"
 itat_snapper_01:
   belarusian: "Кіпцюр кляцуна"
 itat_snapper_02:
@@ -428,7 +428,7 @@ itat_stonegolem_01_description:
 itat_stonegolem_02:
   belarusian: "Корань, прасякнуты рудой"
 itat_swampshark_01:
-  belarusian: "Скура балотнай акулы"
+  belarusian: "Шкура балотнай акулы"
 itat_swampshark_02:
   belarusian: "Зубы балотнай акулы"
 itat_swampshark_02_description:
@@ -442,19 +442,19 @@ itat_swampshark_04_description:
 itat_teeth_01:
   belarusian: "Зубы"
 itat_troll_01:
-  belarusian: "Скура троля"
+  belarusian: "Шкура троля"
 itat_troll_02:
-  belarusian: "Ікло троля"
+  belarusian: "Ікол троля"
 itat_troll_02_description:
-  belarusian: "Ікло троля."
+  belarusian: "Ікол троля."
 itat_troll_03:
-  belarusian: "Ікло вялікага троля"
+  belarusian: "Ікол вялікага троля"
 itat_troll_03_description:
   belarusian: "Іклы старога троля. Асаблівы трафэй."
 itat_wolf_01:
-  belarusian: "Воўчая скура"
+  belarusian: "Воўчая шкура"
 itat_wolf_02:
-  belarusian: "Воўчае ікло"
+  belarusian: "Воўчы ікол"
 itat_wolf_03:
   belarusian: "Воўчыя кіпцюры"
 item_ammo:
@@ -502,7 +502,7 @@ item_projectile_bolt:
 item_quest:
   belarusian: "Прадмет заданьня"
 item_recipe:
-  belarusian: "Інструкцыі"
+  belarusian: "Інструкцыя"
 item_recipe_alchemy:
   belarusian: "Формула"
 item_recipe_forge:
@@ -540,7 +540,7 @@ item_weapon_sword_twohand:
 item_weapon_torch_onehand:
   belarusian: "Паходня"
 item_writing:
-  belarusian: "Запіска"
+  belarusian: "Рукапіс"
 itfo_apple:
   belarusian: "Яблык"
 itfo_cabbage:
@@ -636,7 +636,7 @@ itfo_plants_towerwood_01:
 itfo_plants_trollbane:
   belarusian: "Тролебойная крапіва"
 itfo_plants_trollberrys_01:
-  belarusian: "Пасьлён тролей"
+  belarusian: "Пасьлён троляў"
 itfo_plants_velayis_01:
   belarusian: "Велаіс"
 itfo_plants_widow:
@@ -770,7 +770,7 @@ itke_banditcell_description:
 itke_berg_01:
   belarusian: "Ключ ад скрыні"
 itke_berg_01_description:
-  belarusian: "Ключ ад скрыні з горнай крэпасьці."
+  belarusian: "Ключ ад скрыні з Горнай крэпасьці."
 itke_brass:
   belarusian: "Латунны ключ"
 itke_captainship:
@@ -842,7 +842,7 @@ itke_lootcage_01:
 itke_lootcage_01_description:
   belarusian: "Ад павеці ў Зоне абмену."
 itke_merchantcellardoor:
-  belarusian: "Ключ Сантына"
+  belarusian: "Ключ Сантыны"
 itke_merchantcellardoor_description:
   belarusian: "Ад уваходу ў замкавы склеп."
 itke_om_02:
@@ -906,7 +906,7 @@ itls_torchburned:
 itls_torchburning:
   belarusian: "Паходня (запаленая)"
 itls_torchfirespit:
-  belarusian: "Паходня (для выдзьмуваньня агню)"
+  belarusian: "Паходня (факірская)"
 itmi_alchemy_alcohol_01:
   belarusian: "Чысты сьпірт"
 itmi_alchemy_flask:
@@ -954,7 +954,7 @@ itmi_smith_1h_axe_02:
 itmi_smith_1h_axe_hatchet_01:
   belarusian: "Нявострая сякерка"
 itmi_smith_1h_axe_old_01:
-  belarusian: "Нявострая паношаная сякера"
+  belarusian: "Нявострая спрацаваная сякера"
 itmi_smith_1h_axe_sickle_01:
   belarusian: "Нявостры серп"
 itmi_smith_1h_mace_01:
@@ -984,9 +984,9 @@ itmi_smith_1h_sword_02:
 itmi_smith_1h_sword_03:
   belarusian: "Нявостры меч стражніка"
 itmi_smith_1h_sword_04:
-  belarusian: "Нявостры баявы меч"
+  belarusian: "Нявостры меч бітвы"
 itmi_smith_1h_sword_05:
-  belarusian: "Нявостры ваенны меч"
+  belarusian: "Нявостры баявы меч"
 itmi_smith_1h_sword_bastard_02:
   belarusian: "Нявостры Мясьнік"
 itmi_smith_1h_sword_broad_01:
@@ -1040,7 +1040,7 @@ itmi_smith_blade_short:
 itmi_smith_blade_sickle:
   belarusian: "Сярпасты клінок"
 itmi_smith_blade_singleedge:
-  belarusian: "Аднабокі клінок"
+  belarusian: "Клінок з адным лязом"
 itmi_smith_gold:
   belarusian: "Золата"
 itmi_smith_head_battleaxe:
@@ -1060,7 +1060,7 @@ itmi_smith_head_morningstar:
 itmi_smith_head_pickaxe:
   belarusian: "Лязо кіркі"
 itmi_smith_head_poleaxe:
-  belarusian: "Лязо бярдыша"
+  belarusian: "Лязо бердыша"
 itmi_smith_head_scythe:
   belarusian: "Лязо касы"
 itmi_smith_head_warhammer:
@@ -1078,7 +1078,7 @@ itmi_smith_intermediate_blade_short:
 itmi_smith_intermediate_blade_sickle:
   belarusian: "Негартаваны сярпасты клінок"
 itmi_smith_intermediate_blade_singleedge:
-  belarusian: "Негартаваны аднабокі клінок"
+  belarusian: "Негартаваны клінок з адным лязом"
 itmi_smith_intermediate_head_battleaxe:
   belarusian: "Негартаванае лязо баявой сякеры"
 itmi_smith_intermediate_head_broadaxe:
@@ -1096,7 +1096,7 @@ itmi_smith_intermediate_head_morningstar:
 itmi_smith_intermediate_head_pickaxe:
   belarusian: "Негартаванае лязо кіркі"
 itmi_smith_intermediate_head_poleaxe:
-  belarusian: "Негартаванае лязо бярдыша"
+  belarusian: "Негартаванае лязо бердыша"
 itmi_smith_intermediate_head_scythe:
   belarusian: "Негартаванае лязо касы"
 itmi_smith_intermediate_head_warhammer:
@@ -1170,27 +1170,27 @@ itmi_stuff_silverware_01:
 itmi_urizielgem_01:
   belarusian: "Сьветасек"
 itmi_urizielgem_01_description:
-  belarusian: "Шліфаваны камень. Пасуе ў гняздо на зброі."
+  belarusian: "Шліфаваны камень. Пасуе да гнязда на зброі."
 itmi_urizielgem_02:
   belarusian: "Сьветланосец"
 itmi_urizielgem_02_description:
-  belarusian: "Шліфаваны камень. Пасуе ў гняздо на зброі."
+  belarusian: "Шліфаваны камень. Пасуе да гнязда на зброі."
 itmi_urizielgem_03:
   belarusian: "Аскепак часу"
 itmi_urizielgem_03_description:
-  belarusian: "Шліфаваны камень. Пасуе ў гняздо на зброі."
+  belarusian: "Шліфаваны камень. Пасуе да гнязда на зброі."
 itmi_urizielgem_04:
   belarusian: "Вока дэмана"
 itmi_urizielgem_04_description:
-  belarusian: "Шліфаваны камень. Пасуе ў гняздо на зброі."
+  belarusian: "Шліфаваны камень. Пасуе да гнязда на зброі."
 itmi_urizielgem_05:
   belarusian: "Камень выгнаньня"
 itmi_urizielgem_05_description:
-  belarusian: "Шліфаваны камень. Пасуе ў гняздо на зброі."
+  belarusian: "Шліфаваны камень. Пасуе да гнязда на зброі."
 itmi_wedel:
   belarusian: "Пальмавы ліст"
 itms_ashes:
-  belarusian: "Попел Ю’Бэрыёна"
+  belarusian: "Прах Ю’Бэрыёна"
 itms_ashes_description:
   belarusian: "Астанкі Настаўніка."
 itms_axe_bran:
@@ -1226,7 +1226,7 @@ itms_focus_01:
 itms_focus_01_description:
   belarusian: "Старажытны крышталь, што зьбірае і канцэнтруе магічную энэргію."
 itms_focus_02:
-  belarusian: "Фокус з Кан’ёна тролей"
+  belarusian: "Фокус з Кан’ёна троляў"
 itms_focus_02_description:
   belarusian: "Старажытны крышталь, што зьбірае і канцэнтруе магічную энэргію."
 itms_focus_03:
@@ -1250,7 +1250,7 @@ itms_plants_orcspore:
 itms_remedy:
   belarusian: "Лекі"
 itms_remedy_description:
-  belarusian: "Дапамагае загойваць пераломы і лячыць раны."
+  belarusian: "Дапамагае пры пераломах, загойвае раны."
 itms_scavengerwhistle:
   belarusian: "Сьвісток для сьцярвятніка"
 itms_scavengerwhistle_description:
@@ -1308,7 +1308,7 @@ itms_uriziel:
 itms_uriziel_description:
   belarusian: "Магутны клінок. Відаць, нешта важнае."
 itms_winch:
-  belarusian: "Зьняты калаўрот"
+  belarusian: "Зьнятая лябёдка"
 itms_worldsplitter:
   belarusian: "Сякач сьветаў"
 itmw_1h_axe_01:
@@ -1330,7 +1330,7 @@ itmw_1h_axe_lares:
 itmw_1h_axe_lares_description:
   belarusian: "Надзейная і сьмяротная ва ўмелых руках."
 itmw_1h_axe_old_01:
-  belarusian: "Паношаная сякера"
+  belarusian: "Спрацаваная сякера"
 itmw_1h_axe_sickle_01:
   belarusian: "Серп"
 itmw_1h_axe_silas:
@@ -1350,11 +1350,11 @@ itmw_1h_mace_04:
 itmw_1h_mace_club_01:
   belarusian: "Дубіна"
 itmw_1h_mace_fortuno:
-  belarusian: "Дубіна Фартуна"
+  belarusian: "Дубіна Фартуны"
 itmw_1h_mace_lester:
-  belarusian: "Пасярэднік Лестэра"
+  belarusian: "Міратворац Лестэра"
 itmw_1h_mace_lester_description:
-  belarusian: "Ужо не аднаго зьвера паставіла на месца."
+  belarusian: "Ужо не аднаго зьвера паставіў на месца."
 itmw_1h_mace_light_01:
   belarusian: "Дубіна (лёгкая булава)"
 itmw_1h_mace_nailmace_01:
@@ -1378,7 +1378,7 @@ itmw_1h_mace_war_03:
 itmw_1h_mace_war_03_description:
   belarusian: "Зроблены, каб крышыць і камяні, і чарапы."
 itmw_1h_mace_war_04:
-  belarusian: "Разьбівальнік сэрцаў"
+  belarusian: "Сэрцакрух"
 itmw_1h_mace_warhammer_01:
   belarusian: "Аркскі молат"
 itmw_1h_mace_warhammer_01_description:
@@ -1396,9 +1396,9 @@ itmw_1h_sword_02:
 itmw_1h_sword_03:
   belarusian: "Меч стражніка"
 itmw_1h_sword_04:
-  belarusian: "Баявы меч"
+  belarusian: "Меч бітвы"
 itmw_1h_sword_05:
-  belarusian: "Ваенны меч"
+  belarusian: "Баявы меч"
 itmw_1h_sword_arto:
   belarusian: "Меч Арты"
 itmw_1h_sword_arto_description:
@@ -1412,7 +1412,7 @@ itmw_1h_sword_bastard_03:
 itmw_1h_sword_bastard_04:
   belarusian: "Меч берсэрка"
 itmw_1h_sword_bastard_04_description:
-  belarusian: "Яго яшчэ называюць Забойцам оркаў"
+  belarusian: "Яго яшчэ называюць Забойцам оркаў."
 itmw_1h_sword_broad_01:
   belarusian: "Палаш"
 itmw_1h_sword_broad_01_description:
@@ -1446,7 +1446,7 @@ itmw_1h_sword_old_01:
 itmw_1h_sword_old_02:
   belarusian: "Стары меч"
 itmw_1h_sword_paw:
-  belarusian: "Удар Поў"
+  belarusian: "Удар лапы"
 itmw_1h_sword_qa:
   belarusian: "Меч Alkimia"
 itmw_1h_sword_raven:
@@ -1474,7 +1474,7 @@ itmw_1h_torch:
 itmw_2h_axe_gorn:
   belarusian: "Помста Горна"
 itmw_2h_axe_gorn_description:
-  belarusian: "У руках майстра наносіць жудасныя раны."
+  belarusian: "У руках майстра пакідае жудасныя раны."
 itmw_2h_axe_heavy_01:
   belarusian: "Вайсковая сякера"
 itmw_2h_axe_heavy_02:
@@ -1502,7 +1502,7 @@ itmw_2h_axe_old_03:
 itmw_2h_axe_orc_01:
   belarusian: "Круш Пах"
 itmw_2h_axe_orc_01_description:
-  belarusian: "Простая, цяжкая і жорстка дзейсная."
+  belarusian: "Простая, цяжкая і страшэнна дзейсная."
 itmw_2h_axe_orc_01_vorc:
   belarusian: "Круш Пах"
 itmw_2h_axe_orc_02:
@@ -1554,7 +1554,7 @@ itmw_2h_staff_scepter:
 itmw_2h_staff_ulumulu:
   belarusian: "Улу-Мулу"
 itmw_2h_staff_ulumulu_description:
-  belarusian: "Штандар штандараў."
+  belarusian: "Сьцяг сьцягоў."
 itmw_2h_staff_unorc:
   belarusian: "Ша-Ба-Накк"
 itmw_2h_sword_01:
@@ -1612,7 +1612,7 @@ itmw_2h_sword_wind_description:
 itrw_bow_diego:
   belarusian: "Лук Дыегі"
 itrw_bow_diego_description:
-  belarusian: "Майстэрскі зроблены доўгі лук."
+  belarusian: "Па-майстэрску зроблены доўгі лук."
 itrw_bow_long_01:
   belarusian: "Доўгі лук"
 itrw_bow_long_02:
@@ -1682,9 +1682,9 @@ itrw_crossbow_02:
 itrw_crossbow_03:
   belarusian: "Цяжкі арбалет"
 itrw_crossbow_04:
-  belarusian: "Арбалет вайны"
+  belarusian: "Баявы арбалет"
 itwr_book_arcanum:
-  belarusian: "Элемэнтарны арканум"
+  belarusian: "Арканум стыхіяў"
 itwr_book_artfighting:
   belarusian: "Мастацтва бою"
 itwr_book_battle_varant_01:
@@ -1770,13 +1770,13 @@ itwr_book_slave:
 itwr_book_tales:
   belarusian: "Кніга паданьняў"
 itwr_book_troll:
-  belarusian: "Старонка дзёньніка (паляўнічы на тролей)"
+  belarusian: "Старонка дзёньніка (паляўнічы на троляў)"
 itwr_book_true_power:
   belarusian: "Сапраўдная моц"
 itwr_book_zombie:
   belarusian: "Хадзячыя мерцьвякі"
 itwr_map_cliff:
-  belarusian: "Мапа шляху па скалах"
+  belarusian: "Мапа шляху да скалаў"
 itwr_map_focus:
   belarusian: "Мапа камянёў-фокусаў"
 itwr_map_lighthouse:
@@ -1790,7 +1790,7 @@ itwr_map_oldmine:
 itwr_map_oldminesc:
   belarusian: "Мапа шляху да Старой шахты"
 itwr_map_orc:
-  belarusian: "Мапа Аркскага анкляву"
+  belarusian: "Мапа Аркскага анклява"
 itwr_map_swampcamp:
   belarusian: "Мапа Балотнага лягера"
 itwr_map_temple:
@@ -1858,9 +1858,9 @@ itwr_scroll_balllightning:
 itwr_scroll_bran_01:
   belarusian: "Цыдулка з трупа на складзе карчмы"
 itwr_scroll_certificate:
-  belarusian: "Грамата (дарчая на ўласнасьць)"
+  belarusian: "Грамата на ўласнасьць"
 itwr_scroll_certificate_description:
-  belarusian: "Уладальнік гэтай граматы мае права на горную крэпасьць."
+  belarusian: "Уладальнік гэтай граматы мае права на Горную крэпасьць."
 itwr_scroll_crawlersoup:
   belarusian: "Рэцэпт: Суп з паўзуна"
 itwr_scroll_cronos:
@@ -1892,17 +1892,17 @@ itwr_scroll_kalom_description:
 itwr_scroll_letter_02_description:
   belarusian: "Калісьці на гэтым лісьце была пячатка, але яе зламалі."
 itwr_scroll_list:
-  belarusian: "Сьпіс патрэбаў Старой шахты"
+  belarusian: "Сьпіс паставак Старой шахты"
 itwr_scroll_list_description:
   belarusian: "Усё, што трэба Старой шахце."
 itwr_scroll_listnc:
-  belarusian: "Сьпіс патрэбаў Старой шахты (пашыраны)"
+  belarusian: "Сьпіс паставак Старой шахты (пашыраны)"
 itwr_scroll_listnc_description:
   belarusian: "Усё, што трэба Старой шахце. І крыху болей…"
 itwr_scroll_meatbugsauteed:
   belarusian: "Рэцэпт: Падсмажаны мясны жук"
 itwr_scroll_milten:
-  belarusian: "Абмен моцы"
+  belarusian: "Перадача моцы"
 itwr_scroll_mushroomstew:
   belarusian: "Рэцэпт: Грыбная поліўка"
 itwr_scroll_mysteriousnote:

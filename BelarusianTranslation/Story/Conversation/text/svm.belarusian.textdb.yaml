@@ -1,8 +1,8 @@
-# Беларускі пераклад (тарашкевіца) · svm · v1.0 · аўтар перакладу: mashninski
+# Беларускі пераклад (тарашкевіца) · svm · v1.1 · аўтар перакладу: mashninski
 gvl_g1hero_playerinteractionobjectdoesntwork_2:
   belarusian: "Вітаю."
 gvl_g1r_voice01_hero_playerinteractionobjectdoesntwork_1:
-  belarusian: "Не атрымліваецца."
+  belarusian: "Не выходзіць."
 gvl_g1r_voice02_corangar_addresspointoutcharacter_0:
   belarusian: "Ён там."
 gvl_g1r_voice02_corangar_reactioncombattaunttodeath_0:
@@ -188,7 +188,7 @@ gvl_g1r_voice25_addressgreetingfriendly_0:
 gvl_g1r_voice25_addresspointoutcharacter_0:
   belarusian: "Ён там."
 gvl_g1r_voice25_conversationdailyroutinepatrol_0:
-  belarusian: "Так трымаць!"
+  belarusian: "Гэтак і далей!"
 gvl_g1r_voice25_conversationpassbyscnov_0:
   belarusian: "Здароў, чалавеча."
 gvl_g1r_voice25_reactionsleepdisturbedintruder_0:
@@ -228,7 +228,7 @@ gvl_g1r_voice28_addressgreetingfriendly_0:
 gvl_g1r_voice28_addresspointoutcharacter_0:
   belarusian: "Ён там."
 gvl_g1r_voice28_conversationdailyroutinemartialtrainingnc_4:
-  belarusian: "Так трымаць!"
+  belarusian: "Гэтак і далей!"
 gvl_g1r_voice28_conversationpassby_0:
   belarusian: "Вітаю."
 gvl_g1r_voice28_reactionblockingoutofmyway_0:
@@ -274,7 +274,7 @@ gvl_g1r_voice30_addressgreetingoc_0:
 gvl_g1r_voice30_addresspointoutcharacter_0:
   belarusian: "Ён там."
 gvl_g1r_voice30_conversationdailyroutinepatrol_0:
-  belarusian: "Так трымаць!"
+  belarusian: "Гэтак і далей!"
 gvl_g1r_voice30_conversationpassbyncsldtosld_1:
   belarusian: "Прывітаньне."
 gvl_g1r_voice30_reactioncrimealarmcallguards_3:
@@ -290,7 +290,7 @@ gvl_g1r_voice30_reactionwatchfightendkilledgood_3:
 gvl_g1r_voice31_addresspointoutcharacter_0:
   belarusian: "Ён там."
 gvl_g1r_voice31_conversationdailyroutinepatrol_0:
-  belarusian: "Так трымаць!"
+  belarusian: "Гэтак і далей!"
 gvl_g1r_voice31_reactiongeneralnotnow_0:
   belarusian: "Не цяпер."
 gvl_g1r_voice31_reactionwarningweapondownmelee_0:
@@ -302,7 +302,7 @@ gvl_g1r_voice32_addressgreetingfriendly_0:
 gvl_g1r_voice32_addresspointoutcharacter_0:
   belarusian: "Ён там."
 gvl_g1r_voice32_conversationdailyroutinepatrol_0:
-  belarusian: "Так трымаць!"
+  belarusian: "Гэтак і далей!"
 gvl_g1r_voice32_reactionblockingoutofmyway_0:
   belarusian: "З дарогі, чалавеча!"
 gvl_g1r_voice32_reactioncombattaunttrainingfight_5:
@@ -324,7 +324,7 @@ gvl_g1r_voice33_addressgreetingoc_0:
 gvl_g1r_voice33_addresspointoutcharacter_0:
   belarusian: "Ён там."
 gvl_g1r_voice33_conversationdailyroutinepatrol_0:
-  belarusian: "Так трымаць!"
+  belarusian: "Гэтак і далей!"
 gvl_g1r_voice33_reactioncrimealarmcallguards_3:
   belarusian: "Варта! Сюды!"
 gvl_g1r_voice33_reactionlootitemweapon_2:
@@ -352,7 +352,7 @@ gvl_g1r_voice35_addressgreetingoc_0:
 gvl_g1r_voice35_addresspointoutcharacter_0:
   belarusian: "Ён там."
 gvl_g1r_voice35_conversationdailyroutinepatrol_0:
-  belarusian: "Так трымаць!"
+  belarusian: "Гэтак і далей!"
 gvl_g1r_voice35_conversationpassbyncsldtosld_1:
   belarusian: "Прывітаньне."
 gvl_g1r_voice35_reactioncombatstartmonsterorc_5:
@@ -378,7 +378,7 @@ gvl_g1r_voice36_addressgreetingfriendly_0:
 gvl_g1r_voice36_addresspointoutcharacter_0:
   belarusian: "Ён там."
 gvl_g1r_voice36_conversationdailyroutinepatrol_0:
-  belarusian: "Так трымаць!"
+  belarusian: "Гэтак і далей!"
 gvl_g1r_voice36_reactioncrimepickpocketingfailed_1:
   belarusian: "Рукі прэч!"
 gvl_g1r_voice36_reactionsleepdisturbedintruder_0:
@@ -462,7 +462,7 @@ gvl_g1r_voice41_addressgreetingfriendly_0:
 gvl_g1r_voice41_addresspointoutcharacter_0:
   belarusian: "Ён там."
 gvl_g1r_voice41_conversationdailyroutinepatrol_0:
-  belarusian: "Так трымаць!"
+  belarusian: "Гэтак і далей!"
 gvl_g1r_voice41_reactioncombatdamagecontrolledfriendly_0:
   belarusian: "Гэй! Глядзі мне!"
 gvl_g1r_voice41_reactioncombatstartyouaskedforit_0:
@@ -484,7 +484,7 @@ gvl_g1r_voice42_addressgreetingfriendly_0:
 gvl_g1r_voice42_addresspointoutcharacter_0:
   belarusian: "Вунь там."
 gvl_g1r_voice42_conversationdailyroutinepatrol_0:
-  belarusian: "Так трымаць!"
+  belarusian: "Гэтак і далей!"
 gvl_g1r_voice42_reactioncrimealarmcallguards_3:
   belarusian: "Варта! Сюды!"
 gvl_g1r_voice42_reactioncrimealertedpickpocket_1:
@@ -498,7 +498,7 @@ gvl_g1r_voice43_addressgreetingfriendly_0:
 gvl_g1r_voice43_addresspointoutcharacter_0:
   belarusian: "Ён там."
 gvl_g1r_voice43_conversationdailyroutinepatrol_0:
-  belarusian: "Так трымаць!"
+  belarusian: "Гэтак і далей!"
 gvl_g1r_voice43_conversationpassbyncsldtosld_1:
   belarusian: "Прывітаньне."
 gvl_g1r_voice43_reactioncombatstartyouaskedforit_0:
@@ -526,15 +526,15 @@ gvl_g1r_voice44_addressgreetingoc_0:
 gvl_g1r_voice44_addresspointoutcharacter_0:
   belarusian: "Ён там."
 gvl_g1r_voice44_conversationdailyroutinepatrol_0:
-  belarusian: "Так трымаць!"
+  belarusian: "Гэтак і далей!"
 gvl_g1r_voice44_reactionblockinginsistoutofmyway_0:
-  belarusian: "Ты што, глухі? ПРАЧ З ДАРОГІ!!"
+  belarusian: "Ты што, глухі? ПРЭЧ З ДАРОГІ!!"
 gvl_g1r_voice44_reactioncombatstartyouaskedforit_0:
   belarusian: "Сам напрасіўся!"
 gvl_g1r_voice44_reactioncrimealarmcallguards_3:
   belarusian: "Варта! Сюды!"
 gvl_g1r_voice44_reactioncrimepickpocketingfailed_1:
-  belarusian: "І што гэта павінна азначаць?"
+  belarusian: "Гэта што яшчэ такое?"
 gvl_g1r_voice44_reactiongeneralnotnow_0:
   belarusian: "Не цяпер."
 gvl_g1r_voice44_reactiongeneralsurprisegeneric_2:
@@ -546,7 +546,7 @@ gvl_g1r_voice45_addressgreetingfriendly_0:
 gvl_g1r_voice45_addresspointoutcharacter_0:
   belarusian: "Ён там."
 gvl_g1r_voice45_conversationdailyroutinepatrol_0:
-  belarusian: "Так трымаць!"
+  belarusian: "Гэтак і далей!"
 gvl_g1r_voice45_conversationpassby_3:
   belarusian: "Прывітаньне."
 gvl_g1r_voice45_conversationpassbyncsldtosld_1:
@@ -578,7 +578,7 @@ gvl_g1r_voice46_addressgreetingfriendly_0:
 gvl_g1r_voice46_addresspointoutcharacter_0:
   belarusian: "Ён там."
 gvl_g1r_voice46_conversationdailyroutinepatrol_0:
-  belarusian: "Так трымаць!"
+  belarusian: "Гэтак і далей!"
 gvl_g1r_voice46_conversationnovsleeperfoundambient1_0:
   belarusian: "Прачніся!"
 gvl_g1r_voice46_conversationpassbyncsldtosld_1:
@@ -624,7 +624,7 @@ gvl_g1r_voice48_addressgreetingfriendly_0:
 gvl_g1r_voice48_addresspointoutcharacter_0:
   belarusian: "Ён там."
 gvl_g1r_voice48_conversationdailyroutinepatrol_0:
-  belarusian: "Так трымаць!"
+  belarusian: "Гэтак і далей!"
 gvl_g1r_voice48_conversationpassbyncsldtosld_1:
   belarusian: "Прывітаньне."
 gvl_g1r_voice48_conversationpassbyscnov_0:
@@ -654,7 +654,7 @@ gvl_g1r_voice49_addressgreetingoc_0:
 gvl_g1r_voice49_addresspointoutcharacter_0:
   belarusian: "Ён там."
 gvl_g1r_voice49_conversationdailyroutinepatrol_0:
-  belarusian: "Так трымаць!"
+  belarusian: "Гэтак і далей!"
 gvl_g1r_voice49_reactiongeneralnotnow_0:
   belarusian: "Не цяпер."
 gvl_g1r_voice49_reactionsleepdisturbedinteraction_3:
@@ -864,7 +864,7 @@ svm_10_nolearnovermax:
 svm_10_nolearnyoualreadyknow:
   belarusian: "Каб стаць майстрам, спачатку трэба стаць дасьведчаным!"
 svm_10_nolearnyourebetter:
-  belarusian: "Цяпер у цябе ўжо лепей выходзіць!"
+  belarusian: "Ты ўжо і цяпер лепшы!"
 svm_10_notnow:
   belarusian: "Не цяпер."
 svm_10_nowwait:
@@ -898,7 +898,7 @@ svm_10_smalltalk06:
 svm_10_smalltalk07:
   belarusian: "…але нікому пра гэта ні слова, людзям ня трэба ведаць."
 svm_10_smalltalk08:
-  belarusian: "…такога больш не паўторыцца…"
+  belarusian: "…такога больш ня будзе…"
 svm_10_smalltalk09:
   belarusian: "…нешта ў гэтай гісторыі ўсё ж ёсьць…"
 svm_10_smalltalk10:
@@ -918,7 +918,7 @@ svm_10_smalltalk17:
 svm_10_smalltalk18:
   belarusian: "…слухаць тваю балбатню я больш ня буду…"
 svm_10_smalltalk19:
-  belarusian: "…спадзявайся на кагосьці — і трапіш у бяду, так ужо ёсьць…"
+  belarusian: "…спадзявайся на кагосьці — і трапіш у бяду, так яно заўсёды…"
 svm_10_smalltalk20:
   belarusian: "…сумняваюся, што гэта калі-небудзь зьменіцца…"
 svm_10_smalltalk22:
@@ -1002,7 +1002,7 @@ svm_10_youkilledmage:
 svm_10_youkilledmyfriend:
   belarusian: "На тваім сумленьні адзін з нашых. Яшчэ адна маленькая памылка — і наступны будзеш ты!"
 svm_10_youkilledncfolk:
-  belarusian: "Новы лягер панёс трагічную страту, і, здаецца, ты да гэтага датычны!"
+  belarusian: "Новы лягер напаткала трагічная страта, і, здаецца, ты да гэтага датычны!"
 svm_10_youkilledocfolk:
   belarusian: "Адзін са Старога лягера мёртвы, і ў сувязі зь ягонай сьмерцю называюць тваё імя…"
 svm_10_youkilledoneofus:
@@ -1010,7 +1010,7 @@ svm_10_youkilledoneofus:
 svm_10_youkilledpsifolk:
   belarusian: "У Брацтве на аднаго верніка менш, і ён на тваім сумленьні!"
 svm_10_youllbesorryforthis:
-  belarusian: "Ты гэта адчуеш! Гад!"
+  belarusian: "Ты яшчэ пра гэта пашкадуеш! Гад!"
 svm_10_youstillnothaveenough:
   belarusian: "Бачу, табе ў пысу захацелася!"
 svm_10_youstolefromebr:
@@ -1142,7 +1142,7 @@ svm_11_smalltalk06:
 svm_11_smalltalk07:
   belarusian: "…але нікому пра гэта ні слова, людзям ня трэба ведаць."
 svm_11_smalltalk08:
-  belarusian: "…такога больш не паўторыцца…"
+  belarusian: "…такога больш ня будзе…"
 svm_11_smalltalk09:
   belarusian: "…нешта ў гэтай гісторыі ўсё ж ёсьць, бо…"
 svm_11_smalltalk10:
@@ -1152,7 +1152,7 @@ svm_11_smalltalk11:
 svm_11_smalltalk12:
   belarusian: "…ня вер усяму, што чуеш…"
 svm_11_smalltalk13:
-  belarusian: "…але на ягоным месцы я б быць не хацеў, бо ён"
+  belarusian: "…але на ягоным месцы я б быць не хацеў, бо ён…"
 svm_11_smalltalk14:
   belarusian: "…і кожны раз тая самая гісторыя…"
 svm_11_smalltalk16:
@@ -1162,7 +1162,7 @@ svm_11_smalltalk17:
 svm_11_smalltalk18:
   belarusian: "…больш ня буду слухаць усю гэтую балбатню…"
 svm_11_smalltalk19:
-  belarusian: "…спадзявайся на кагосьці — і трапіш у бяду, так ужо ёсьць…"
+  belarusian: "…спадзявайся на кагосьці — і трапіш у бяду, так яно заўсёды…"
 svm_11_smalltalk20:
   belarusian: "…сумняваюся, што гэта калі-небудзь зьменіцца…"
 svm_11_smalltalk21:
@@ -1210,7 +1210,7 @@ svm_11_whatareyoudoing:
 svm_11_whatdidyouinthere:
   belarusian: "Што ты там рабіў? Зьнікні, пакуль я цябе не адлупцаваў!"
 svm_11_whatsthissupposedtobe:
-  belarusian: "І што гэта павінна азначаць?"
+  belarusian: "Гэта што яшчэ такое?"
 svm_11_whyyouareinhere:
   belarusian: "Гэта мая хаціна. Выйдзі, а то паклічу варту!"
 svm_11_wisemove:
@@ -1222,7 +1222,7 @@ svm_11_yesyes:
 svm_11_youaskedforit:
   belarusian: "Ня слухаеш — дык і нарвесься на бяду!"
 svm_11_youattackedmycharge:
-  belarusian: "Ты муціш спакой на маім участку! Цяпер мушу цябе прыкончыць!"
+  belarusian: "Ты парушаеш спакой на маім участку! Цяпер мушу цябе прыкончыць!"
 svm_11_youcankeepthecrap:
   belarusian: "Пакінь сабе, мне яно ўсё роўна не патрэбнае."
 svm_11_youdeaforwhat:
@@ -1246,7 +1246,7 @@ svm_11_youkilledmage:
 svm_11_youkilledmyfriend:
   belarusian: "Ты парушыў правіла нумар адзін! Ніякіх забойстваў!"
 svm_11_youkilledncfolk:
-  belarusian: "Новы лягер панёс трагічную страту, і, здаецца, ты да гэтага датычны!"
+  belarusian: "Новы лягер напаткала трагічная страта, і, здаецца, ты да гэтага датычны!"
 svm_11_youkilledocfolk:
   belarusian: "Адзін са Старога лягера мёртвы, і ў сувязі зь ягонай сьмерцю называюць тваё імя…"
 svm_11_youkilledoneofus:
@@ -1348,7 +1348,7 @@ svm_12_nolearnovermax:
 svm_12_nolearnyoualreadyknow:
   belarusian: "Каб стаць майстрам, спачатку трэба стаць дасьведчаным!"
 svm_12_nolearnyourebetter:
-  belarusian: "Цяпер у цябе ўжо лепей выходзіць!"
+  belarusian: "Ты ўжо і цяпер лепшы!"
 svm_12_notnow:
   belarusian: "Не цяпер."
 svm_12_nowwait:
@@ -1382,7 +1382,7 @@ svm_12_smalltalk06:
 svm_12_smalltalk07:
   belarusian: "…але нікому пра гэта ні слова, людзям ня трэба ведаць."
 svm_12_smalltalk08:
-  belarusian: "…такога больш не паўторыцца…"
+  belarusian: "…такога больш ня будзе…"
 svm_12_smalltalk09:
   belarusian: "…нешта ў гэтай гісторыі ўсё ж ёсьць…"
 svm_12_smalltalk10:
@@ -1402,7 +1402,7 @@ svm_12_smalltalk17:
 svm_12_smalltalk18:
   belarusian: "…больш ня буду слухаць усю гэтую балбатню…"
 svm_12_smalltalk19:
-  belarusian: "…спадзявайся на кагосьці — і трапіш у бяду, так ужо ёсьць…"
+  belarusian: "…спадзявайся на кагосьці — і трапіш у бяду, так яно заўсёды…"
 svm_12_smalltalk20:
   belarusian: "…сумняваюся, што гэта калі-небудзь зьменіцца…"
 svm_12_smalltalk21:
@@ -1446,7 +1446,7 @@ svm_12_watchyouraimangry:
 svm_12_weapondown:
   belarusian: "Што ты зьбіраесься рабіць са зброяй, чалавеча!"
 svm_12_wewillmeetagain:
-  belarusian: "У наступны раз усё будзе інакш!"
+  belarusian: "Наступным разам усё будзе інакш!"
 svm_12_whatareyoudoing:
   belarusian: "Гэй, ты сьляпы, ці што?"
 svm_12_whatdidyouinthere:
@@ -1490,7 +1490,7 @@ svm_12_youkilledmage:
 svm_12_youkilledmyfriend:
   belarusian: "На тваім сумленьні адзін з нашых. Яшчэ адна маленькая памылка — і наступны будзеш ты!"
 svm_12_youkilledncfolk:
-  belarusian: "Новы лягер панёс трагічную страту, і, здаецца, ты да гэтага датычны!"
+  belarusian: "Новы лягер напаткала трагічная страта, і, здаецца, ты да гэтага датычны!"
 svm_12_youkilledocfolk:
   belarusian: "Адзін са Старога лягера мёртвы, і ў сувязі зь ягонай сьмерцю называлі тваё імя…"
 svm_12_youkilledoneofus:
@@ -1586,7 +1586,7 @@ svm_13_magegreetings:
 svm_13_makeway:
   belarusian: "Прапусьці."
 svm_13_nevertrythatagain:
-  belarusian: "У наступны раз я цябе заб’ю!"
+  belarusian: "Наступным разам я цябе заб’ю!"
 svm_13_nolearnnopoints:
   belarusian: "Я нічога не магу цябе навучыць. Табе не хапае досьведу."
 svm_13_nolearnovermax:
@@ -1594,7 +1594,7 @@ svm_13_nolearnovermax:
 svm_13_nolearnyoualreadyknow:
   belarusian: "Каб стаць майстрам, спачатку трэба стаць дасьведчаным!"
 svm_13_nolearnyourebetter:
-  belarusian: "Цяпер у цябе ўжо лепей выходзіць!"
+  belarusian: "Ты ўжо і цяпер лепшы!"
 svm_13_notnow:
   belarusian: "Не цяпер!"
 svm_13_nowwait:
@@ -1628,7 +1628,7 @@ svm_13_smalltalk06:
 svm_13_smalltalk07:
   belarusian: "…але нікому пра гэта ні слова, людзям ня трэба ведаць."
 svm_13_smalltalk08:
-  belarusian: "…такога больш не паўторыцца…"
+  belarusian: "…такога больш ня будзе…"
 svm_13_smalltalk09:
   belarusian: "…нешта ў гэтай гісторыі ўсё ж ёсьць…"
 svm_13_smalltalk10:
@@ -1648,7 +1648,7 @@ svm_13_smalltalk17:
 svm_13_smalltalk18:
   belarusian: "…больш ня буду слухаць усю гэтую балбатню…"
 svm_13_smalltalk19:
-  belarusian: "…спадзявайся на кагосьці — і трапіш у бяду, так ужо ёсьць…"
+  belarusian: "…спадзявайся на кагосьці — і трапіш у бяду, так яно заўсёды…"
 svm_13_smalltalk20:
   belarusian: "…сумняваюся, што гэта калі-небудзь зьменіцца…"
 svm_13_smalltalk21:
@@ -1700,7 +1700,7 @@ svm_13_whatdidyouinthere:
 svm_13_whatsthissupposedtobe:
   belarusian: "Гэй, ты! Чаго ты тут крадзесься?"
 svm_13_whyyouareinhere:
-  belarusian: "Што ты тут робіш? Шуруй адсюль, а то паклічу варту!"
+  belarusian: "Што ты тут робіш? Змывайся адсюль, а то паклічу варту!"
 svm_13_wisemove:
   belarusian: "Пашанцавала табе! А я б з задавальненьнем адпаліраваў табе пысу!"
 svm_13_yeahwelldone:
@@ -1720,7 +1720,7 @@ svm_13_youdefeatedmewell:
 svm_13_youdefeatedmycomrade:
   belarusian: "Ня варта набліжацца да маіх сяброў."
 svm_13_youdefeatednov_guard:
-  belarusian: "Цярпець, як ты тут бузіш, ніхто ня будзе!"
+  belarusian: "Цярпець тваю калатнечу тут ніхто ня будзе!"
 svm_13_youdefeatedvlk_guard:
   belarusian: "Паб’еш каго-небудзь пад маёй абаронай — пашкадуеш!"
 svm_13_youdisturbedmyslumber:
@@ -1734,7 +1734,7 @@ svm_13_youkilledmage:
 svm_13_youkilledmyfriend:
   belarusian: "Адзін з нашых загінуў, і ты да гэтага датычны! Адна малюсенькая памылка — і табе канец!"
 svm_13_youkilledncfolk:
-  belarusian: "Новы лягер панёс трагічную страту, і, здаецца, ты да гэтага датычны!"
+  belarusian: "Новы лягер напаткала трагічная страта, і, здаецца, ты да гэтага датычны!"
 svm_13_youkilledocfolk:
   belarusian: "Адзін са Старога лягера мёртвы, і ў сувязі зь ягонай сьмерцю называлі тваё імя…"
 svm_13_youkilledoneofus:
@@ -1778,7 +1778,7 @@ svm_14_cheerfriend:
 svm_14_dead:
   belarusian: "А-аргл"
 svm_14_diemonster:
-  belarusian: "Надакучлівая тварына."
+  belarusian: "Надакучлівая пачвара."
 svm_14_diemortalenemy:
   belarusian: "Я мушу цябе забіць… Нічога асабістага, разумееш!"
 svm_14_dirtythief:
@@ -1836,7 +1836,7 @@ svm_14_nolearnovermax:
 svm_14_nolearnyoualreadyknow:
   belarusian: "Перш чым стаць майстрам, трэба стаць дасьведчаным!"
 svm_14_nolearnyourebetter:
-  belarusian: "Цяпер у цябе ўжо лепей выходзіць!"
+  belarusian: "Ты ўжо і цяпер лепшы!"
 svm_14_notnow:
   belarusian: "Не цяпер."
 svm_14_nowwait:
@@ -1852,7 +1852,7 @@ svm_14_ooh:
 svm_14_outofmyway:
   belarusian: "Прапусьці."
 svm_14_runcoward:
-  belarusian: "Ён сёе-чаму навучыўся!"
+  belarusian: "Ён сяму-таму навучыўся!"
 svm_14_sectgreetings:
   belarusian: "Прачніся!"
 svm_14_shitnoore:
@@ -1870,7 +1870,7 @@ svm_14_smalltalk06:
 svm_14_smalltalk07:
   belarusian: "…але нікому пра гэта ні слова, людзям ня трэба ведаць."
 svm_14_smalltalk08:
-  belarusian: "…такога больш не паўторыцца…"
+  belarusian: "…такога больш ня будзе…"
 svm_14_smalltalk09:
   belarusian: "…нешта ў гэтай гісторыі ўсё ж ёсьць…"
 svm_14_smalltalk10:
@@ -1890,7 +1890,7 @@ svm_14_smalltalk17:
 svm_14_smalltalk18:
   belarusian: "…больш ня буду слухаць усю гэтую балбатню…"
 svm_14_smalltalk19:
-  belarusian: "…спадзявайся на кагосьці — і трапіш у бяду, так ужо ёсьць…"
+  belarusian: "…спадзявайся на кагосьці — і трапіш у бяду, так яно заўсёды…"
 svm_14_smalltalk20:
   belarusian: "…сумняваюся, што гэта калі-небудзь зьменіцца…"
 svm_14_smalltalk21:
@@ -1976,7 +1976,7 @@ svm_14_youkilledmage:
 svm_14_youkilledmyfriend:
   belarusian: "Ты забіў аднаго з нас. Яшчэ адна маленькая памылка — і табе канец!"
 svm_14_youkilledncfolk:
-  belarusian: "Новы лягер панёс трагічную страту, і, здаецца, ты да гэтага датычны!"
+  belarusian: "Новы лягер напаткала трагічная страта, і, здаецца, ты да гэтага датычны!"
 svm_14_youkilledocfolk:
   belarusian: "Адзін са Старога лягера мёртвы, і ў сувязі зь ягонай сьмерцю называлі тваё імя…"
 svm_14_youkilledoneofus:
@@ -2010,7 +2010,7 @@ svm_15_awake:
 svm_15_dead:
   belarusian: "А-аргл"
 svm_15_doesntwork:
-  belarusian: "Не атрымліваецца."
+  belarusian: "Не выходзіць."
 svm_15_invfull:
   belarusian: "Больш я не ўнясу."
 svm_15_magegreetings:
@@ -2040,7 +2040,7 @@ svm_16_notnow:
 svm_17_orcsound02:
   belarusian: "РОК КРУШАК КОР ГАНОРГ"
 svm_17_orcsound03:
-  belarusian: "НЭМРОК КА ВАРОК"
+  belarusian: "НЭМРОК КА ВАРРОК"
 svm_1_aargh_1:
   belarusian: "Аргх"
 svm_1_aargh_2:
@@ -2122,7 +2122,7 @@ svm_1_nolearnovermax:
 svm_1_nolearnyoualreadyknow:
   belarusian: "Каб стаць майстрам, спачатку трэба стаць дасьведчаным!"
 svm_1_nolearnyourebetter:
-  belarusian: "Цяпер у цябе ўжо лепей выходзіць!"
+  belarusian: "Ты ўжо і цяпер лепшы!"
 svm_1_notnow:
   belarusian: "Не цяпер!"
 svm_1_nowwait:
@@ -2158,7 +2158,7 @@ svm_1_smalltalk06:
 svm_1_smalltalk07:
   belarusian: "…чаму гэта здараецца зноў і зноў?…"
 svm_1_smalltalk08:
-  belarusian: "…такога больш не паўторыцца…"
+  belarusian: "…такога больш ня будзе…"
 svm_1_smalltalk09:
   belarusian: "…нешта ў гэтай гісторыі ўсё ж ёсьць…"
 svm_1_smalltalk10:
@@ -2244,13 +2244,13 @@ svm_1_youattackedmycharge:
 svm_1_youcankeepthecrap:
   belarusian: "Дык пакінь сабе! Мне яно ўсё роўна не патрэбна!"
 svm_1_youdeaforwhat:
-  belarusian: "Ты што, глухі? ПРАЧ З ДАРОГІ!!"
+  belarusian: "Ты што, глухі? ПРЭЧ З ДАРОГІ!!"
 svm_1_youdefeatedmewell:
   belarusian: "Бойка была чэсная! Ну ты мне і пысу адпаліраваў, чалавеча!"
 svm_1_youdefeatedmycomrade:
   belarusian: "Ты зваліў майго братку…"
 svm_1_youdefeatednov_guard:
-  belarusian: "Цярпець, як ты тут бузіш, ніхто ня будзе!"
+  belarusian: "Цярпець тваю калатнечу тут ніхто ня будзе!"
 svm_1_youdefeatedvlk_guard:
   belarusian: "Паб’еш каго-небудзь пад маёй абаронай — пашкадуеш!"
 svm_1_youdisturbedmyslumber:
@@ -2264,7 +2264,7 @@ svm_1_youkilledmage:
 svm_1_youkilledmyfriend:
   belarusian: "Адзін з нашых загінуў, і ты маеш да гэтага дачыненьне! Найменшая памылка — і табе канец!"
 svm_1_youkilledncfolk:
-  belarusian: "Новы лягер панёс трагічную страту, і, здаецца, ты да гэтага датычны!"
+  belarusian: "Новы лягер напаткала трагічная страта, і, здаецца, ты да гэтага датычны!"
 svm_1_youkilledocfolk:
   belarusian: "Адзін са Старога лягера мёртвы, і ў сувязі зь ягонай сьмерцю называлі тваё імя…"
 svm_1_youkilledoneofus:
@@ -2368,7 +2368,7 @@ svm_2_nolearnovermax:
 svm_2_nolearnyoualreadyknow:
   belarusian: "Каб стаць майстрам, спачатку трэба стаць дасьведчаным!"
 svm_2_nolearnyourebetter:
-  belarusian: "Цяпер у цябе ўжо лепей выходзіць!"
+  belarusian: "Ты ўжо і цяпер лепшы!"
 svm_2_notnow:
   belarusian: "Не цяпер."
 svm_2_nowwait:
@@ -2402,7 +2402,7 @@ svm_2_smalltalk06:
 svm_2_smalltalk07:
   belarusian: "…але нікому пра гэта ні слова, людзям ня трэба ведаць."
 svm_2_smalltalk08:
-  belarusian: "…такога больш не паўторыцца…"
+  belarusian: "…такога больш ня будзе…"
 svm_2_smalltalk09:
   belarusian: "…нешта ў гэтай гісторыі ўсё ж ёсьць…"
 svm_2_smalltalk10:
@@ -2422,7 +2422,7 @@ svm_2_smalltalk17:
 svm_2_smalltalk18:
   belarusian: "…больш я ўсю гэтую балбатню слухаць ня буду…"
 svm_2_smalltalk19:
-  belarusian: "…спадзявайся на кагосьці — і трапіш у бяду, так ужо ёсьць…"
+  belarusian: "…спадзявайся на кагосьці — і трапіш у бяду, так яно заўсёды…"
 svm_2_smalltalk20:
   belarusian: "…сумняваюся, што гэта калі-небудзь зьменіцца…"
 svm_2_smalltalk21:
@@ -2508,7 +2508,7 @@ svm_2_youkilledmage:
 svm_2_youkilledmyfriend:
   belarusian: "На тваім сумленьні адзін з нашых. Яшчэ адна маленькая памылка — і наступны будзеш ты!"
 svm_2_youkilledncfolk:
-  belarusian: "Новы лягер панёс трагічную страту, і, здаецца, ты да гэтага датычны!"
+  belarusian: "Новы лягер напаткала трагічная страта, і, здаецца, ты да гэтага датычны!"
 svm_2_youkilledocfolk:
   belarusian: "Чалавек са Старога лягера мёртвы, і ў сувязі зь ягонай сьмерцю называлі тваё імя…"
 svm_2_youkilledoneofus:
@@ -2612,7 +2612,7 @@ svm_3_nolearnovermax:
 svm_3_nolearnyoualreadyknow:
   belarusian: "Каб стаць майстрам, спачатку трэба стаць дасьведчаным!"
 svm_3_nolearnyourebetter:
-  belarusian: "Цяпер у цябе ўжо лепей выходзіць!"
+  belarusian: "Ты ўжо і цяпер лепшы!"
 svm_3_notnow:
   belarusian: "Не цяпер!"
 svm_3_nowwait:
@@ -2646,7 +2646,7 @@ svm_3_smalltalk06:
 svm_3_smalltalk07:
   belarusian: "…але нікому пра гэта ні слова, людзям ведаць не абавязкова."
 svm_3_smalltalk08:
-  belarusian: "…такога больш не паўторыцца…"
+  belarusian: "…такога больш ня будзе…"
 svm_3_smalltalk09:
   belarusian: "…нешта ў гэтай гісторыі ўсё ж ёсьць…"
 svm_3_smalltalk10:
@@ -2666,7 +2666,7 @@ svm_3_smalltalk17:
 svm_3_smalltalk18:
   belarusian: "…больш ня буду слухаць усю гэтую балбатню…"
 svm_3_smalltalk19:
-  belarusian: "…спадзявайся на кагосьці — і трапіш у бяду, так ужо ёсьць…"
+  belarusian: "…спадзявайся на кагосьці — і трапіш у бяду, так яно заўсёды…"
 svm_3_smalltalk20:
   belarusian: "…сумняваюся, што гэта калі-небудзь зьменіцца…"
 svm_3_smalltalk21:
@@ -2682,7 +2682,7 @@ svm_3_stolefrommage:
 svm_3_stopmagic:
   belarusian: "Хопіць чараваць!"
 svm_3_strange:
-  belarusian: "Ён зьнік, проста растварыўся?!"
+  belarusian: "Яго няма, проста ўзяў і зьнік?!"
 svm_3_suckerdefeatedebr:
   belarusian: "Ты зваліў руднага барона! Табе што, бяды захацелася?"
 svm_3_suckerdefeatedgur:
@@ -2752,7 +2752,7 @@ svm_3_youkilledmage:
 svm_3_youkilledmyfriend:
   belarusian: "На тваім сумленьні адзін з нашых. Яшчэ адна маленькая памылка — і будзе твая чарга!"
 svm_3_youkilledncfolk:
-  belarusian: "Новы лягер панёс трагічную страту, і, здаецца, ты да гэтага датычны!"
+  belarusian: "Новы лягер напаткала трагічная страта, і, здаецца, ты да гэтага датычны!"
 svm_3_youkilledocfolk:
   belarusian: "Адзін са Старога лягера мёртвы, і ў сувязі зь ягонай сьмерцю называюць тваё імя…"
 svm_3_youkilledoneofus:
@@ -2828,7 +2828,7 @@ svm_4_intruderalert:
 svm_4_isaidstopmagic:
   belarusian: "Лепей паслухай маёй парады і спыні свае чары!"
 svm_4_isaidweapondown:
-  belarusian: "А ну апусьці зброю!"
+  belarusian: "Ану апусьці зброю!"
 svm_4_isaidwhatdoyouwant:
   belarusian: "Табе нешта трэба было?"
 svm_4_itakeyourweapon:
@@ -2836,7 +2836,7 @@ svm_4_itakeyourweapon:
 svm_4_itookyourore:
   belarusian: "Я паклапачуся пра тваю руду лепей, чым ты!"
 svm_4_itwasagoodfight:
-  belarusian: "У старыя часы бойкі былі лепшыя."
+  belarusian: "Даўней бойкі былі лепшыя."
 svm_4_iwillteachyourespectforforeignproperty:
   belarusian: "Тут нельга бяскарна корпацца!"
 svm_4_letsforgetourlittlefight:
@@ -2878,7 +2878,7 @@ svm_4_runcoward:
 svm_4_sectgreetings:
   belarusian: "Прачніся!"
 svm_4_shitnoore:
-  belarusian: "Нават ніводнага нікчэмнага самародка"
+  belarusian: "Нават нікчэмнага самародка няма"
 svm_4_shitwhatamonster:
   belarusian: "Хутчэй адсюль!"
 svm_4_smalltalk01:
@@ -2892,7 +2892,7 @@ svm_4_smalltalk06:
 svm_4_smalltalk07:
   belarusian: "…але нікому пра гэта ні слова, людзям ня трэба ведаць."
 svm_4_smalltalk08:
-  belarusian: "…такога больш не паўторыцца…"
+  belarusian: "…такога больш ня будзе…"
 svm_4_smalltalk09:
   belarusian: "…нешта ў гэтай гісторыі ўсё ж ёсьць…"
 svm_4_smalltalk10:
@@ -2912,7 +2912,7 @@ svm_4_smalltalk17:
 svm_4_smalltalk18:
   belarusian: "…больш ня буду слухаць усю гэтую балбатню…"
 svm_4_smalltalk19:
-  belarusian: "…спадзявайся на кагосьці — і трапіш у бяду, так ужо ёсьць…"
+  belarusian: "…спадзявайся на кагосьці — і трапіш у бяду, так яно заўсёды…"
 svm_4_smalltalk20:
   belarusian: "…сумняваюся, што гэта калі-небудзь зьменіцца…"
 svm_4_smalltalk21:
@@ -2940,7 +2940,7 @@ svm_4_suckerdefeatednov_guard:
 svm_4_suckerdefeatedvlk_guard:
   belarusian: "І што ты сабе думаў, калі біў капача?"
 svm_4_suckergotsome:
-  belarusian: "Цябе звалілі! Табе ўсё роўна трэба было ўсыпаць!"
+  belarusian: "Цябе звалілі! Цябе і так варта было адлупцаваць!"
 svm_4_thatsmyweapon:
   belarusian: "Будзь добрым хлопчыкам і вярні мне маю зброю!"
 svm_4_thereheis:
@@ -3100,7 +3100,7 @@ svm_5_nolearnovermax:
 svm_5_nolearnyoualreadyknow:
   belarusian: "Каб стаць майстрам, спачатку трэба стаць дасьведчаным!"
 svm_5_nolearnyourebetter:
-  belarusian: "Цяпер у цябе ўжо лепей выходзіць!"
+  belarusian: "Ты ўжо і цяпер лепшы!"
 svm_5_notnow:
   belarusian: "Не цяпер."
 svm_5_nowwait:
@@ -3136,7 +3136,7 @@ svm_5_smalltalk06:
 svm_5_smalltalk07:
   belarusian: "…але нікому пра гэта ні слова, людзям ня трэба ведаць."
 svm_5_smalltalk08:
-  belarusian: "…такога больш не паўторыцца…"
+  belarusian: "…такога больш ня будзе…"
 svm_5_smalltalk09:
   belarusian: "…нешта ў гэтай гісторыі ўсё ж ёсьць…"
 svm_5_smalltalk10:
@@ -3156,7 +3156,7 @@ svm_5_smalltalk17:
 svm_5_smalltalk18:
   belarusian: "…больш ня буду слухаць усю гэтую балбатню…"
 svm_5_smalltalk19:
-  belarusian: "…спадзявайся на кагосьці — і трапіш у бяду, так ужо ёсьць…"
+  belarusian: "…спадзявайся на кагосьці — і трапіш у бяду, так яно заўсёды…"
 svm_5_smalltalk20:
   belarusian: "…сумняваюся, што гэта калі-небудзь зьменіцца…"
 svm_5_smalltalk21:
@@ -3200,7 +3200,7 @@ svm_5_watchyouraimangry:
 svm_5_weapondown:
   belarusian: "Што ты зьбіраесься рабіць са зброяй, чалавеча!"
 svm_5_wewillmeetagain:
-  belarusian: "У наступны раз усё будзе інакш!"
+  belarusian: "Наступным разам усё будзе інакш!"
 svm_5_whatareyoudoing:
   belarusian: "Гэй, ты сьляпы, ці што?"
 svm_5_whatdidyouinthere:
@@ -3244,7 +3244,7 @@ svm_5_youkilledmage:
 svm_5_youkilledmyfriend:
   belarusian: "На тваім сумленьні адзін з нашых. Яшчэ адна маленькая памылка — і будзе твая чарга!"
 svm_5_youkilledncfolk:
-  belarusian: "Новы лягер панёс трагічную страту, і, здаецца, ты да гэтага датычны!"
+  belarusian: "Новы лягер напаткала трагічная страта, і, здаецца, ты да гэтага датычны!"
 svm_5_youkilledocfolk:
   belarusian: "Адзін са Старога лягера мёртвы, і ў сувязі зь ягонай сьмерцю называлі тваё імя…"
 svm_5_youkilledoneofus:
@@ -3318,7 +3318,7 @@ svm_6_intruderalert:
 svm_6_isaidstopmagic:
   belarusian: "Спыні магію! Неадкладна!!"
 svm_6_isaidweapondown:
-  belarusian: "Хочаш, каб я цябе адмудохаў? Прыбяры гэтую штуку!!!"
+  belarusian: "Хочаш, каб я цябе аддубасіў? Прыбяры гэтую штуку!!!"
 svm_6_isaidwhatdoyouwant:
   belarusian: "Табе нешта трэба было?"
 svm_6_itakeyourweapon:
@@ -3348,7 +3348,7 @@ svm_6_nolearnovermax:
 svm_6_nolearnyoualreadyknow:
   belarusian: "Каб стаць майстрам, спачатку трэба стаць дасьведчаным!"
 svm_6_nolearnyourebetter:
-  belarusian: "Цяпер у цябе ўжо лепей выходзіць!"
+  belarusian: "Ты ўжо і цяпер лепшы!"
 svm_6_notnow:
   belarusian: "Не цяпер."
 svm_6_nowwait:
@@ -3382,7 +3382,7 @@ svm_6_smalltalk06:
 svm_6_smalltalk07:
   belarusian: "…але нікому пра гэта ні слова, людзям ня трэба ведаць."
 svm_6_smalltalk08:
-  belarusian: "…такога больш не паўторыцца…"
+  belarusian: "…такога больш ня будзе…"
 svm_6_smalltalk09:
   belarusian: "…нешта ў гэтай гісторыі ўсё ж ёсьць…"
 svm_6_smalltalk10:
@@ -3402,7 +3402,7 @@ svm_6_smalltalk17:
 svm_6_smalltalk18:
   belarusian: "…ня слухай усю гэтую балбатню…"
 svm_6_smalltalk19:
-  belarusian: "…спадзявайся на кагосьці — і трапіш у бяду, так ужо ёсьць…"
+  belarusian: "…спадзявайся на кагосьці — і трапіш у бяду, так яно заўсёды…"
 svm_6_smalltalk20:
   belarusian: "…сумняваюся, што гэта калі-небудзь зьменіцца…"
 svm_6_smalltalk21:
@@ -3474,7 +3474,7 @@ svm_6_youdefeatedmewell:
 svm_6_youdefeatedmycomrade:
   belarusian: "Ты зваліў майго сябра…"
 svm_6_youdefeatednov_guard:
-  belarusian: "Цярпець, як ты тут бузіш, ніхто ня будзе!"
+  belarusian: "Цярпець тваю калатнечу тут ніхто ня будзе!"
 svm_6_youdefeatedvlk_guard:
   belarusian: "Паб’еш каго-небудзь пад маёй абаронай — пашкадуеш!"
 svm_6_youdisturbedmyslumber:
@@ -3488,7 +3488,7 @@ svm_6_youkilledmage:
 svm_6_youkilledmyfriend:
   belarusian: "Адзін з нашых загінуў, і ты маеш да гэтага дачыненьне! Найменшая памылка — і табе канец!"
 svm_6_youkilledncfolk:
-  belarusian: "Новы лягер панёс трагічную страту, і, здаецца, ты да гэтага датычны!"
+  belarusian: "Новы лягер напаткала трагічная страта, і, здаецца, ты да гэтага датычны!"
 svm_6_youkilledocfolk:
   belarusian: "Адзін са Старога лягера мёртвы, і ў сувязі зь ягонай сьмерцю называюць тваё імя…"
 svm_6_youkilledoneofus:
@@ -3592,7 +3592,7 @@ svm_7_nolearnovermax:
 svm_7_nolearnyoualreadyknow:
   belarusian: "Каб стаць майстрам, спачатку трэба стаць дасьведчаным!"
 svm_7_nolearnyourebetter:
-  belarusian: "Цяпер у цябе ўжо лепей выходзіць!"
+  belarusian: "Ты ўжо і цяпер лепшы!"
 svm_7_notnow:
   belarusian: "Не цяпер!"
 svm_7_nowwait:
@@ -3628,7 +3628,7 @@ svm_7_smalltalk06:
 svm_7_smalltalk07:
   belarusian: "…але нікому пра гэта ні слова, людзям ня трэба ведаць."
 svm_7_smalltalk08:
-  belarusian: "…такога больш не паўторыцца…"
+  belarusian: "…такога больш ня будзе…"
 svm_7_smalltalk09:
   belarusian: "…нешта ў гэтай гісторыі ўсё ж ёсьць…"
 svm_7_smalltalk10:
@@ -3648,7 +3648,7 @@ svm_7_smalltalk17:
 svm_7_smalltalk18:
   belarusian: "…больш я ўсю гэтую балбатню слухаць ня буду…"
 svm_7_smalltalk19:
-  belarusian: "…спадзявайся на кагосьці — і трапіш у бяду, так ужо ёсьць…"
+  belarusian: "…спадзявайся на кагосьці — і трапіш у бяду, так яно заўсёды…"
 svm_7_smalltalk20:
   belarusian: "…сумняваюся, што гэта калі-небудзь зьменіцца…"
 svm_7_smalltalk22:
@@ -3716,7 +3716,7 @@ svm_7_youdefeatedmewell:
 svm_7_youdefeatedmycomrade:
   belarusian: "Ты вырубіў не таго! Мы тут трымаемся разам!"
 svm_7_youdefeatednov_guard:
-  belarusian: "Цярпець, як ты тут бузіш, ніхто ня будзе!"
+  belarusian: "Цярпець тваю калатнечу тут ніхто ня будзе!"
 svm_7_youdefeatedvlk_guard:
   belarusian: "Паб’еш каго-небудзь пад маёй абаронай — пашкадуеш!"
 svm_7_youdisturbedmyslumber:
@@ -3730,7 +3730,7 @@ svm_7_youkilledmage:
 svm_7_youkilledmyfriend:
   belarusian: "Адзін з нашых загінуў, і ты маеш да гэтага дачыненьне! Найменшая памылка — і табе канец!"
 svm_7_youkilledncfolk:
-  belarusian: "Новы лягер панёс трагічную страту, і, здаецца, ты да гэтага датычны!"
+  belarusian: "Новы лягер напаткала трагічная страта, і, здаецца, ты да гэтага датычны!"
 svm_7_youkilledocfolk:
   belarusian: "Адзін са Старога лягера мёртвы, і ў сувязі зь ягонай сьмерцю называлі тваё імя…"
 svm_7_youkilledoneofus:
@@ -3768,7 +3768,7 @@ svm_8_berzerk:
 svm_8_cheerfight:
   belarusian: "Так! Давай, давай!"
 svm_8_cheerfriend:
-  belarusian: "Добра! Не адпускай!"
+  belarusian: "Добра! Не спыняйся!"
 svm_8_dead:
   belarusian: "А-аргл"
 svm_8_diemonster:
@@ -3794,7 +3794,7 @@ svm_8_hedeservedit:
 svm_8_hekilledhim:
   belarusian: "Гэта было лішняе. Давядзецца за гэта адказваць."
 svm_8_help:
-  belarusian: "Хутчэй, адсюль!"
+  belarusian: "Хутчэй адсюль!"
 svm_8_heyheyhey:
   belarusian: "Мацней!"
 svm_8_intruderalert:
@@ -3832,7 +3832,7 @@ svm_8_nolearnovermax:
 svm_8_nolearnyoualreadyknow:
   belarusian: "Каб стаць майстрам, спачатку трэба стаць дасьведчаным!"
 svm_8_nolearnyourebetter:
-  belarusian: "Цяпер у цябе ўжо лепей выходзіць!"
+  belarusian: "Ты ўжо і цяпер лепшы!"
 svm_8_notnow:
   belarusian: "Не цяпер."
 svm_8_nowwait:
@@ -3866,7 +3866,7 @@ svm_8_smalltalk06:
 svm_8_smalltalk07:
   belarusian: "…нікому пра гэта ні слова, людзям ня трэба ведаць."
 svm_8_smalltalk08:
-  belarusian: "…такога больш не паўторыцца…"
+  belarusian: "…такога больш ня будзе…"
 svm_8_smalltalk09:
   belarusian: "…нешта ў гэтай гісторыі ўсё ж ёсьць…"
 svm_8_smalltalk10:
@@ -3886,7 +3886,7 @@ svm_8_smalltalk17:
 svm_8_smalltalk18:
   belarusian: "…больш ня буду слухаць усю гэтую балбатню…"
 svm_8_smalltalk19:
-  belarusian: "…спадзявайся на кагосьці — і трапіш у бяду, так ужо ёсьць…"
+  belarusian: "…спадзявайся на кагосьці — і трапіш у бяду, так яно заўсёды…"
 svm_8_smalltalk20:
   belarusian: "…сумняваюся, што гэта калі-небудзь зьменіцца…"
 svm_8_smalltalk21:
@@ -3974,7 +3974,7 @@ svm_8_youkilledmage:
 svm_8_youkilledmyfriend:
   belarusian: "На тваім сумленьні адзін з нашых. Яшчэ адна маленькая памылка — і будзе твая чарга!"
 svm_8_youkilledncfolk:
-  belarusian: "Новы лягер панёс трагічную страту, і, здаецца, ты да гэтага датычны!"
+  belarusian: "Новы лягер напаткала трагічная страта, і, здаецца, ты да гэтага датычны!"
 svm_8_youkilledocfolk:
   belarusian: "Адзін са Старога лягера мёртвы, і ў сувязі зь ягонай сьмерцю называлі тваё імя…"
 svm_8_youkilledoneofus:
@@ -4040,9 +4040,9 @@ svm_9_hedeservedit:
 svm_9_hekilledhim:
   belarusian: "Гэта было лішняе. Давядзецца за гэта адказваць."
 svm_9_help:
-  belarusian: "Хутчэй, адсюль!"
+  belarusian: "Хутчэй адсюль!"
 svm_9_heyheyhey:
-  belarusian: "Так трымаць!"
+  belarusian: "Гэтак і далей!"
 svm_9_intruderalert:
   belarusian: "ТРЫВОГА!!! ЧУЖЫНЕЦ!!!"
 svm_9_isaidstopmagic:
@@ -4070,7 +4070,7 @@ svm_9_magegreetings:
 svm_9_makeway:
   belarusian: "Прапусьці!"
 svm_9_nevertrythatagain:
-  belarusian: "У наступны раз я цябе заб’ю!"
+  belarusian: "Наступным разам я цябе заб’ю!"
 svm_9_nolearnnopoints:
   belarusian: "Я нічога не магу цябе навучыць. Табе не хапае досьведу."
 svm_9_nolearnovermax:
@@ -4078,7 +4078,7 @@ svm_9_nolearnovermax:
 svm_9_nolearnyoualreadyknow:
   belarusian: "Каб стаць майстрам, спачатку трэба стаць дасьведчаным!"
 svm_9_nolearnyourebetter:
-  belarusian: "Цяпер у цябе ўжо лепей выходзіць!"
+  belarusian: "Ты ўжо і цяпер лепшы!"
 svm_9_notnow:
   belarusian: "Не цяпер."
 svm_9_nowwait:
@@ -4112,7 +4112,7 @@ svm_9_smalltalk06:
 svm_9_smalltalk07:
   belarusian: "…але нікому пра гэта ні слова, людзям ня трэба ведаць."
 svm_9_smalltalk08:
-  belarusian: "…такога больш не паўторыцца…"
+  belarusian: "…такога больш ня будзе…"
 svm_9_smalltalk09:
   belarusian: "…нешта ў гэтай гісторыі ўсё ж ёсьць…"
 svm_9_smalltalk10:
@@ -4132,7 +4132,7 @@ svm_9_smalltalk17:
 svm_9_smalltalk18:
   belarusian: "…я больш ня буду слухаць усю гэтую балбатню…"
 svm_9_smalltalk19:
-  belarusian: "…спадзявайся на кагосьці — і трапіш у бяду, так ужо ёсьць…"
+  belarusian: "…спадзявайся на кагосьці — і трапіш у бяду, так яно заўсёды…"
 svm_9_smalltalk20:
   belarusian: "…сумняваюся, што гэта калі-небудзь зьменіцца…"
 svm_9_smalltalk22:
@@ -4214,7 +4214,7 @@ svm_9_youkilledmage:
 svm_9_youkilledmyfriend:
   belarusian: "На тваім сумленьні адзін з нашых. Яшчэ адна маленькая памылка — і будзе твая чарга!"
 svm_9_youkilledncfolk:
-  belarusian: "Новы лягер панёс трагічную страту, і, здаецца, ты да гэтага датычны!"
+  belarusian: "Новы лягер напаткала трагічная страта, і, здаецца, ты да гэтага датычны!"
 svm_9_youkilledocfolk:
   belarusian: "Адзін са Старога лягера мёртвы, і ў сувязі зь ягонай сьмерцю называлі тваё імя…"
 svm_9_youkilledoneofus:
@@ -4224,7 +4224,7 @@ svm_9_youkilledpsifolk:
 svm_9_youllbesorryforthis:
   belarusian: "Ты ўжо мёртвы, проста яшчэ пра гэта ня ведаеш."
 svm_9_youstillnothaveenough:
-  belarusian: "А ты чортава ўпарты!"
+  belarusian: "Ну ты і ўпарты, халера!"
 svm_9_youstolefromebr:
   belarusian: "Чалавеча! Ты абакраў рудных баронаў! Яны ж лютаваць будуць!"
 svm_9_youstolefromgur:
